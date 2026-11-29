@@ -1,60 +1,48 @@
 {
-  "updatedAt": "2026-11-28T20:49:54.416Z",
+  "updatedAt": "2026-11-29T01:44:18.978Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319593187814",
-      "userId": "69183831",
-      "userLogin": "jazggz",
-      "userName": "Jazggz",
+      "id": "319531010789",
+      "userId": "258214624",
+      "userLogin": "dukedidi",
+      "userName": "dukedidi",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "60 TODAY & WARLOCK PVP 🎁35% GIFT SUBS Discount ♾️ WoW Forever ♾️|  !RXP  #3 DUEL TOURNAMENT  WARLOCK",
-      "viewerCount": 263,
-      "startedAt": "2026-11-28T14:45:53Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "PvP",
-        "Arena",
-        "WoW",
-        "Warlock",
-        "greek",
-        "pve",
-        "wowforever",
-        "MMORPG",
-        "DropsEnabled"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jazggz-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/jazggz"
-    },
-    {
-      "id": "319594697958",
-      "userId": "777030215",
-      "userLogin": "megnagun_",
-      "userName": "megnagun_",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "HUGE CARD PACK OPENING AT CURATOR ADDON TODAY AT 20:00 GREEK TIME (19:00 CET AT LEAST 300 PACKS ) !! Druid resto and balance speccs !!",
+      "title": "🔵🟣DING 60! Κάνουμε διάφορα endgame πράγματα <ΤΖΑΤΖΙΚΙ>is recruiting! Horde pvp Eu 🔵🟣!tts",
       "viewerCount": 8,
-      "startedAt": "2026-11-28T16:29:17Z",
+      "startedAt": "2026-11-28T17:52:36Z",
       "language": "el",
       "tags": [
-        "GreekStreamer",
-        "PvE",
-        "PvP",
-        "English",
-        "WoWForever",
+        "wowforever",
         "Ελληνικά",
-        "druidleveling",
-        "wowforeverhorde",
-        "balancedruid",
-        "RestoDruid"
+        "DropsEnabled",
+        "Rerun"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_megnagun_-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/megnagun_"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dukedidi-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/dukedidi"
+    },
+    {
+      "id": "319411183719",
+      "userId": "729769477",
+      "userLogin": "z0gra",
+      "userName": "z0gra",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "WoW Forever PvP, Ordo Hellenicus Guild",
+      "viewerCount": 4,
+      "startedAt": "2026-11-28T20:08:53Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "wow",
+        "wowstreamer",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/z0gra"
     },
     {
       "id": "319590084710",
@@ -64,7 +52,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "WoW Forever Pre BiS Farm ⚔️ Warrior 60 PVP EU Server ⚔️",
-      "viewerCount": 6,
+      "viewerCount": 4,
       "startedAt": "2026-11-28T09:47:46Z",
       "language": "el",
       "tags": [
@@ -83,119 +71,6 @@
       "twitchUrl": "https://www.twitch.tv/monomachousx"
     },
     {
-      "id": "319411183719",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, Ordo Hellenicus Guild",
-      "viewerCount": 6,
-      "startedAt": "2026-11-28T20:08:53Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "wow",
-        "wowstreamer",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
-    },
-    {
-      "id": "319411183719",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, Ordo Hellenicus Guild",
-      "viewerCount": 6,
-      "startedAt": "2026-11-28T20:08:53Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "wow",
-        "wowstreamer",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
-    },
-    {
-      "id": "319530763621",
-      "userId": "271733489",
-      "userLogin": "takamura_mimis",
-      "userName": "takamura_mimis",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever chill - PvE",
-      "viewerCount": 3,
-      "startedAt": "2026-11-28T17:36:01Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Greek",
-        "Ελληνικά",
-        "chill",
-        "DropsEnabled"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
-    },
-    {
-      "id": "319407129959",
-      "userId": "176930548",
-      "userLogin": "xzstance",
-      "userName": "Xzstance",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[EN/GR] * Weekend Gaming! * Mage-Warrior / Music Vibes / PvP RuleSet",
-      "viewerCount": 3,
-      "startedAt": "2026-11-28T16:07:57Z",
-      "language": "el",
-      "tags": [
-        "Xzstance",
-        "Ελληνικά",
-        "English",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "Mage",
-        "Rogue",
-        "1vX",
-        "PvP",
-        "PvE",
-        "PvX"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xzstance-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/xzstance"
-    },
-    {
-      "id": "319531268709",
-      "userId": "699567823",
-      "userLogin": "hellblazer_999",
-      "userName": "HellBlaZer_999",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Forever PvP - Millennial Cozy Vibes 🍷 !discord",
-      "viewerCount": 3,
-      "startedAt": "2026-11-28T18:06:55Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "DropsEnabled",
-        "Cozy",
-        "Inclusive",
-        "WoWForever",
-        "Forever",
-        "Horde",
-        "EU",
-        "Millennial",
-        "Greek"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hellblazer_999-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/hellblazer_999"
-    },
-    {
       "id": "319530065381",
       "userId": "848000294",
       "userLogin": "kounabee",
@@ -211,138 +86,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "318448192994",
-      "userId": "36335353",
-      "userLogin": "magnex44",
-      "userName": "Magnex44",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[DROPS] WoW, that's it | !scam !fish | GR / EN",
-      "viewerCount": 3,
-      "startedAt": "2026-11-28T18:35:48Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Ελληνικά",
-        "Variety",
-        "NotBaldYet",
-        "degen",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_magnex44-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/magnex44"
-    },
-    {
-      "id": "319530763621",
-      "userId": "271733489",
-      "userLogin": "takamura_mimis",
-      "userName": "takamura_mimis",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever chill - PvE",
-      "viewerCount": 3,
-      "startedAt": "2026-11-28T17:36:01Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Greek",
-        "Ελληνικά",
-        "chill",
-        "DropsEnabled"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
-    },
-    {
-      "id": "319404075239",
-      "userId": "195497262",
-      "userLogin": "bazak88",
-      "userName": "BaZaK88",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Ελα και περιμενε κοσμος.... chill lvling",
-      "viewerCount": 2,
-      "startedAt": "2026-11-28T12:10:37Z",
-      "language": "el",
-      "tags": [
-        "Greek",
-        "chill",
-        "Drops",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bazak88-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/bazak88"
-    },
-    {
-      "id": "319404075239",
-      "userId": "195497262",
-      "userLogin": "bazak88",
-      "userName": "BaZaK88",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Ελα και περιμενε κοσμος.... chill lvling",
-      "viewerCount": 2,
-      "startedAt": "2026-11-28T12:10:37Z",
-      "language": "el",
-      "tags": [
-        "Greek",
-        "chill",
-        "Drops",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bazak88-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/bazak88"
-    },
-    {
-      "id": "319408078951",
-      "userId": "167369818",
-      "userLogin": "iliasanth",
-      "userName": "IliasAnth",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Celestial Order is here! ALLIANCE PVP",
-      "viewerCount": 1,
-      "startedAt": "2026-11-28T17:05:38Z",
-      "language": "el",
-      "tags": [
-        "greek",
-        "greece",
-        "apex",
-        "apexlegends",
-        "Ελληνικά",
-        "Horror",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iliasanth-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/iliasanth"
-    },
-    {
-      "id": "318508036452",
-      "userId": "42558687",
-      "userLogin": "bossdoc",
-      "userName": "BossDoc",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever For the Horde!!! They made me do it",
-      "viewerCount": 1,
-      "startedAt": "2026-11-28T20:23:56Z",
-      "language": "el",
-      "tags": [
-        "MMO",
-        "RPG",
-        "MMORPG",
-        "GREECE",
-        "GREEK",
-        "LOTRO",
-        "lotrostream",
-        "aion2",
-        "wowforever",
-        "wowforeverhunter"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bossdoc-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/bossdoc"
     },
     {
       "id": "319409736679",
@@ -371,56 +114,24 @@
       "twitchUrl": "https://www.twitch.tv/realgsus33"
     },
     {
-      "id": "319404050279",
-      "userId": "32853938",
-      "userLogin": "cards_and_gachas",
-      "userName": "Cards_and_Gachas",
+      "id": "319600671462",
+      "userId": "76606429",
+      "userLogin": "krissaros",
+      "userName": "krissaros",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "LVL60 Paladin doing Tier quest !!",
+      "title": "☠️ GAMING ☠️",
       "viewerCount": 1,
-      "startedAt": "2026-11-28T12:08:24Z",
-      "language": "en",
-      "tags": [
-        "Ελληνικά",
-        "English",
-        "paladin",
-        "wow",
-        "forever",
-        "levelup",
-        "farming",
-        "orde",
-        "fast",
-        "pvp"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cards_and_gachas-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/cards_and_gachas"
-    },
-    {
-      "id": "319597807718",
-      "userId": "1606904898",
-      "userLogin": "daianostv",
-      "userName": "DaianosTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever Grind to 60! ⚔️ Ελάτε να αράξουμε",
-      "viewerCount": 0,
-      "startedAt": "2026-11-28T19:35:53Z",
+      "startedAt": "2026-11-28T23:15:34Z",
       "language": "el",
       "tags": [
         "English",
-        "WoWForever",
-        "WorldOfWarcraftForever",
-        "Questing",
-        "Alliance",
-        "SmallStreamer",
-        "Greek",
-        "WoW",
-        "MMORPG",
-        "Ελληνικά"
+        "greek",
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daianostv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/daianostv"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/krissaros"
     }
   ]
 }
