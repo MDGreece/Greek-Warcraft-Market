@@ -19,14 +19,14 @@
         "inCurrentRoster": false,
         "firstSeenAt": "2026-08-01T18:46:29.181Z",
         "lastSeenInRosterAt": "2026-09-19T16:00:31.768Z",
-        "raiderIoUrl": "https://raider.io/characters/eu/silvermoon/Anadín",
+        "raiderIoUrl": "https://raiderio.com/characters/eu/silvermoon/Anadín",
         "warcraftLogsUrl": "https://www.warcraftlogs.com/character/eu/silvermoon/Anad%C3%ADn",
         "thumbnailUrl": "https://render.worldofwarcraft.com/eu/character/silvermoon/201/206411465-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg",
         "mythicPlusScore": 530.5,
         "itemLevel": 292,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2026-11-28T20:29:01.902Z",
+        "updatedAt": "2026-11-29T07:51:26.006Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
@@ -40,7 +40,7 @@
         "raidKills": 0,
         "raidTotalBosses": 8,
         "raiderIoUpdatedAt": "2026-10-13T11:52:28.000Z",
-        "lastSuccessfulUpdateAt": "2026-11-28T20:29:01.902Z",
+        "lastSuccessfulUpdateAt": "2026-11-29T07:51:26.006Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -53,7 +53,7 @@
         "role": "healing",
         "guild": "Deny Everything",
         "raidGroup": "Deny Everything",
-        "raiderIoUrl": "https://raider.io/characters/eu/silvermoon/Anastrásza",
+        "raiderIoUrl": "https://raiderio.com/characters/eu/silvermoon/Anastrásza",
         "warcraftLogsUrl": "https://www.warcraftlogs.com/character/eu/silvermoon/Anastr%C3%A1sza",
         "mythicPlusScore": 2858,
         "raidProgress": "7/8M",
@@ -62,8 +62,8 @@
         "rosterUpdatedAt": "2026-10-29T17:28:27.567Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2026-11-28T20:28:34.308Z",
-        "updatedAt": "2026-11-28T20:29:05.068Z",
+        "lastSeenInRosterAt": "2026-11-29T07:51:01.006Z",
+        "updatedAt": "2026-11-29T07:51:29.170Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
@@ -79,7 +79,7 @@
         "raiderIoUpdatedAt": "2026-11-25T02:50:52.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2026-11-28T20:29:05.068Z"
+        "lastSuccessfulUpdateAt": "2026-11-29T07:51:29.170Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2026-11-28T20:42:00.532Z",
-    "updatedAt": "2026-11-28T20:42:00.532Z"
+    "createdAt": "2026-11-29T08:04:06.108Z",
+    "updatedAt": "2026-11-29T08:04:06.108Z"
   }
 ]
