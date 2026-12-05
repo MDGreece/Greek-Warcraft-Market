@@ -1,46 +1,9 @@
 {
-  "updatedAt": "2026-12-04T23:11:42.092Z",
+  "updatedAt": "2026-12-05T04:29:23.982Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
-    {
-      "id": "319674306150",
-      "userId": "55290849",
-      "userLogin": "gn_krobatv",
-      "userName": "gn_krobatv",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "2 DAYS IN BRD UNJAIL ME PLEASE",
-      "viewerCount": 227,
-      "startedAt": "2026-12-04T21:03:44Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gn_krobatv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/gn_krobatv"
-    },
-    {
-      "id": "319613713765",
-      "userId": "731375428",
-      "userLogin": "terribady123",
-      "userName": "terribady123",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "disobedient group ulatek",
-      "viewerCount": 3,
-      "startedAt": "2026-12-04T22:30:45Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "Επανάληψη",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_terribady123-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/terribady123"
-    },
     {
       "id": "319614087397",
       "userId": "1596223022",
@@ -48,8 +11,8 @@
       "userName": "jimmantv",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "!Drops!🚨2 LEVEL ΜΕΙΝΑΝ--> ROAD TO 60🚨[FOREVER] PALADIN ALLIANCE PVP !! [GR] {ΟΛΟΙ FOLLOW}",
-      "viewerCount": 3,
+      "title": "!Drops!🚨2 LEVELS EΜΕΙΝΑΝ--> ROAD TO 60🚨[FOREVER] PALADIN ALLIANCE PVP !! [GR] {ΟΛΟΙ FOLLOW}",
+      "viewerCount": 6,
       "startedAt": "2026-12-04T23:01:56Z",
       "language": "el",
       "tags": [
@@ -69,7 +32,7 @@
       "userName": "MonomachousX",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "!DROPS WoW Forever Pre BiS Farm ⚔️ Warrior 60 PVP EU Server ⚔️ Guild Memories",
+      "title": "!DROPS WoW Forever Full Pre BiS⚔️ Warrior 60 PVP EU Server ⚔️ Guild Memories",
       "viewerCount": 2,
       "startedAt": "2026-12-04T09:48:33Z",
       "language": "el",
@@ -96,7 +59,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "razorfen?",
-      "viewerCount": 2,
+      "viewerCount": 1,
       "startedAt": "2026-12-04T20:33:26Z",
       "language": "el",
       "tags": [
@@ -105,106 +68,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319606974949",
-      "userId": "176930548",
-      "userLogin": "xzstance",
-      "userName": "Xzstance",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[EN/GR] * Music Vibes *  -  Warrior/Mage - PvP Rule Set",
-      "viewerCount": 1,
-      "startedAt": "2026-12-04T15:20:04Z",
-      "language": "el",
-      "tags": [
-        "Xzstance",
-        "Ελληνικά",
-        "English",
-        "Mage",
-        "Rogue",
-        "1vX",
-        "PvP",
-        "PvE",
-        "PvX",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xzstance-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/xzstance"
-    },
-    {
-      "id": "319606974949",
-      "userId": "176930548",
-      "userLogin": "xzstance",
-      "userName": "Xzstance",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[EN/GR] * Music Vibes *  -  Warrior/Mage - PvP Rule Set",
-      "viewerCount": 1,
-      "startedAt": "2026-12-04T15:20:04Z",
-      "language": "el",
-      "tags": [
-        "Xzstance",
-        "Ελληνικά",
-        "English",
-        "Mage",
-        "Rogue",
-        "1vX",
-        "PvP",
-        "PvE",
-        "PvX",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xzstance-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/xzstance"
-    },
-    {
-      "id": "319607235429",
-      "userId": "36335353",
-      "userLogin": "magnex44",
-      "userName": "Magnex44",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[DROPS] My name is John WoW | !scam !fish | GR / EN",
-      "viewerCount": 1,
-      "startedAt": "2026-12-04T15:41:16Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Ελληνικά",
-        "Variety",
-        "NotBaldYet",
-        "degen",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_magnex44-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/magnex44"
-    },
-    {
-      "id": "319672210278",
-      "userId": "32853938",
-      "userLogin": "cards_and_gachas",
-      "userName": "Cards_and_Gachas",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "UBRS RAID FARM , DPS COMPARISON ??",
-      "viewerCount": 1,
-      "startedAt": "2026-12-04T19:05:14Z",
-      "language": "en",
-      "tags": [
-        "Ελληνικά",
-        "English",
-        "paladin",
-        "wow",
-        "forever",
-        "levelup",
-        "farming",
-        "orde",
-        "fast",
-        "pvp"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cards_and_gachas-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/cards_and_gachas"
     }
   ]
 }
