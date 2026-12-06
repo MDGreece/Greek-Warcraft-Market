@@ -26,7 +26,7 @@
         "itemLevel": 291,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2026-12-06T08:00:29.760Z",
+        "updatedAt": "2026-12-06T20:50:20.827Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
@@ -40,7 +40,7 @@
         "raidKills": 0,
         "raidTotalBosses": 8,
         "raiderIoUpdatedAt": "2026-12-04T03:40:56.000Z",
-        "lastSuccessfulUpdateAt": "2026-12-06T08:00:29.760Z",
+        "lastSuccessfulUpdateAt": "2026-12-06T20:50:20.827Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -62,8 +62,8 @@
         "rosterUpdatedAt": "2026-10-29T17:28:27.567Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2026-12-06T08:00:00.779Z",
-        "updatedAt": "2026-12-06T08:00:33.482Z",
+        "lastSeenInRosterAt": "2026-12-06T20:49:53.083Z",
+        "updatedAt": "2026-12-06T20:50:23.861Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
@@ -79,7 +79,7 @@
         "raiderIoUpdatedAt": "2026-12-04T03:05:52.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2026-12-06T08:00:33.482Z"
+        "lastSuccessfulUpdateAt": "2026-12-06T20:50:23.861Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2026-12-06T08:14:02.718Z",
-    "updatedAt": "2026-12-06T08:14:02.718Z"
+    "createdAt": "2026-12-06T21:03:20.295Z",
+    "updatedAt": "2026-12-06T21:03:20.295Z"
   }
 ]
