@@ -26,7 +26,7 @@
         "itemLevel": 291,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2026-12-10T23:20:49.394Z",
+        "updatedAt": "2026-12-11T15:36:38.999Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
@@ -40,7 +40,7 @@
         "raidKills": 0,
         "raidTotalBosses": 8,
         "raiderIoUpdatedAt": "2026-12-04T03:40:56.000Z",
-        "lastSuccessfulUpdateAt": "2026-12-10T23:20:49.394Z",
+        "lastSuccessfulUpdateAt": "2026-12-11T15:36:38.999Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -62,24 +62,24 @@
         "rosterUpdatedAt": "2026-10-29T17:28:27.567Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2026-12-10T23:20:24.289Z",
-        "updatedAt": "2026-12-10T23:20:52.163Z",
+        "lastSeenInRosterAt": "2026-12-11T15:36:14.791Z",
+        "updatedAt": "2026-12-11T15:36:43.150Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
         "gender": "female",
         "achievementPoints": 35395,
-        "itemLevel": 335.625,
+        "itemLevel": 335,
         "raidKey": "the-venomous-abyss",
         "raidName": "The Venomous Abyss",
         "raidDifficulty": "Mythic",
         "raidKills": 7,
         "raidTotalBosses": 8,
         "thumbnailUrl": "https://render.worldofwarcraft.com/eu/character/silvermoon/116/206862964-avatar.jpg?alt=/wow/static/images/2d/avatar/52-1.jpg",
-        "raiderIoUpdatedAt": "2026-12-09T02:08:36.000Z",
+        "raiderIoUpdatedAt": "2026-12-11T00:47:35.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2026-12-10T23:20:52.163Z"
+        "lastSuccessfulUpdateAt": "2026-12-11T15:36:43.150Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2026-12-10T23:32:10.396Z",
-    "updatedAt": "2026-12-10T23:32:10.396Z"
+    "createdAt": "2026-12-11T15:48:30.600Z",
+    "updatedAt": "2026-12-11T15:48:30.600Z"
   }
 ]
