@@ -1,86 +1,84 @@
 {
-  "updatedAt": "2026-12-10T08:22:42.476Z",
+  "updatedAt": "2026-12-11T01:51:11.299Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319555299175",
-      "userId": "1100010133",
-      "userLogin": "k1llatvv",
-      "userName": "k1llatvv",
+      "id": "316320185554",
+      "userId": "43311451",
+      "userLogin": "tsigas",
+      "userName": "tsigas",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🔥💧 Killa assasino For the Horde  ✅ BRD JAIL  ⚔️  🔥💧Omae wa mou shindeiru  Nani  Rogue  60 LvL  PvP Server Guild <<GoNext>> ⚔️🗡️",
-      "viewerCount": 10,
-      "startedAt": "2026-12-10T05:18:12Z",
+      "title": "dungeonakia gia bis",
+      "viewerCount": 20,
+      "startedAt": "2026-12-10T17:10:56Z",
       "language": "el",
       "tags": [
-        "Greek",
-        "Dropsenabled",
-        "English",
-        "Ελληνικα",
-        "suport",
-        "worldofwarcraft",
-        "tank",
-        "Mythicplus",
         "Ελληνικά",
-        "wowforever"
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_k1llatvv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/k1llatvv"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsigas-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/tsigas"
     },
     {
-      "id": "319744832998",
-      "userId": "176930548",
-      "userLogin": "xzstance",
-      "userName": "Xzstance",
+      "id": "319755089254",
+      "userId": "729769477",
+      "userLogin": "z0gra",
+      "userName": "z0gra",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "[EN/GR] *Mic Muted - Music Vibes * Almost Ready ! Warrior  - PvP Rule Set",
-      "viewerCount": 1,
-      "startedAt": "2026-12-10T04:29:18Z",
+      "title": "WoW Forever PvP, From Zero to Hero",
+      "viewerCount": 7,
+      "startedAt": "2026-12-10T21:44:21Z",
       "language": "el",
       "tags": [
-        "Xzstance",
         "Ελληνικά",
-        "English",
-        "Mage",
-        "1vX",
-        "PvP",
-        "PvE",
-        "PvX",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "Warrior"
+        "wow",
+        "wowstreamer",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xzstance-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/xzstance"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/z0gra"
     },
     {
-      "id": "319744832998",
-      "userId": "176930548",
-      "userLogin": "xzstance",
-      "userName": "Xzstance",
+      "id": "319562876391",
+      "userId": "848000294",
+      "userLogin": "kounabee",
+      "userName": "Kounabee",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "[EN/GR] *Mic Muted - Music Vibes * Almost Ready ! Warrior  - PvP Rule Set",
+      "title": "The road of a lonely tank.. (day 40)",
       "viewerCount": 1,
-      "startedAt": "2026-12-10T04:29:18Z",
+      "startedAt": "2026-12-10T19:08:41Z",
       "language": "el",
       "tags": [
-        "Xzstance",
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kounabee"
+    },
+    {
+      "id": "319696321765",
+      "userId": "121154475",
+      "userLogin": "blindgeekiness",
+      "userName": "BlindGeekiness",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Nocturnal Pugs",
+      "viewerCount": 1,
+      "startedAt": "2026-12-11T01:08:36Z",
+      "language": "el",
+      "tags": [
+        "MythicPlusKeys",
         "Ελληνικά",
         "English",
-        "Mage",
-        "1vX",
-        "PvP",
-        "PvE",
-        "PvX",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "Warrior"
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xzstance-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/xzstance"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_blindgeekiness-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/blindgeekiness"
     }
   ]
 }
