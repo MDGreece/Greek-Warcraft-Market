@@ -595,9 +595,9 @@
           "realm": 130
         },
         "mythic": {
-          "world": 1713,
-          "region": 820,
-          "realm": 86
+          "world": 1739,
+          "region": 836,
+          "realm": 87
         }
       },
       "the-worldcore": {
@@ -733,8 +733,8 @@
           "realm": 70
         },
         "mythic": {
-          "world": 914,
-          "region": 479,
+          "world": 920,
+          "region": 484,
           "realm": 20
         }
       },
@@ -750,9 +750,9 @@
           "realm": 62
         },
         "mythic": {
-          "world": 1742,
-          "region": 840,
-          "realm": 58
+          "world": 1706,
+          "region": 820,
+          "realm": 56
         }
       },
       "the-worldcore": {
@@ -905,8 +905,8 @@
           "realm": 125
         },
         "mythic": {
-          "world": 2230,
-          "region": 1085,
+          "world": 2180,
+          "region": 1058,
           "realm": 105
         }
       },
@@ -1060,9 +1060,9 @@
           "realm": 110
         },
         "mythic": {
-          "world": 2041,
-          "region": 989,
-          "realm": 99
+          "world": 2057,
+          "region": 999,
+          "realm": 100
         }
       },
       "the-worldcore": {
@@ -1147,7 +1147,7 @@
           "realm": 146
         },
         "mythic": {
-          "world": 3358,
+          "world": 3359,
           "region": 1541,
           "realm": 87
         }
@@ -1181,8 +1181,8 @@
           "realm": 115
         },
         "mythic": {
-          "world": 4927,
-          "region": 2224,
+          "world": 4929,
+          "region": 2226,
           "realm": 98
         }
       },
@@ -1215,8 +1215,8 @@
           "realm": 84
         },
         "mythic": {
-          "world": 2905,
-          "region": 1325,
+          "world": 2913,
+          "region": 1331,
           "realm": 68
         }
       },
@@ -1302,7 +1302,7 @@
           "realm": 160
         },
         "mythic": {
-          "world": 3513,
+          "world": 3514,
           "region": 1583,
           "realm": 81
         }
@@ -1370,9 +1370,9 @@
           "realm": 155
         },
         "mythic": {
-          "world": 3813,
-          "region": 1693,
-          "realm": 97
+          "world": 3814,
+          "region": 1694,
+          "realm": 98
         }
       },
       "the-worldcore": {
@@ -2145,7 +2145,7 @@
           "realm": 153
         },
         "mythic": {
-          "world": 5589,
+          "world": 5590,
           "region": 2385,
           "realm": 138
         }
@@ -2266,8 +2266,8 @@
           "realm": 146
         },
         "mythic": {
-          "world": 4423,
-          "region": 1970,
+          "world": 4425,
+          "region": 1972,
           "realm": 90
         }
       },
@@ -2300,8 +2300,8 @@
           "realm": 125
         },
         "mythic": {
-          "world": 4777,
-          "region": 2052,
+          "world": 4780,
+          "region": 2054,
           "realm": 101
         }
       },
@@ -2445,7 +2445,7 @@
       },
       "the-venomous-abyss": {
         "normal": {
-          "world": 16028,
+          "world": 16030,
           "region": 6289,
           "realm": 72
         },
@@ -2743,8 +2743,8 @@
           "realm": 4
         },
         "heroic": {
-          "world": 11578,
-          "region": 4375,
+          "world": 11586,
+          "region": 4377,
           "realm": 23
         },
         "mythic": {
@@ -2760,7 +2760,7 @@
           "realm": 18
         },
         "heroic": {
-          "world": 13086,
+          "world": 13087,
           "region": 4999,
           "realm": 27
         },
@@ -2886,8 +2886,8 @@
           "realm": 122
         },
         "mythic": {
-          "world": 4936,
-          "region": 2228,
+          "world": 4938,
+          "region": 2230,
           "realm": 99
         }
       },
@@ -3036,8 +3036,8 @@
           "realm": 12
         },
         "heroic": {
-          "world": 13625,
-          "region": 5266,
+          "world": 13627,
+          "region": 5267,
           "realm": 284
         },
         "mythic": {
@@ -3075,7 +3075,7 @@
           "realm": 225
         },
         "mythic": {
-          "world": 5575,
+          "world": 5576,
           "region": 2379,
           "realm": 136
         }
@@ -3220,13 +3220,13 @@
       },
       "the-venomous-abyss": {
         "normal": {
-          "world": 16357,
+          "world": 16359,
           "region": 6400,
           "realm": 310
         },
         "heroic": {
-          "world": 15440,
-          "region": 5852,
+          "world": 15442,
+          "region": 5853,
           "realm": 305
         },
         "mythic": {
@@ -3690,8 +3690,8 @@
           "realm": 0
         },
         "heroic": {
-          "world": 15359,
-          "region": 5817,
+          "world": 15360,
+          "region": 5818,
           "realm": 175
         },
         "mythic": {
@@ -3971,9 +3971,9 @@
           "realm": 95
         },
         "mythic": {
-          "world": 4236,
-          "region": 1869,
-          "realm": 104
+          "world": 4239,
+          "region": 1872,
+          "realm": 105
         }
       },
       "the-unbinding-of-kithix": {
@@ -4005,9 +4005,9 @@
           "realm": 55
         },
         "mythic": {
-          "world": 2511,
-          "region": 1116,
-          "realm": 53
+          "world": 2204,
+          "region": 1072,
+          "realm": 49
         }
       },
       "the-worldcore": {
