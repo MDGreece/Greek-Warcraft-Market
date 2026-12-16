@@ -26,7 +26,7 @@
         "itemLevel": 291,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2026-12-15T14:18:56.260Z",
+        "updatedAt": "2026-12-16T08:46:25.373Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
@@ -40,7 +40,7 @@
         "raidKills": 0,
         "raidTotalBosses": 8,
         "raiderIoUpdatedAt": "2026-12-12T04:11:40.000Z",
-        "lastSuccessfulUpdateAt": "2026-12-15T14:18:56.260Z",
+        "lastSuccessfulUpdateAt": "2026-12-16T08:46:25.373Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -62,8 +62,8 @@
         "rosterUpdatedAt": "2026-10-29T17:28:27.567Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2026-12-15T14:18:26.425Z",
-        "updatedAt": "2026-12-15T14:19:00.900Z",
+        "lastSeenInRosterAt": "2026-12-16T08:45:56.986Z",
+        "updatedAt": "2026-12-16T08:46:29.464Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
@@ -76,10 +76,10 @@
         "raidKills": 7,
         "raidTotalBosses": 8,
         "thumbnailUrl": "https://render.worldofwarcraft.com/eu/character/silvermoon/116/206862964-avatar.jpg?alt=/wow/static/images/2d/avatar/52-1.jpg",
-        "raiderIoUpdatedAt": "2026-12-11T00:47:35.000Z",
+        "raiderIoUpdatedAt": "2026-12-16T02:38:41.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2026-12-15T14:19:00.900Z"
+        "lastSuccessfulUpdateAt": "2026-12-16T08:46:29.464Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2026-12-15T14:32:53.516Z",
-    "updatedAt": "2026-12-15T14:32:53.516Z"
+    "createdAt": "2026-12-16T08:58:45.479Z",
+    "updatedAt": "2026-12-16T08:58:45.479Z"
   }
 ]
