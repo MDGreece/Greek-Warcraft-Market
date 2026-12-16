@@ -20,6 +20,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
         "total_bosses": 1,
@@ -82,6 +89,23 @@
           "world": 850,
           "region": 122,
           "realm": 5
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -175,6 +199,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
         "total_bosses": 1,
@@ -237,6 +268,23 @@
           "world": 5249,
           "region": 2186,
           "realm": 99
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -330,6 +378,13 @@
         "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
         "total_bosses": 1,
@@ -378,6 +433,23 @@
         }
       },
       "sporefall": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
         "normal": {
           "world": 0,
           "region": 0,
@@ -485,6 +557,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
         "total_bosses": 1,
@@ -549,6 +628,23 @@
           "realm": 75
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 3392,
@@ -595,7 +691,7 @@
           "realm": 130
         },
         "mythic": {
-          "world": 1756,
+          "world": 1778,
           "region": 842,
           "realm": 87
         }
@@ -639,6 +735,13 @@
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
@@ -704,6 +807,23 @@
           "realm": 7
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 0,
@@ -733,7 +853,7 @@
           "realm": 70
         },
         "mythic": {
-          "world": 926,
+          "world": 931,
           "region": 485,
           "realm": 20
         }
@@ -750,7 +870,7 @@
           "realm": 62
         },
         "mythic": {
-          "world": 1725,
+          "world": 1751,
           "region": 826,
           "realm": 56
         }
@@ -794,6 +914,13 @@
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
@@ -859,6 +986,23 @@
           "realm": 125
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 7030,
@@ -905,7 +1049,7 @@
           "realm": 125
         },
         "mythic": {
-          "world": 2195,
+          "world": 2202,
           "region": 1059,
           "realm": 105
         }
@@ -949,6 +1093,13 @@
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
@@ -1014,6 +1165,23 @@
           "realm": 72
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 3189,
@@ -1060,7 +1228,7 @@
           "realm": 110
         },
         "mythic": {
-          "world": 2067,
+          "world": 2078,
           "region": 999,
           "realm": 100
         }
@@ -1104,6 +1272,13 @@
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
@@ -1169,6 +1344,23 @@
           "realm": 83
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 7187,
@@ -1215,7 +1407,7 @@
           "realm": 84
         },
         "mythic": {
-          "world": 2916,
+          "world": 2920,
           "region": 1332,
           "realm": 68
         }
@@ -1259,6 +1451,13 @@
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
@@ -1324,6 +1523,23 @@
           "realm": 141
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 6273,
@@ -1370,7 +1586,7 @@
           "realm": 155
         },
         "mythic": {
-          "world": 3814,
+          "world": 3816,
           "region": 1694,
           "realm": 98
         }
@@ -1409,6 +1625,13 @@
         "mythic_bosses_killed": 5
       },
       "sporefall": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
+      "the-gearhold": {
         "summary": "0/1 N",
         "total_bosses": 1,
         "normal_bosses_killed": 0,
@@ -1463,6 +1686,23 @@
         }
       },
       "sporefall": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
         "normal": {
           "world": 0,
           "region": 0,
@@ -1570,6 +1810,13 @@
         "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 M",
         "total_bosses": 1,
@@ -1618,6 +1865,23 @@
         }
       },
       "sporefall": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
         "normal": {
           "world": 0,
           "region": 0,
@@ -1725,6 +1989,13 @@
         "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "0/1 N",
         "total_bosses": 1,
@@ -1773,6 +2044,23 @@
         }
       },
       "sporefall": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
         "normal": {
           "world": 0,
           "region": 0,
@@ -1880,6 +2168,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
         "total_bosses": 1,
@@ -1939,9 +2234,26 @@
           "realm": 51
         },
         "mythic": {
-          "world": 6943,
+          "world": 6944,
           "region": 2805,
           "realm": 76
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -2035,6 +2347,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
         "total_bosses": 1,
@@ -2097,6 +2416,23 @@
           "world": 6269,
           "region": 2534,
           "realm": 133
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -2190,6 +2526,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
         "total_bosses": 1,
@@ -2254,6 +2597,23 @@
           "realm": 109
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 9936,
@@ -2300,7 +2660,7 @@
           "realm": 125
         },
         "mythic": {
-          "world": 4780,
+          "world": 4782,
           "region": 2054,
           "realm": 101
         }
@@ -2343,6 +2703,13 @@
         "total_bosses": 1,
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
+        "mythic_bosses_killed": 0
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
@@ -2409,6 +2776,23 @@
           "realm": 0
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 0,
@@ -2445,7 +2829,7 @@
       },
       "the-venomous-abyss": {
         "normal": {
-          "world": 16032,
+          "world": 16033,
           "region": 6290,
           "realm": 72
         },
@@ -2498,6 +2882,13 @@
         "total_bosses": 1,
         "normal_bosses_killed": 1,
         "heroic_bosses_killed": 1,
+        "mythic_bosses_killed": 0
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
@@ -2557,6 +2948,23 @@
           "world": 7836,
           "region": 3175,
           "realm": 100
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         },
         "mythic": {
           "world": 0,
@@ -2655,6 +3063,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
         "total_bosses": 1,
@@ -2697,7 +3112,7 @@
           "realm": 19
         },
         "mythic": {
-          "world": 9024,
+          "world": 9025,
           "region": 3789,
           "realm": 8
         }
@@ -2714,9 +3129,26 @@
           "realm": 10
         },
         "mythic": {
-          "world": 7039,
+          "world": 7040,
           "region": 2861,
           "realm": 6
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -2743,7 +3175,7 @@
           "realm": 4
         },
         "heroic": {
-          "world": 11591,
+          "world": 11596,
           "region": 4380,
           "realm": 23
         },
@@ -2760,8 +3192,8 @@
           "realm": 18
         },
         "heroic": {
-          "world": 13094,
-          "region": 5003,
+          "world": 13102,
+          "region": 5005,
           "realm": 27
         },
         "mythic": {
@@ -2808,6 +3240,13 @@
         "total_bosses": 1,
         "normal_bosses_killed": 0,
         "heroic_bosses_killed": 1,
+        "mythic_bosses_killed": 0
+      },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
       "the-tidebound-grotto": {
@@ -2867,6 +3306,23 @@
           "world": 11786,
           "region": 4680,
           "realm": 136
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         },
         "mythic": {
           "world": 0,
@@ -2965,6 +3421,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 N",
         "total_bosses": 1,
@@ -3007,7 +3470,7 @@
           "realm": 234
         },
         "mythic": {
-          "world": 8957,
+          "world": 8958,
           "region": 3761,
           "realm": 215
         }
@@ -3024,9 +3487,26 @@
           "realm": 43
         },
         "mythic": {
-          "world": 7206,
+          "world": 7207,
           "region": 2943,
           "realm": 161
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -3036,7 +3516,7 @@
           "realm": 12
         },
         "heroic": {
-          "world": 13627,
+          "world": 13629,
           "region": 5267,
           "realm": 284
         },
@@ -3120,6 +3600,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "0/1 N",
         "total_bosses": 1,
@@ -3162,7 +3649,7 @@
           "realm": 256
         },
         "mythic": {
-          "world": 9254,
+          "world": 9255,
           "region": 3883,
           "realm": 227
         }
@@ -3177,6 +3664,23 @@
           "world": 8182,
           "region": 3520,
           "realm": 195
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         },
         "mythic": {
           "world": 0,
@@ -3220,12 +3724,12 @@
       },
       "the-venomous-abyss": {
         "normal": {
-          "world": 16360,
+          "world": 16361,
           "region": 6400,
           "realm": 310
         },
         "heroic": {
-          "world": 15444,
+          "world": 15447,
           "region": 5854,
           "realm": 305
         },
@@ -3275,6 +3779,13 @@
         "heroic_bosses_killed": 1,
         "mythic_bosses_killed": 1
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
         "total_bosses": 1,
@@ -3317,7 +3828,7 @@
           "realm": 232
         },
         "mythic": {
-          "world": 8950,
+          "world": 8951,
           "region": 3756,
           "realm": 220
         }
@@ -3337,6 +3848,23 @@
           "world": 6070,
           "region": 2458,
           "realm": 171
+        }
+      },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
         }
       },
       "the-tidebound-grotto": {
@@ -3430,6 +3958,13 @@
         "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "0/1 N",
         "total_bosses": 1,
@@ -3478,6 +4013,23 @@
         }
       },
       "sporefall": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
         "normal": {
           "world": 0,
           "region": 0,
@@ -3585,6 +4137,13 @@
         "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "0/1 N",
         "total_bosses": 1,
@@ -3649,6 +4208,23 @@
           "realm": 0
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 0,
@@ -3690,7 +4266,7 @@
           "realm": 0
         },
         "heroic": {
-          "world": 15362,
+          "world": 15365,
           "region": 5819,
           "realm": 175
         },
@@ -3734,6 +4310,13 @@
         "mythic_bosses_killed": 0
       },
       "sporefall": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
+      "the-gearhold": {
         "summary": "0/1 N",
         "total_bosses": 1,
         "normal_bosses_killed": 0,
@@ -3788,6 +4371,23 @@
         }
       },
       "sporefall": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
+      "the-gearhold": {
         "normal": {
           "world": 0,
           "region": 0,
@@ -3895,6 +4495,13 @@
         "heroic_bosses_killed": 0,
         "mythic_bosses_killed": 0
       },
+      "the-gearhold": {
+        "summary": "0/1 N",
+        "total_bosses": 1,
+        "normal_bosses_killed": 0,
+        "heroic_bosses_killed": 0,
+        "mythic_bosses_killed": 0
+      },
       "the-tidebound-grotto": {
         "summary": "1/1 H",
         "total_bosses": 1,
@@ -3959,6 +4566,23 @@
           "realm": 0
         }
       },
+      "the-gearhold": {
+        "normal": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "heroic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        },
+        "mythic": {
+          "world": 0,
+          "region": 0,
+          "realm": 0
+        }
+      },
       "the-tidebound-grotto": {
         "normal": {
           "world": 7078,
@@ -4005,7 +4629,7 @@
           "realm": 55
         },
         "mythic": {
-          "world": 2217,
+          "world": 2226,
           "region": 1073,
           "realm": 49
         }
