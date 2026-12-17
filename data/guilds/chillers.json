@@ -38,117 +38,68 @@
       "GR": "11"
     },
     "The Venomous Abyss": {
-      "progress": "3/8 M",
-      "WR": "3965",
+      "progress": "4/8 M",
+      "WR": "3820",
       "GR": "-"
     }
   },
   "roster": {
     "tanks": [
       {
-        "name": "Lefkaron",
-        "realm": "Ravencrest",
-        "class": "DeathKnight",
-        "spec": "Blood",
+        "name": "Liossotisa",
+        "realm": "Silvermoon",
+        "class": "Paladin",
+        "spec": "Protection",
         "reports": 1
       },
       {
-        "name": "Melikish",
-        "realm": "Silvermoon",
-        "class": "DemonHunter",
-        "spec": "Vengeance",
-        "reports": 1
+        "name": "Mojontin",
+        "realm": "Kazzak",
+        "class": "Paladin",
+        "spec": "Protection",
+        "reports": 3
       },
       {
         "name": "Morfesa",
         "realm": "TarrenMill",
         "class": "Druid",
         "spec": "Guardian",
-        "reports": 10
-      },
-      {
-        "name": "Nahimoki",
-        "realm": "Silvermoon",
-        "class": "Monk",
-        "spec": "Brewmaster",
-        "reports": 1
-      },
-      {
-        "name": "Therolir",
-        "realm": "Sylvanas",
-        "class": "Druid",
-        "spec": "Guardian",
         "reports": 3
+      },
+      {
+        "name": "Paladinho",
+        "realm": "Lightning'sBlade",
+        "class": "Paladin",
+        "spec": "Protection",
+        "reports": 1
       },
       {
         "name": "Zerkosmk",
         "realm": "TwistingNether",
         "class": "Monk",
         "spec": "Brewmaster",
-        "reports": 7
+        "reports": 1
       }
     ],
     "healers": [
       {
-        "name": "Akallabethh",
-        "realm": "Silvermoon",
-        "class": "Evoker",
-        "spec": "Preservation",
-        "reports": 5
-      },
-      {
-        "name": "Erimitis",
-        "realm": "Silvermoon",
-        "class": "Monk",
-        "spec": "Mistweaver",
-        "reports": 1
-      },
-      {
-        "name": "Healthowner",
-        "realm": "Silvermoon",
-        "class": "Druid",
-        "spec": "Restoration",
-        "reports": 1
-      },
-      {
-        "name": "Hoodtotem",
-        "realm": "Silvermoon",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "reports": 5
-      },
-      {
-        "name": "Jisalia",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "reports": 7
-      },
-      {
-        "name": "Mojontin",
+        "name": "Mpournouzi",
         "realm": "Kazzak",
-        "class": "Paladin",
-        "spec": "Holy",
-        "reports": 9
+        "class": "Priest",
+        "spec": "Discipline",
+        "reports": 2
       },
       {
         "name": "Nantina",
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 7
+        "reports": 1
       },
       {
         "name": "Plutonas",
         "realm": "TarrenMill",
         "class": "Priest",
-        "spec": "Holy",
-        "reports": 9
-      },
-      {
-        "name": "Poseri",
-        "realm": "Sylvanas",
-        "class": "Paladin",
         "spec": "Holy",
         "reports": 1
       },
@@ -158,13 +109,6 @@
         "class": "Shaman",
         "spec": "Restoration",
         "reports": 2
-      },
-      {
-        "name": "Xartinos",
-        "realm": "Ragnaros",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "reports": 1
       }
     ],
     "dps": [
@@ -173,55 +117,20 @@
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Shadow",
-        "reports": 9
+        "reports": 1
       },
       {
         "name": "Akeginu",
         "realm": "Kazzak",
         "class": "Rogue",
         "spec": "Subtlety",
-        "reports": 9
-      },
-      {
-        "name": "Asimaroth",
-        "realm": "Silvermoon",
-        "class": "Shaman",
-        "spec": "Enhancement",
-        "reports": 5
-      },
-      {
-        "name": "Bhalrik",
-        "realm": "Sylvanas",
-        "class": "Hunter",
-        "spec": "Marksmanship",
         "reports": 1
       },
       {
-        "name": "Cptkrix",
+        "name": "Elraybdk",
         "realm": "Kazzak",
-        "class": "Priest",
-        "spec": "Shadow",
-        "reports": 3
-      },
-      {
-        "name": "Davellaros",
-        "realm": "Silvermoon",
-        "class": "Mage",
+        "class": "DeathKnight",
         "spec": "Frost",
-        "reports": 1
-      },
-      {
-        "name": "Elraymagus",
-        "realm": "Kazzak",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 1
-      },
-      {
-        "name": "Elraywar",
-        "realm": "Kazzak",
-        "class": "Warrior",
-        "spec": "Arms",
         "reports": 1
       },
       {
@@ -229,69 +138,34 @@
         "realm": "TwistingNether",
         "class": "Monk",
         "spec": "Windwalker",
-        "reports": 6
-      },
-      {
-        "name": "Goldgun",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 2
+        "reports": 1
       },
       {
         "name": "Heavyshade",
         "realm": "Silvermoon",
         "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 6
-      },
-      {
-        "name": "Hypnagogia",
-        "realm": "Silvermoon",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 2
-      },
-      {
-        "name": "Izú",
-        "realm": "TarrenMill",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 2
+        "reports": 1
       },
       {
         "name": "Katsvela",
         "realm": "Silvermoon",
         "class": "DemonHunter",
         "spec": "Devourer",
-        "reports": 8
+        "reports": 2
       },
       {
         "name": "Lockcaps",
         "realm": "Kazzak",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 1
+        "reports": 3
       },
       {
-        "name": "Manarileme",
-        "realm": "Silvermoon",
-        "class": "Priest",
-        "spec": "Shadow",
-        "reports": 1
-      },
-      {
-        "name": "Melenelol",
-        "realm": "Ravenholdt",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 6
-      },
-      {
-        "name": "Mythbreaker",
-        "realm": "Stormscale",
-        "class": "Shaman",
-        "spec": "Elemental",
+        "name": "Niná",
+        "realm": "Lightning'sBlade",
+        "class": "Hunter",
+        "spec": "BeastMastery",
         "reports": 1
       },
       {
@@ -299,48 +173,34 @@
         "realm": "TwistingNether",
         "class": "Hunter",
         "spec": "BeastMastery",
-        "reports": 8
+        "reports": 1
+      },
+      {
+        "name": "Poserou",
+        "realm": "Silvermoon",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "reports": 1
       },
       {
         "name": "Proikismenos",
         "realm": "Silvermoon",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 9
+        "reports": 1
       },
       {
         "name": "Rãmpage",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 8
-      },
-      {
-        "name": "Raspie",
-        "realm": "Silvermoon",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 10
+        "reports": 4
       },
       {
         "name": "Remedious",
         "realm": "ArgentDawn",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 9
-      },
-      {
-        "name": "Sakisafro",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 8
-      },
-      {
-        "name": "Secretbeach",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
         "reports": 1
       },
       {
@@ -348,66 +208,52 @@
         "realm": "Silvermoon",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 12
-      },
-      {
-        "name": "Skilcapp",
-        "realm": "Magtheridon",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "reports": 5
+        "reports": 3
       },
       {
         "name": "Suselakos",
         "realm": "Sylvanas",
         "class": "Hunter",
-        "spec": "Marksmanship",
-        "reports": 7
-      },
-      {
-        "name": "Thraxpanx",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 2
-      },
-      {
-        "name": "Vouturobebes",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "Survival",
+        "spec": "BeastMastery",
         "reports": 1
       },
       {
-        "name": "Xlimitzouras",
-        "realm": "Ravenholdt",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 7
+        "name": "Suzyq",
+        "realm": "Kazzak",
+        "class": "DemonHunter",
+        "spec": "Devourer",
+        "reports": 1
+      },
+      {
+        "name": "Tocopheryll",
+        "realm": "Kazzak",
+        "class": "Mage",
+        "spec": "Arcane",
+        "reports": 1
       },
       {
         "name": "Yakionigiri",
         "realm": "Silvermoon",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 6
+        "reports": 1
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/silvermoon/Chillers",
+    "profileUrl": "https://raiderio.com/guilds/eu/silvermoon/Chillers",
     "realm": "silvermoon",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.443Z"
+    "lastUpdated": "2026-12-17T21:19:49.528Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:28:09.066Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:09.403Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 713880,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 860,
+    "reportsChecked": 6,
+    "verifiedGuildMembers": 849,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "Chillers"
   }

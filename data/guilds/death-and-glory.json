@@ -12,10 +12,10 @@
   "weeklySchedule": "Τετάρτη-Πέμπτη-Δευτέρα",
   "RaidTimes": "20:00-23:30 Ελλάδας",
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/silvermoon/Death%20and%20Glory",
+    "profileUrl": "https://raiderio.com/guilds/eu/silvermoon/Death%20and%20Glory",
     "realm": "silvermoon",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.440Z"
+    "lastUpdated": "2026-12-17T21:19:49.525Z"
   },
   "warcraftLogs": {
     "guildName": "Death and Glory",
@@ -45,25 +45,46 @@
     },
     "The Venomous Abyss": {
       "progress": "8/8 M",
-      "WR": "351",
+      "WR": "352",
       "GR": "1"
     }
   },
   "roster": {
     "tanks": [
       {
+        "name": "Alfagreek",
+        "realm": "Kazzak",
+        "class": "Monk",
+        "spec": "Brewmaster",
+        "reports": 13
+      },
+      {
+        "name": "Alfaknight",
+        "realm": "Kazzak",
+        "class": "DeathKnight",
+        "spec": "Blood",
+        "reports": 6
+      },
+      {
+        "name": "Barathórn",
+        "realm": "Silvermoon",
+        "class": "Druid",
+        "spec": "Guardian",
+        "reports": 5
+      },
+      {
         "name": "Drinktforget",
         "realm": "Silvermoon",
         "class": "Monk",
         "spec": "Brewmaster",
-        "reports": 18
+        "reports": 2
       },
       {
         "name": "Sapioxeris",
         "realm": "Silvermoon",
         "class": "DeathKnight",
         "spec": "Blood",
-        "reports": 18
+        "reports": 14
       }
     ],
     "healers": [
@@ -72,141 +93,134 @@
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 18
-      },
-      {
-        "name": "Alentors",
-        "realm": "TwistingNether",
-        "class": "Druid",
-        "spec": "Restoration",
-        "reports": 2
-      },
-      {
-        "name": "Aquiru",
-        "realm": "Silvermoon",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "reports": 1
+        "reports": 14
       },
       {
         "name": "Dojamoo",
         "realm": "Ragnaros",
         "class": "Paladin",
         "spec": "Holy",
-        "reports": 18
+        "reports": 13
       },
       {
         "name": "Kontostoupys",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 8
-      },
-      {
-        "name": "Limpoh",
-        "realm": "TwistingNether",
-        "class": "Priest",
-        "spec": "Holy",
-        "reports": 3
+        "reports": 10
       },
       {
         "name": "Nekyfotm",
         "realm": "TwistingNether",
         "class": "Evoker",
         "spec": "Preservation",
-        "reports": 18
+        "reports": 13
       },
       {
         "name": "Paliathropos",
         "realm": "Silvermoon",
         "class": "Paladin",
         "spec": "Holy",
-        "reports": 9
+        "reports": 3
       },
       {
         "name": "Psyckosis",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 4
+        "reports": 10
+      },
+      {
+        "name": "Reujo",
+        "realm": "TwistingNether",
+        "class": "Monk",
+        "spec": "Mistweaver",
+        "reports": 5
+      },
+      {
+        "name": "Wtspi",
+        "realm": "Ragnaros",
+        "class": "Priest",
+        "spec": "Holy",
+        "reports": 3
       }
     ],
     "dps": [
       {
-        "name": "Antimetrino",
-        "realm": "Silvermoon",
+        "name": "Bizelii",
+        "realm": "TarrenMill",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 2
+        "reports": 6
       },
       {
-        "name": "Bolbis",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 5
+        "name": "Caoliastrasz",
+        "realm": "Silvermoon",
+        "class": "Evoker",
+        "spec": "Augmentation",
+        "reports": 10
       },
       {
         "name": "Dagouor",
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 4
+        "reports": 13
       },
       {
-        "name": "Elizabéth",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 1
+        "name": "Deathguard",
+        "realm": "LaughingSkull",
+        "class": "DeathKnight",
+        "spec": "Unholy",
+        "reports": 2
       },
       {
-        "name": "Elroàr",
-        "realm": "Silvermoon",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 1
+        "name": "Fleshunter",
+        "realm": "TwistingNether",
+        "class": "DeathKnight",
+        "spec": "Unholy",
+        "reports": 6
       },
       {
         "name": "Hamourampi",
         "realm": "Kazzak",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 18
+        "reports": 13
       },
       {
         "name": "Iverson",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 3
+        "reports": 1
       },
       {
         "name": "Kuedonn",
         "realm": "Silvermoon",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 18
+        "reports": 11
+      },
+      {
+        "name": "Kuegnomed",
+        "realm": "Silvermoon",
+        "class": "Warrior",
+        "spec": "Arms",
+        "reports": 8
       },
       {
         "name": "Lioxasbratb",
         "realm": "Silvermoon",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 17
+        "reports": 12
       },
       {
         "name": "Makampo",
         "realm": "Kazzak",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 5
-      },
-      {
-        "name": "Makrinos",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "BeastMastery",
         "reports": 4
       },
       {
@@ -214,137 +228,165 @@
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 15
+        "reports": 14
       },
       {
-        "name": "Maousuktwice",
-        "realm": "Silvermoon",
-        "class": "Druid",
-        "spec": "Balance",
-        "reports": 4
-      },
-      {
-        "name": "Meghstånas",
-        "realm": "Silvermoon",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 16
-      },
-      {
-        "name": "Mksdh",
-        "realm": "TarrenMill",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 18
-      },
-      {
-        "name": "Oranormi",
-        "realm": "TarrenMill",
-        "class": "Evoker",
-        "spec": "Devastation",
-        "reports": 6
-      },
-      {
-        "name": "Prosexteme",
-        "realm": "Kazzak",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 17
-      },
-      {
-        "name": "Quoruxz",
-        "realm": "Silvermoon",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 18
-      },
-      {
-        "name": "Ralêz",
-        "realm": "Silvermoon",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "reports": 18
-      },
-      {
-        "name": "Scuffedaim",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "Marksmanship",
-        "reports": 18
-      },
-      {
-        "name": "Snrm",
-        "realm": "Kazzak",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 18
-      },
-      {
-        "name": "Solfege",
-        "realm": "Silvermoon",
-        "class": "Priest",
-        "spec": "Shadow",
-        "reports": 15
-      },
-      {
-        "name": "Takks",
-        "realm": "Silvermoon",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 6
-      },
-      {
-        "name": "Takuruadh",
+        "name": "Malioss",
         "realm": "Silvermoon",
         "class": "DemonHunter",
         "spec": "Devourer",
         "reports": 1
       },
       {
+        "name": "Maousuktwice",
+        "realm": "Silvermoon",
+        "class": "Druid",
+        "spec": "Balance",
+        "reports": 15
+      },
+      {
+        "name": "Meghstånas",
+        "realm": "Silvermoon",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "reports": 3
+      },
+      {
+        "name": "Mòra",
+        "realm": "Silvermoon",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "reports": 1
+      },
+      {
+        "name": "Nekydeath",
+        "realm": "TwistingNether",
+        "class": "DeathKnight",
+        "spec": "Frost",
+        "reports": 7
+      },
+      {
+        "name": "Oranormi",
+        "realm": "TarrenMill",
+        "class": "Evoker",
+        "spec": "Devastation",
+        "reports": 11
+      },
+      {
+        "name": "Prosexteme",
+        "realm": "Kazzak",
+        "class": "Warrior",
+        "spec": "Arms",
+        "reports": 2
+      },
+      {
+        "name": "Quoruxz",
+        "realm": "Silvermoon",
+        "class": "Mage",
+        "spec": "Arcane",
+        "reports": 11
+      },
+      {
+        "name": "Scuffedaim",
+        "realm": "Silvermoon",
+        "class": "Hunter",
+        "spec": "BeastMastery",
+        "reports": 15
+      },
+      {
+        "name": "Skibidiblind",
+        "realm": "TwistingNether",
+        "class": "DemonHunter",
+        "spec": "Havoc",
+        "reports": 4
+      },
+      {
+        "name": "Snrm",
+        "realm": "Kazzak",
+        "class": "Mage",
+        "spec": "Arcane",
+        "reports": 9
+      },
+      {
+        "name": "Solfege",
+        "realm": "Silvermoon",
+        "class": "Priest",
+        "spec": "Shadow",
+        "reports": 8
+      },
+      {
+        "name": "Takks",
+        "realm": "Silvermoon",
+        "class": "Warrior",
+        "spec": "Arms",
+        "reports": 1
+      },
+      {
+        "name": "Takuruadh",
+        "realm": "Silvermoon",
+        "class": "DemonHunter",
+        "spec": "Devourer",
+        "reports": 7
+      },
+      {
         "name": "Toubaneiros",
         "realm": "Kazzak",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 8
+        "reports": 7
       },
       {
         "name": "Trollingrn",
         "realm": "Ragnaros",
         "class": "Warlock",
         "spec": "Affliction",
-        "reports": 6
+        "reports": 12
       },
       {
         "name": "Tsiflok",
         "realm": "TwistingNether",
         "class": "Warlock",
-        "spec": "Affliction",
-        "reports": 18
+        "spec": "Demonology",
+        "reports": 14
+      },
+      {
+        "name": "Tsifmago",
+        "realm": "TwistingNether",
+        "class": "Mage",
+        "spec": "Arcane",
+        "reports": 2
+      },
+      {
+        "name": "Venida",
+        "realm": "Kazzak",
+        "class": "Warlock",
+        "spec": "Demonology",
+        "reports": 3
       },
       {
         "name": "Xaliamoutris",
         "realm": "Kazzak",
         "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 2
+        "spec": "Affliction",
+        "reports": 12
       },
       {
         "name": "Xlepa",
         "realm": "TwistingNether",
         "class": "DeathKnight",
         "spec": "Frost",
-        "reports": 18
+        "reports": 15
       }
     ]
   },
-  "rosterUpdatedAt": "2026-10-29T17:28:20.532Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:21.608Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 312193,
     "activeDays": 45,
     "minimumReports": 1,
     "reportsChecked": 18,
-    "verifiedGuildMembers": 935,
+    "verifiedGuildMembers": 946,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "Death and Glory"
   }

@@ -38,128 +38,121 @@
       "GR": "9"
     },
     "The Venomous Abyss": {
-      "progress": "5/8 M",
-      "WR": "2398",
+      "progress": "7/8 M",
+      "WR": "2169",
       "GR": "-"
     }
   },
   "roster": {
     "tanks": [
       {
+        "name": "Fenshield",
+        "realm": "TarrenMill",
+        "class": "Paladin",
+        "spec": "Protection",
+        "reports": 5
+      },
+      {
         "name": "Noodlegrip",
         "realm": "Ravencrest",
         "class": "DeathKnight",
         "spec": "Blood",
-        "reports": 14
+        "reports": 2
       },
       {
         "name": "Phenrix",
         "realm": "TarrenMill",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 1
+        "reports": 3
       },
       {
         "name": "Pinwfix",
         "realm": "Stormscale",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 15
+        "reports": 11
+      },
+      {
+        "name": "Warliban",
+        "realm": "TarrenMill",
+        "class": "DeathKnight",
+        "spec": "Blood",
+        "reports": 2
       }
     ],
     "healers": [
-      {
-        "name": "Darthveigar",
-        "realm": "TwistingNether",
-        "class": "Priest",
-        "spec": "Discipline",
-        "reports": 1
-      },
-      {
-        "name": "Dinoula",
-        "realm": "TwistingNether",
-        "class": "Druid",
-        "spec": "Restoration",
-        "reports": 1
-      },
       {
         "name": "Drakoulinia",
         "realm": "TarrenMill",
         "class": "Evoker",
         "spec": "Preservation",
-        "reports": 11
+        "reports": 7
       },
       {
         "name": "Epifanios",
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 15
+        "reports": 12
+      },
+      {
+        "name": "Fenrix",
+        "realm": "TarrenMill",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "reports": 2
       },
       {
         "name": "Filtráki",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Holy",
-        "reports": 15
-      },
-      {
-        "name": "Keepriest",
-        "realm": "Stormscale",
-        "class": "Priest",
-        "spec": "Discipline",
-        "reports": 8
+        "reports": 11
       },
       {
         "name": "Ramelitsa",
         "realm": "TarrenMill",
         "class": "Paladin",
         "spec": "Holy",
-        "reports": 15
+        "reports": 12
+      },
+      {
+        "name": "Sôprano",
+        "realm": "TarrenMill",
+        "class": "Druid",
+        "spec": "Restoration",
+        "reports": 5
       }
     ],
     "dps": [
       {
-        "name": "Arleighburke",
-        "realm": "TwistingNether",
+        "name": "Anubanub",
+        "realm": "Silvermoon",
         "class": "Hunter",
-        "spec": "Marksmanship",
-        "reports": 4
+        "spec": "BeastMastery",
+        "reports": 7
       },
       {
-        "name": "Deathbagua",
-        "realm": "TarrenMill",
-        "class": "DeathKnight",
-        "spec": "Frost",
-        "reports": 3
+        "name": "Darthveigar",
+        "realm": "TwistingNether",
+        "class": "Priest",
+        "spec": "Shadow",
+        "reports": 2
       },
       {
         "name": "Démian",
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 15
-      },
-      {
-        "name": "Draksíe",
-        "realm": "TarrenMill",
-        "class": "Hunter",
-        "spec": "Survival",
-        "reports": 7
+        "reports": 12
       },
       {
         "name": "Elfhron",
         "realm": "Silvermoon",
         "class": "Hunter",
         "spec": "BeastMastery",
-        "reports": 14
-      },
-      {
-        "name": "Elfhron",
-        "realm": "Kazzak",
-        "class": "Warrior",
-        "spec": "Fury",
-        "reports": 2
+        "reports": 9
       },
       {
         "name": "Falgidron",
@@ -169,161 +162,105 @@
         "reports": 12
       },
       {
-        "name": "Fenrix",
-        "realm": "TarrenMill",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 14
-      },
-      {
-        "name": "Gnuke",
-        "realm": "Draenor",
-        "class": "DeathKnight",
-        "spec": "Unholy",
-        "reports": 1
-      },
-      {
         "name": "Gothdor",
         "realm": "TarrenMill",
         "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 15
+        "spec": "Affliction",
+        "reports": 12
       },
       {
         "name": "Íntro",
         "realm": "TarrenMill",
         "class": "Rogue",
         "spec": "Subtlety",
-        "reports": 15
-      },
-      {
-        "name": "Iridadh",
-        "realm": "Sylvanas",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 3
-      },
-      {
-        "name": "Kardasi",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 14
+        "reports": 11
       },
       {
         "name": "Kavladxd",
         "realm": "TarrenMill",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 3
+        "reports": 10
       },
       {
         "name": "Koftisdh",
         "realm": "TarrenMill",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 13
+        "reports": 6
       },
       {
         "name": "Mendorxd",
         "realm": "TarrenMill",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 15
+        "reports": 12
       },
       {
         "name": "Metabatt",
         "realm": "TwistingNether",
         "class": "DemonHunter",
         "spec": "Devourer",
-        "reports": 15
-      },
-      {
-        "name": "Mokinha",
-        "realm": "Silvermoon",
-        "class": "Rogue",
-        "spec": "Assassination",
-        "reports": 11
-      },
-      {
-        "name": "Pipetos",
-        "realm": "Ragnaros",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 2
+        "reports": 12
       },
       {
         "name": "Recrucified",
         "realm": "Ragnaros",
         "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 14
-      },
-      {
-        "name": "Refreshment",
-        "realm": "TwistingNether",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 3
+        "spec": "Affliction",
+        "reports": 9
       },
       {
         "name": "Servium",
         "realm": "Thrall",
         "class": "Monk",
         "spec": "Windwalker",
-        "reports": 15
+        "reports": 12
       },
       {
         "name": "Shockìra",
         "realm": "Kazzak",
         "class": "Shaman",
         "spec": "Enhancement",
-        "reports": 13
+        "reports": 11
       },
       {
         "name": "Sofron",
         "realm": "Stormscale",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 15
+        "reports": 9
       },
       {
         "name": "Sotmage",
         "realm": "TarrenMill",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 13
-      },
-      {
-        "name": "Wartsil",
-        "realm": "Draenor",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 1
+        "reports": 12
       },
       {
         "name": "Zilard",
         "realm": "Kazzak",
         "class": "Evoker",
         "spec": "Devastation",
-        "reports": 13
+        "reports": 11
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/tarren-mill/SoE%20Reborn",
+    "profileUrl": "https://raiderio.com/guilds/eu/tarren-mill/SoE%20Reborn",
     "realm": "tarren-mill",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.442Z"
+    "lastUpdated": "2026-12-17T21:19:49.527Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:29:44.007Z",
+  "rosterUpdatedAt": "2026-12-17T21:21:25.000Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 583338,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 550,
+    "reportsChecked": 12,
+    "verifiedGuildMembers": 560,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "SOE Reborn"
   }

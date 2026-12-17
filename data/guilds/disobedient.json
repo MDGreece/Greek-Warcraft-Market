@@ -38,8 +38,8 @@
       "GR": "2"
     },
     "The Venomous Abyss": {
-      "progress": "7/8 M",
-      "WR": "442",
+      "progress": "8/8 M",
+      "WR": "468",
       "GR": "-"
     }
   },
@@ -50,21 +50,14 @@
         "realm": "TwistingNether",
         "class": "DeathKnight",
         "spec": "Blood",
-        "reports": 17
+        "reports": 5
       },
       {
         "name": "Cuteholy",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 14
-      },
-      {
-        "name": "Cutewalker",
-        "realm": "TwistingNether",
-        "class": "Monk",
-        "spec": "Brewmaster",
-        "reports": 4
+        "reports": 5
       }
     ],
     "healers": [
@@ -73,257 +66,201 @@
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 15
+        "reports": 3
       },
       {
-        "name": "Blazefist",
-        "realm": "TwistingNether",
-        "class": "Monk",
-        "spec": "Mistweaver",
-        "reports": 15
-      },
-      {
-        "name": "Blazepala",
+        "name": "Babodin",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Holy",
         "reports": 5
       },
       {
+        "name": "Blazefist",
+        "realm": "TwistingNether",
+        "class": "Monk",
+        "spec": "Mistweaver",
+        "reports": 4
+      },
+      {
+        "name": "Blazepala",
+        "realm": "TwistingNether",
+        "class": "Paladin",
+        "spec": "Holy",
+        "reports": 1
+      },
+      {
         "name": "Jeicore",
         "realm": "TwistingNether",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 18
+        "reports": 5
       },
       {
         "name": "Ramrobinson",
         "realm": "Ravencrest",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 18
-      },
-      {
-        "name": "Seridna",
-        "realm": "TwistingNether",
-        "class": "Evoker",
-        "spec": "Preservation",
-        "reports": 15
+        "reports": 5
       }
     ],
     "dps": [
-      {
-        "name": "Animalcntrl",
-        "realm": "TwistingNether",
-        "class": "Hunter",
-        "spec": "Marksmanship",
-        "reports": 7
-      },
       {
         "name": "Arhontas",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 16
+        "reports": 5
       },
       {
         "name": "Arrgy",
         "realm": "Ravencrest",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 15
-      },
-      {
-        "name": "Babodin",
-        "realm": "TwistingNether",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 13
+        "reports": 3
       },
       {
         "name": "Balnados",
         "realm": "TwistingNether",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 16
+        "reports": 1
       },
       {
         "name": "Bòbba",
         "realm": "TwistingNether",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 9
+        "reports": 4
       },
       {
         "name": "Chay",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 17
-      },
-      {
-        "name": "Chaykovsky",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 1
-      },
-      {
-        "name": "Chaytwo",
-        "realm": "TwistingNether",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 1
+        "reports": 2
       },
       {
         "name": "Deipa",
         "realm": "TwistingNether",
         "class": "Rogue",
         "spec": "Subtlety",
-        "reports": 18
+        "reports": 5
       },
       {
         "name": "Gypsywitch",
         "realm": "TwistingNether",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 17
+        "reports": 3
       },
       {
         "name": "Jpc",
         "realm": "TwistingNether",
         "class": "Rogue",
         "spec": "Assassination",
-        "reports": 15
+        "reports": 5
       },
       {
         "name": "Karanthirr",
         "realm": "TwistingNether",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 14
+        "reports": 5
       },
       {
         "name": "Mergelos",
         "realm": "Silvermoon",
         "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 17
-      },
-      {
-        "name": "Missmayhide",
-        "realm": "TwistingNether",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 2
+        "spec": "Affliction",
+        "reports": 5
       },
       {
         "name": "Mixosw",
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 3
-      },
-      {
-        "name": "Mnolomafiozo",
-        "realm": "TwistingNether",
-        "class": "Evoker",
-        "spec": "Augmentation",
-        "reports": 15
+        "reports": 2
       },
       {
         "name": "Narisil",
         "realm": "TwistingNether",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 18
+        "reports": 3
       },
       {
         "name": "Navval",
         "realm": "TwistingNether",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 1
-      },
-      {
-        "name": "Navvalwar",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 1
+        "reports": 2
       },
       {
         "name": "Raziee",
         "realm": "TwistingNether",
         "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 16
+        "reports": 5
+      },
+      {
+        "name": "Seridna",
+        "realm": "TwistingNether",
+        "class": "Evoker",
+        "spec": "Devastation",
+        "reports": 4
       },
       {
         "name": "Shirako",
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Shadow",
-        "reports": 17
-      },
-      {
-        "name": "Sizor",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 11
+        "reports": 5
       },
       {
         "name": "Soulsx",
         "realm": "TwistingNether",
         "class": "DemonHunter",
-        "spec": "Devourer",
-        "reports": 12
-      },
-      {
-        "name": "Spantry",
-        "realm": "Draenor",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 1
+        "spec": "Havoc",
+        "reports": 3
       },
       {
         "name": "Trampoukoss",
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 16
+        "reports": 5
       },
       {
         "name": "Trinkyrains",
         "realm": "TwistingNether",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 18
+        "reports": 5
       },
       {
         "name": "Yureih",
         "realm": "TwistingNether",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 18
+        "reports": 5
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/twisting-nether/Disobedient",
+    "profileUrl": "https://raiderio.com/guilds/eu/twisting-nether/Disobedient",
     "realm": "twisting-nether",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.440Z"
+    "lastUpdated": "2026-12-17T21:19:49.525Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:28:55.206Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:53.577Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 555159,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 874,
+    "reportsChecked": 5,
+    "verifiedGuildMembers": 872,
     "membershipVerification": "Warcraft Logs main guild excluding Group II/III",
     "verificationGuild": "Disobedient"
   }

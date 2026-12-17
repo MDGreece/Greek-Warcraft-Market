@@ -48,25 +48,11 @@
   "roster": {
     "tanks": [
       {
-        "name": "Darkiler",
-        "realm": "TwistingNether",
-        "class": "DeathKnight",
-        "spec": "Blood",
-        "reports": 7
-      },
-      {
         "name": "Meliodazz",
         "realm": "Silvermoon",
         "class": "DemonHunter",
         "spec": "Vengeance",
-        "reports": 11
-      },
-      {
-        "name": "Xanthokoukli",
-        "realm": "Silvermoon",
-        "class": "Paladin",
-        "spec": "Protection",
-        "reports": 12
+        "reports": 10
       }
     ],
     "healers": [
@@ -75,28 +61,28 @@
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Holy",
-        "reports": 12
+        "reports": 16
       },
       {
         "name": "Nirain",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Restoration",
-        "reports": 12
+        "reports": 16
       },
       {
         "name": "Purobolitis",
         "realm": "TwistingNether",
         "class": "Monk",
         "spec": "Mistweaver",
-        "reports": 11
+        "reports": 16
       },
       {
         "name": "Slásh",
         "realm": "TwistingNether",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 10
+        "reports": 2
       }
     ],
     "dps": [
@@ -105,133 +91,133 @@
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 11
+        "reports": 13
       },
       {
         "name": "Commandoxx",
         "realm": "Twilight'sHammer",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 10
+        "reports": 16
       },
       {
         "name": "Eleléf",
         "realm": "TwistingNether",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 10
+        "reports": 13
       },
       {
         "name": "Ephyra",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 12
+        "reports": 14
       },
       {
         "name": "Ibreakstuff",
         "realm": "TheMaelstrom",
         "class": "Warrior",
         "spec": "Fury",
-        "reports": 6
+        "reports": 4
       },
       {
         "name": "Jeroh",
         "realm": "Sylvanas",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 12
+        "reports": 4
       },
       {
         "name": "Karaglizzy",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 10
-      },
-      {
-        "name": "Loumeria",
-        "realm": "TwistingNether",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 7
+        "reports": 9
       },
       {
         "name": "Luffyluke",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 11
+        "reports": 16
       },
       {
         "name": "Malgred",
         "realm": "Silvermoon",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 12
+        "reports": 15
       },
       {
         "name": "Meleron",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 6
+        "reports": 4
       },
       {
         "name": "Mouxla",
         "realm": "TwistingNether",
         "class": "Rogue",
-        "spec": "Subtlety",
-        "reports": 10
+        "spec": "Assassination",
+        "reports": 7
       },
       {
         "name": "Naruto",
         "realm": "Doomhammer",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 11
+        "reports": 2
       },
       {
         "name": "Noxkan",
         "realm": "Silvermoon",
         "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 12
+        "reports": 16
       },
       {
         "name": "Qleon",
         "realm": "TwistingNether",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 11
+        "reports": 14
       },
       {
         "name": "Rottingale",
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Shadow",
-        "reports": 11
+        "reports": 16
       },
       {
         "name": "Shufferz",
         "realm": "TwistingNether",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 11
+        "reports": 13
       },
       {
         "name": "Varnos",
         "realm": "TwistingNether",
         "class": "Priest",
         "spec": "Shadow",
-        "reports": 12
+        "reports": 16
       },
       {
         "name": "Ventetadh",
         "realm": "Silvermoon",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 11
+        "reports": 12
+      },
+      {
+        "name": "Xanthokoukli",
+        "realm": "Silvermoon",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "reports": 10
       }
     ]
   },
@@ -242,13 +228,13 @@
     "region": "eu",
     "lastUpdated": "2026-07-29T13:37:29.166Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:28:34.630Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:40.872Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 705280,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 12,
+    "reportsChecked": 16,
     "verifiedGuildMembers": 27,
     "membershipVerification": "Warcraft Logs team + Raider.IO guild",
     "verificationGuild": "Disobedient"

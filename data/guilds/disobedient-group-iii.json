@@ -48,18 +48,11 @@
   "roster": {
     "tanks": [
       {
-        "name": "Tigermonk",
-        "realm": "TwistingNether",
-        "class": "Monk",
-        "spec": "Brewmaster",
-        "reports": 3
-      },
-      {
         "name": "Tigerpal",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 12
+        "reports": 2
       }
     ],
     "healers": [
@@ -68,205 +61,114 @@
         "realm": "Stormscale",
         "class": "Evoker",
         "spec": "Preservation",
-        "reports": 17
+        "reports": 12
       },
       {
         "name": "Fakecastt",
         "realm": "TwistingNether",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 12
+        "reports": 13
       },
       {
         "name": "Hugepenances",
         "realm": "TwistingNether",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 18
-      },
-      {
-        "name": "Skasekariola",
-        "realm": "TwistingNether",
-        "class": "Druid",
-        "spec": "Restoration",
-        "reports": 7
+        "reports": 13
       },
       {
         "name": "Themechapala",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Holy",
-        "reports": 16
+        "reports": 13
       }
     ],
     "dps": [
-      {
-        "name": "Announaki",
-        "realm": "TwistingNether",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 12
-      },
       {
         "name": "Babangîda",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 16
-      },
-      {
-        "name": "Bacayoko",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 1
-      },
-      {
-        "name": "Bakayokodh",
-        "realm": "TwistingNether",
-        "class": "DemonHunter",
-        "spec": "Devourer",
-        "reports": 2
+        "reports": 13
       },
       {
         "name": "Bersercker",
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 12
+        "reports": 7
       },
       {
         "name": "Cenu",
         "realm": "TwistingNether",
         "class": "Rogue",
         "spec": "Assassination",
-        "reports": 18
-      },
-      {
-        "name": "Checkraiser",
-        "realm": "TwistingNether",
-        "class": "Druid",
-        "spec": "Balance",
-        "reports": 1
+        "reports": 7
       },
       {
         "name": "Cherryvodka",
         "realm": "Kazzak",
         "class": "DeathKnight",
         "spec": "Frost",
-        "reports": 17
+        "reports": 13
       },
       {
         "name": "Fàlsè",
         "realm": "Sylvanas",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 2
+        "reports": 1
       },
       {
         "name": "Fanourgias",
         "realm": "TarrenMill",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 17
-      },
-      {
-        "name": "Ffls",
-        "realm": "Kazzak",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 16
-      },
-      {
-        "name": "Goriillaz",
-        "realm": "TwistingNether",
-        "class": "Evoker",
-        "spec": "Devastation",
-        "reports": 16
+        "reports": 11
       },
       {
         "name": "Gredush",
         "realm": "Ragnaros",
         "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 18
-      },
-      {
-        "name": "Llilliith",
-        "realm": "TwistingNether",
-        "class": "DemonHunter",
-        "spec": "Devourer",
-        "reports": 3
-      },
-      {
-        "name": "Madalee",
-        "realm": "TarrenMill",
-        "class": "Monk",
-        "spec": "Windwalker",
-        "reports": 15
-      },
-      {
-        "name": "Mådnéss",
-        "realm": "TarrenMill",
-        "class": "Warlock",
-        "spec": "Destruction",
-        "reports": 3
-      },
-      {
-        "name": "Mightykhal",
-        "realm": "TwistingNether",
-        "class": "DeathKnight",
-        "spec": "Unholy",
-        "reports": 7
-      },
-      {
-        "name": "Qavla",
-        "realm": "Ragnaros",
-        "class": "DeathKnight",
-        "spec": "Unholy",
-        "reports": 5
+        "spec": "Marksmanship",
+        "reports": 12
       },
       {
         "name": "Rowéna",
         "realm": "TwistingNether",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 17
+        "reports": 12
       },
       {
         "name": "Senux",
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 2
+        "reports": 6
       },
       {
-        "name": "Somie",
+        "name": "Tigermonk",
         "realm": "TwistingNether",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 14
+        "class": "Monk",
+        "spec": "Windwalker",
+        "reports": 2
       },
       {
         "name": "Wtiger",
         "realm": "TwistingNether",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 18
+        "reports": 12
       },
       {
         "name": "Xgodlike",
         "realm": "TwistingNether",
         "class": "Priest",
         "spec": "Shadow",
-        "reports": 12
-      },
-      {
-        "name": "Yordel",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 2
+        "reports": 13
       }
     ]
   },
@@ -277,14 +179,14 @@
     "region": "eu",
     "lastUpdated": "2026-07-29T13:37:29.166Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:28:44.307Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:48.102Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 730932,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 54,
+    "reportsChecked": 13,
+    "verifiedGuildMembers": 53,
     "membershipVerification": "Warcraft Logs team + Raider.IO guild",
     "verificationGuild": "Disobedient"
   }

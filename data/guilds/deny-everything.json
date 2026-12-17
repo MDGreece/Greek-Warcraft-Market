@@ -38,8 +38,8 @@
       "GR": "4"
     },
     "The Venomous Abyss": {
-      "progress": "6/8 M",
-      "WR": "1477",
+      "progress": "7/8 M",
+      "WR": "1842",
       "GR": "-"
     }
   },
@@ -50,21 +50,14 @@
         "realm": "TarrenMill",
         "class": "DeathKnight",
         "spec": "Blood",
-        "reports": 12
+        "reports": 18
       },
       {
         "name": "Deghinsea",
         "realm": "TarrenMill",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 13
-      },
-      {
-        "name": "Xkantaros",
-        "realm": "Silvermoon",
-        "class": "Druid",
-        "spec": "Guardian",
-        "reports": 1
+        "reports": 18
       }
     ],
     "healers": [
@@ -73,80 +66,52 @@
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 11
+        "reports": 18
       },
       {
         "name": "Anastrásza",
         "realm": "Silvermoon",
         "class": "Evoker",
         "spec": "Preservation",
-        "reports": 11
-      },
-      {
-        "name": "Anekfrastos",
-        "realm": "Silvermoon",
-        "class": "Monk",
-        "spec": "Mistweaver",
-        "reports": 1
-      },
-      {
-        "name": "Ator",
-        "realm": "Dentarg",
-        "class": "Priest",
-        "spec": "Holy",
-        "reports": 4
+        "reports": 12
       },
       {
         "name": "Darkfàiry",
         "realm": "TarrenMill",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 2
+        "reports": 4
       },
       {
         "name": "Darkfäiry",
         "realm": "Stormscale",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 13
-      },
-      {
-        "name": "Deadlylady",
-        "realm": "TarrenMill",
-        "class": "Priest",
-        "spec": "Holy",
-        "reports": 1
+        "reports": 14
       },
       {
         "name": "Okeanios",
         "realm": "TarrenMill",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 10
+        "reports": 12
       },
       {
-        "name": "Stellacoxx",
-        "realm": "TarrenMill",
-        "class": "Priest",
+        "name": "Tirokafteros",
+        "realm": "Ravencrest",
+        "class": "Paladin",
         "spec": "Holy",
-        "reports": 3
+        "reports": 4
       },
       {
         "name": "Zohas",
         "realm": "TarrenMill",
         "class": "Druid",
         "spec": "Restoration",
-        "reports": 1
+        "reports": 6
       }
     ],
     "dps": [
-      {
-        "name": "Aktina",
-        "realm": "TarrenMill",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 2
-      },
       {
         "name": "Anáftra",
         "realm": "TwistingNether",
@@ -155,231 +120,133 @@
         "reports": 12
       },
       {
-        "name": "Astalar",
-        "realm": "TwistingNether",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 1
-      },
-      {
-        "name": "Baloonat",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 1
-      },
-      {
         "name": "Balthour",
         "realm": "TwistingNether",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 10
+        "reports": 18
       },
       {
         "name": "Belicita",
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 12
+        "reports": 18
       },
       {
         "name": "Blinkoz",
         "realm": "TwistingNether",
         "class": "Priest",
         "spec": "Shadow",
-        "reports": 12
+        "reports": 6
       },
       {
         "name": "Ciradae",
         "realm": "Frostmane",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 3
+        "reports": 12
       },
       {
         "name": "Clarena",
         "realm": "TarrenMill",
         "class": "Rogue",
-        "spec": "Subtlety",
-        "reports": 12
-      },
-      {
-        "name": "Copperfild",
-        "realm": "TarrenMill",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 1
+        "spec": "Assassination",
+        "reports": 18
       },
       {
         "name": "Darkmatterdh",
         "realm": "TarrenMill",
         "class": "DemonHunter",
         "spec": "Devourer",
-        "reports": 12
-      },
-      {
-        "name": "Dormina",
-        "realm": "TwistingNether",
-        "class": "DemonHunter",
-        "spec": "Devourer",
-        "reports": 9
+        "reports": 18
       },
       {
         "name": "Eñzo",
         "realm": "TwistingNether",
         "class": "Monk",
         "spec": "Windwalker",
-        "reports": 6
+        "reports": 18
       },
       {
         "name": "Fistheaven",
         "realm": "TwistingNether",
         "class": "Monk",
         "spec": "Windwalker",
-        "reports": 10
+        "reports": 2
+      },
+      {
+        "name": "Flamesofhell",
+        "realm": "TwistingNether",
+        "class": "Mage",
+        "spec": "Arcane",
+        "reports": 16
       },
       {
         "name": "Fotinator",
         "realm": "Silvermoon",
         "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 12
-      },
-      {
-        "name": "Gnolis",
-        "realm": "TwistingNether",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 4
-      },
-      {
-        "name": "Grandpanic",
-        "realm": "Ravencrest",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 10
-      },
-      {
-        "name": "Kapptecc",
-        "realm": "TarrenMill",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 1
+        "spec": "Marksmanship",
+        "reports": 18
       },
       {
         "name": "Kapptech",
         "realm": "TarrenMill",
         "class": "Hunter",
         "spec": "BeastMastery",
-        "reports": 12
+        "reports": 18
       },
       {
-        "name": "Lykoyrgos",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 1
-      },
-      {
-        "name": "Maniacpower",
-        "realm": "TarrenMill",
-        "class": "Shaman",
-        "spec": "Enhancement",
-        "reports": 1
-      },
-      {
-        "name": "Nitrøgen",
+        "name": "Ksapladin",
         "realm": "Silvermoon",
-        "class": "Shaman",
-        "spec": "Elemental",
+        "class": "Paladin",
+        "spec": "Retribution",
         "reports": 1
-      },
-      {
-        "name": "Pandörä",
-        "realm": "TwistingNether",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 1
-      },
-      {
-        "name": "Phatdmgg",
-        "realm": "TarrenMill",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 3
       },
       {
         "name": "Pioupiouu",
         "realm": "TwistingNether",
         "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 12
-      },
-      {
-        "name": "Regnuz",
-        "realm": "Turalyon",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 1
+        "reports": 18
       },
       {
         "name": "Synodus",
         "realm": "Quel'Thalas",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 12
-      },
-      {
-        "name": "Warnightmare",
-        "realm": "Silvermoon",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 5
-      },
-      {
-        "name": "Warpäth",
-        "realm": "TwistingNether",
-        "class": "Warrior",
-        "spec": "Arms",
-        "reports": 1
-      },
-      {
-        "name": "Weirdanomaly",
-        "realm": "Kazzak",
-        "class": "Shaman",
-        "spec": "Enhancement",
-        "reports": 1
+        "reports": 18
       },
       {
         "name": "Xabock",
         "realm": "Dentarg",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 11
+        "reports": 18
       },
       {
         "name": "Zenlimiter",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 11
+        "reports": 7
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/tarren-mill/Deny%20Everything",
+    "profileUrl": "https://raiderio.com/guilds/eu/tarren-mill/Deny%20Everything",
     "realm": "tarren-mill",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.441Z"
+    "lastUpdated": "2026-12-17T21:19:49.526Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:28:27.567Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:32.035Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 805922,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 13,
-    "verifiedGuildMembers": 364,
+    "reportsChecked": 18,
+    "verifiedGuildMembers": 369,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "Deny Everything"
   }

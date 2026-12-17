@@ -38,8 +38,8 @@
       "GR": "-"
     },
     "The Venomous Abyss": {
-      "progress": "5/8 M",
-      "WR": "2381",
+      "progress": "7/8 M",
+      "WR": "2260",
       "GR": "-"
     }
   },
@@ -50,42 +50,14 @@
         "realm": "Draenor",
         "class": "DeathKnight",
         "spec": "Blood",
-        "reports": 4
+        "reports": 13
       },
       {
         "name": "Meraleph",
         "realm": "Silvermoon",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 8
-      },
-      {
-        "name": "Meralephdh",
-        "realm": "Silvermoon",
-        "class": "DemonHunter",
-        "spec": "Vengeance",
-        "reports": 6
-      },
-      {
-        "name": "Succubae",
-        "realm": "Draenor",
-        "class": "DemonHunter",
-        "spec": "Vengeance",
-        "reports": 5
-      },
-      {
-        "name": "Tsixla",
-        "realm": "Darksorrow",
-        "class": "Druid",
-        "spec": "Guardian",
-        "reports": 1
-      },
-      {
-        "name": "Vitsa",
-        "realm": "DefiasBrotherhood",
-        "class": "DeathKnight",
-        "spec": "Blood",
-        "reports": 4
+        "reports": 13
       }
     ],
     "healers": [
@@ -94,215 +66,180 @@
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 7
-      },
-      {
-        "name": "Bonhealet",
-        "realm": "Silvermoon",
-        "class": "Priest",
-        "spec": "Holy",
-        "reports": 2
+        "reports": 9
       },
       {
         "name": "Dhockney",
         "realm": "Silvermoon",
         "class": "Monk",
         "spec": "Mistweaver",
-        "reports": 6
-      },
-      {
-        "name": "Drakover",
-        "realm": "Ravencrest",
-        "class": "Evoker",
-        "spec": "Preservation",
-        "reports": 1
+        "reports": 12
       },
       {
         "name": "Lustforblood",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 11
+        "reports": 13
       },
       {
         "name": "Stassy",
         "realm": "Ravencrest",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 6
+        "reports": 12
       },
       {
         "name": "Varanthian",
         "realm": "Silvermoon",
         "class": "Evoker",
         "spec": "Preservation",
-        "reports": 12
+        "reports": 9
       }
     ],
     "dps": [
+      {
+        "name": "Androctonus",
+        "realm": "Silvermoon",
+        "class": "DemonHunter",
+        "spec": "Havoc",
+        "reports": 1
+      },
       {
         "name": "Apollonus",
         "realm": "Silvermoon",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 11
+        "reports": 13
       },
       {
         "name": "Aszuma",
         "realm": "TarrenMill",
         "class": "Druid",
         "spec": "Feral",
-        "reports": 10
+        "reports": 11
       },
       {
         "name": "Blazenar",
         "realm": "Silvermoon",
         "class": "Mage",
-        "spec": "Frost",
-        "reports": 12
+        "spec": "Arcane",
+        "reports": 13
       },
       {
         "name": "Chacona",
         "realm": "TwistingNether",
         "class": "Rogue",
         "spec": "Assassination",
-        "reports": 6
+        "reports": 1
       },
       {
         "name": "Draizer",
         "realm": "Outland",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 9
-      },
-      {
-        "name": "Hammerench",
-        "realm": "Silvermoon",
-        "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 1
+        "reports": 10
       },
       {
         "name": "Haterade",
         "realm": "Silvermoon",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 12
+        "reports": 9
       },
       {
         "name": "Hormouz",
         "realm": "Silvermoon",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 12
+        "reports": 13
       },
       {
         "name": "Howimetmypet",
         "realm": "Ravencrest",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 12
+        "reports": 13
       },
       {
         "name": "Iobolos",
         "realm": "Lightbringer",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 12
+        "reports": 13
       },
       {
         "name": "Jiklaspower",
         "realm": "Draenor",
         "class": "Hunter",
         "spec": "Marksmanship",
-        "reports": 12
-      },
-      {
-        "name": "Juvis",
-        "realm": "Silvermoon",
-        "class": "Shaman",
-        "spec": "Enhancement",
-        "reports": 1
+        "reports": 13
       },
       {
         "name": "Kaserisdh",
         "realm": "Silvermoon",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 9
+        "reports": 10
       },
       {
         "name": "Manouvras",
         "realm": "Silvermoon",
         "class": "DeathKnight",
-        "spec": "Frost",
-        "reports": 10
-      },
-      {
-        "name": "Ninjaknight",
-        "realm": "Draenor",
-        "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 1
+        "reports": 9
       },
       {
         "name": "Nissim",
         "realm": "Stormscale",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 5
-      },
-      {
-        "name": "Obigosu",
-        "realm": "Kazzak",
-        "class": "Monk",
-        "spec": "Windwalker",
-        "reports": 1
+        "reports": 4
       },
       {
         "name": "Okàmi",
         "realm": "TwistingNether",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 16
+        "reports": 12
       },
       {
         "name": "Sarabande",
         "realm": "TwistingNether",
         "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 6
+        "spec": "Affliction",
+        "reports": 10
       },
       {
         "name": "Squadra",
         "realm": "Silvermoon",
         "class": "Monk",
         "spec": "Windwalker",
-        "reports": 4
+        "reports": 6
       },
       {
         "name": "Tokalopaidi",
         "realm": "TarrenMill",
         "class": "Evoker",
-        "spec": "Devastation",
-        "reports": 10
+        "spec": "Augmentation",
+        "reports": 12
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/silvermoon/You%20Are%20Not%20Repaired",
+    "profileUrl": "https://raiderio.com/guilds/eu/silvermoon/You%20Are%20Not%20Repaired",
     "realm": "silvermoon",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.445Z"
+    "lastUpdated": "2026-12-17T21:19:49.529Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:30:13.325Z",
+  "rosterUpdatedAt": "2026-12-17T21:21:41.226Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 597404,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 767,
+    "reportsChecked": 15,
+    "verifiedGuildMembers": 773,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "You Are Not Repaired"
   }

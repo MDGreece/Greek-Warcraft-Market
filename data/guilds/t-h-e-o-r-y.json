@@ -39,7 +39,7 @@
     },
     "The Venomous Abyss": {
       "progress": "8/8 H",
-      "WR": "8486",
+      "WR": "8489",
       "GR": "-"
     }
   },
@@ -297,10 +297,10 @@
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/ravencrest/T%20H%20E%20O%20R%20Y",
+    "profileUrl": "https://raiderio.com/guilds/eu/ravencrest/T%20H%20E%20O%20R%20Y",
     "realm": "ravencrest",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.444Z"
+    "lastUpdated": "2026-12-17T21:19:49.528Z"
   },
   "rosterUpdatedAt": "2026-10-29T17:29:53.207Z",
   "rosterSource": {

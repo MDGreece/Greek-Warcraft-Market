@@ -38,8 +38,8 @@
       "GR": "16"
     },
     "The Venomous Abyss": {
-      "progress": "1/8 M",
-      "WR": "5066",
+      "progress": "2/8 M",
+      "WR": "4789",
       "GR": "-"
     }
   },
@@ -50,92 +50,36 @@
         "realm": "TwistingNether",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 16
-      },
-      {
-        "name": "Shifoutelis",
-        "realm": "Silvermoon",
-        "class": "Monk",
-        "spec": "Brewmaster",
-        "reports": 1
-      },
-      {
-        "name": "Shìnìgamì",
-        "realm": "Silvermoon",
-        "class": "DeathKnight",
-        "spec": "Blood",
-        "reports": 1
+        "reports": 2
       },
       {
         "name": "Zell",
         "realm": "Silvermoon",
         "class": "Paladin",
         "spec": "Protection",
-        "reports": 18
+        "reports": 2
       }
     ],
     "healers": [
-      {
-        "name": "Antoria",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "reports": 2
-      },
-      {
-        "name": "Drakoula",
-        "realm": "Bloodhoof",
-        "class": "Evoker",
-        "spec": "Preservation",
-        "reports": 2
-      },
-      {
-        "name": "Dukun",
-        "realm": "Kazzak",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "reports": 2
-      },
       {
         "name": "Falmina",
         "realm": "Kazzak",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 17
-      },
-      {
-        "name": "Nerycastillo",
-        "realm": "Hellfire",
-        "class": "Monk",
-        "spec": "Mistweaver",
-        "reports": 3
+        "reports": 1
       },
       {
         "name": "Rejuvvas",
         "realm": "TwistingNether",
         "class": "Druid",
         "spec": "Restoration",
-        "reports": 17
+        "reports": 2
       },
       {
         "name": "Sellynna",
         "realm": "Silvermoon",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 17
-      },
-      {
-        "name": "Tyxh",
-        "realm": "TwistingNether",
-        "class": "Priest",
-        "spec": "Holy",
-        "reports": 9
-      },
-      {
-        "name": "Zellastrasza",
-        "realm": "Silvermoon",
-        "class": "Evoker",
-        "spec": "Preservation",
         "reports": 1
       }
     ],
@@ -145,42 +89,28 @@
         "realm": "TarrenMill",
         "class": "DeathKnight",
         "spec": "Frost",
-        "reports": 17
-      },
-      {
-        "name": "Elìsra",
-        "realm": "TwistingNether",
-        "class": "Hunter",
-        "spec": "Marksmanship",
         "reports": 2
       },
       {
-        "name": "Fefeli",
-        "realm": "TwistingNether",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 2
+        "name": "Dukun",
+        "realm": "Kazzak",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "reports": 1
       },
       {
         "name": "Finer",
         "realm": "TarrenMill",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 13
-      },
-      {
-        "name": "Hoekgrall",
-        "realm": "ShatteredHalls",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 10
+        "reports": 1
       },
       {
         "name": "Imprimis",
         "realm": "Kazzak",
         "class": "Monk",
         "spec": "Windwalker",
-        "reports": 10
+        "reports": 2
       },
       {
         "name": "Jokerakos",
@@ -194,122 +124,108 @@
         "realm": "Magtheridon",
         "class": "Rogue",
         "spec": "Subtlety",
-        "reports": 17
+        "reports": 2
       },
       {
         "name": "Kalokoh",
         "realm": "TarrenMill",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 6
-      },
-      {
-        "name": "Kataklismos",
-        "realm": "Frostmane",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 2
+        "reports": 1
       },
       {
         "name": "Lethalwalker",
         "realm": "Draenor",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 18
+        "reports": 2
+      },
+      {
+        "name": "Magician",
+        "realm": "TwistingNether",
+        "class": "Mage",
+        "spec": "Frost",
+        "reports": 1
       },
       {
         "name": "Marlonbrando",
         "realm": "Hellfire",
         "class": "Hunter",
         "spec": "BeastMastery",
-        "reports": 18
+        "reports": 1
       },
       {
         "name": "Montexinas",
         "realm": "TarrenMill",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 18
+        "reports": 2
       },
       {
         "name": "Naidala",
         "realm": "Karazhan",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 17
-      },
-      {
-        "name": "Necral",
-        "realm": "TwistingNether",
-        "class": "Warlock",
-        "spec": "Affliction",
-        "reports": 2
-      },
-      {
-        "name": "Orcdeath",
-        "realm": "TwistingNether",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "reports": 15
+        "reports": 1
       },
       {
         "name": "Prutanhs",
         "realm": "Genjuros",
         "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 9
+        "spec": "Destruction",
+        "reports": 1
       },
       {
-        "name": "Teemosatan",
-        "realm": "TarrenMill",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 12
-      },
-      {
-        "name": "Thanadir",
-        "realm": "Silvermoon",
+        "name": "Siobone",
+        "realm": "Draenor",
         "class": "Hunter",
         "spec": "BeastMastery",
-        "reports": 8
+        "reports": 1
       },
       {
         "name": "Totemkin",
         "realm": "TwistingNether",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 17
+        "reports": 1
       },
       {
         "name": "Trabakoulas",
         "realm": "Kazzak",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 12
+        "reports": 1
       },
       {
         "name": "Wolfel",
         "realm": "Ragnaros",
         "class": "Hunter",
         "spec": "BeastMastery",
-        "reports": 13
+        "reports": 1
+      },
+      {
+        "name": "Zerglol",
+        "realm": "Draenor",
+        "class": "Warrior",
+        "spec": "Arms",
+        "reports": 1
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/twisting-nether/Dungeon%20Meta",
+    "profileUrl": "https://raiderio.com/guilds/eu/twisting-nether/Dungeon%20Meta",
     "realm": "twisting-nether",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.444Z"
+    "lastUpdated": "2026-12-17T21:19:49.529Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:29:04.885Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:55.952Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 782331,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 361,
+    "reportsChecked": 2,
+    "verifiedGuildMembers": 371,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "Dungeon Meta"
   }

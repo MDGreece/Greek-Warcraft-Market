@@ -38,8 +38,8 @@
       "GR": "9"
     },
     "The Venomous Abyss": {
-      "progress": "6/8 M",
-      "WR": "1726",
+      "progress": "7/8 M",
+      "WR": "2125",
       "GR": "-"
     }
   },
@@ -57,21 +57,21 @@
         "realm": "TwistingNether",
         "class": "Warrior",
         "spec": "Protection",
-        "reports": 17
+        "reports": 7
       },
       {
-        "name": "Klampanis",
-        "realm": "Silvermoon",
-        "class": "Monk",
-        "spec": "Brewmaster",
-        "reports": 4
-      },
-      {
-        "name": "Samielth",
+        "name": "Samhyr",
         "realm": "Draenor",
-        "class": "Paladin",
-        "spec": "Protection",
-        "reports": 9
+        "class": "DemonHunter",
+        "spec": "Vengeance",
+        "reports": 2
+      },
+      {
+        "name": "Scargath",
+        "realm": "Draenor",
+        "class": "DeathKnight",
+        "spec": "Blood",
+        "reports": 10
       }
     ],
     "healers": [
@@ -80,21 +80,14 @@
         "realm": "Silvermoon",
         "class": "Druid",
         "spec": "Restoration",
-        "reports": 15
+        "reports": 9
       },
       {
         "name": "Amargossa",
         "realm": "Silvermoon",
         "class": "Monk",
         "spec": "Mistweaver",
-        "reports": 17
-      },
-      {
-        "name": "Eskandar",
-        "realm": "Kazzak",
-        "class": "Paladin",
-        "spec": "Holy",
-        "reports": 5
+        "reports": 15
       },
       {
         "name": "Nmet",
@@ -108,7 +101,7 @@
         "realm": "TwistingNether",
         "class": "Priest",
         "spec": "Holy",
-        "reports": 15
+        "reports": 14
       },
       {
         "name": "Praymet",
@@ -118,25 +111,11 @@
         "reports": 2
       },
       {
-        "name": "Rôôkie",
-        "realm": "TwistingNether",
-        "class": "Evoker",
-        "spec": "Preservation",
-        "reports": 8
-      },
-      {
-        "name": "Roxalas",
-        "realm": "TwistingNether",
-        "class": "Druid",
-        "spec": "Restoration",
-        "reports": 2
-      },
-      {
         "name": "Shockolady",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Restoration",
-        "reports": 6
+        "reports": 16
       }
     ],
     "dps": [
@@ -144,148 +123,134 @@
         "name": "Atíra",
         "realm": "TwistingNether",
         "class": "Rogue",
-        "spec": "Outlaw",
+        "spec": "Assassination",
         "reports": 16
+      },
+      {
+        "name": "Castlevania",
+        "realm": "TwistingNether",
+        "class": "Hunter",
+        "spec": "BeastMastery",
+        "reports": 7
       },
       {
         "name": "Catdgar",
         "realm": "Draenor",
         "class": "Mage",
         "spec": "Frost",
-        "reports": 15
+        "reports": 16
       },
       {
         "name": "Cheerebom",
         "realm": "Silvermoon",
         "class": "Druid",
         "spec": "Balance",
-        "reports": 10
+        "reports": 15
       },
       {
-        "name": "Draglarina",
-        "realm": "TarrenMill",
-        "class": "DemonHunter",
-        "spec": "Havoc",
-        "reports": 10
-      },
-      {
-        "name": "Hoodstars",
+        "name": "Foxanox",
         "realm": "TwistingNether",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "reports": 3
+        "class": "Mage",
+        "spec": "Arcane",
+        "reports": 1
       },
       {
-        "name": "Ilysanas",
-        "realm": "Silvermoon",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "reports": 3
+        "name": "Foxeyz",
+        "realm": "TwistingNether",
+        "class": "Hunter",
+        "spec": "Marksmanship",
+        "reports": 4
       },
       {
-        "name": "Jollidan",
-        "realm": "Silvermoon",
+        "name": "Kaviana",
+        "realm": "DefiasBrotherhood",
         "class": "DemonHunter",
         "spec": "Havoc",
-        "reports": 1
+        "reports": 9
       },
       {
         "name": "Korgoroth",
         "realm": "Aszune",
         "class": "Warrior",
         "spec": "Arms",
-        "reports": 11
+        "reports": 14
       },
       {
         "name": "Mehiropoulos",
         "realm": "Silvermoon",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 15
+        "reports": 16
       },
       {
         "name": "Meshuggahm",
         "realm": "TwistingNether",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 12
+        "reports": 9
       },
       {
         "name": "Moigun",
         "realm": "Stormscale",
         "class": "Hunter",
-        "spec": "BeastMastery",
-        "reports": 10
-      },
-      {
-        "name": "Ndvi",
-        "realm": "TwistingNether",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "reports": 1
-      },
-      {
-        "name": "Notizio",
-        "realm": "Ravencrest",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 8
+        "spec": "Marksmanship",
+        "reports": 11
       },
       {
         "name": "Proxypala",
         "realm": "Silvermoon",
         "class": "Paladin",
         "spec": "Retribution",
-        "reports": 17
+        "reports": 16
       },
       {
         "name": "Psolomouris",
         "realm": "Silvermoon",
         "class": "Shaman",
         "spec": "Elemental",
-        "reports": 13
+        "reports": 15
       },
       {
         "name": "Ramnusia",
         "realm": "TarrenMill",
         "class": "DeathKnight",
         "spec": "Frost",
-        "reports": 13
+        "reports": 12
       },
       {
         "name": "Razgard",
         "realm": "Draenor",
         "class": "Shaman",
         "spec": "Enhancement",
-        "reports": 7
+        "reports": 4
+      },
+      {
+        "name": "Rôôkie",
+        "realm": "TwistingNether",
+        "class": "Evoker",
+        "spec": "Augmentation",
+        "reports": 2
       },
       {
         "name": "Rosfrost",
         "realm": "TwistingNether",
         "class": "Mage",
         "spec": "Arcane",
-        "reports": 16
+        "reports": 15
       },
       {
         "name": "Roÿzdk",
         "realm": "TarrenMill",
         "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 7
+        "reports": 8
       },
       {
         "name": "Runestars",
         "realm": "TwistingNether",
         "class": "DeathKnight",
         "spec": "Unholy",
-        "reports": 6
-      },
-      {
-        "name": "Selykados",
-        "realm": "TarrenMill",
-        "class": "Monk",
-        "spec": "Windwalker",
-        "reports": 2
+        "reports": 13
       },
       {
         "name": "Selynthia",
@@ -299,38 +264,31 @@
         "realm": "Silvermoon",
         "class": "Warlock",
         "spec": "Demonology",
-        "reports": 17
-      },
-      {
-        "name": "Xastoukiseme",
-        "realm": "Silvermoon",
-        "class": "Mage",
-        "spec": "Arcane",
-        "reports": 1
+        "reports": 12
       },
       {
         "name": "Zarkumfloor",
         "realm": "TwistingNether",
         "class": "Evoker",
         "spec": "Augmentation",
-        "reports": 2
+        "reports": 9
       }
     ]
   },
   "raiderIO": {
-    "profileUrl": "https://raider.io/guilds/eu/tarren-mill/Amargosa%20Crew",
+    "profileUrl": "https://raiderio.com/guilds/eu/tarren-mill/Amargosa%20Crew",
     "realm": "tarren-mill",
     "region": "eu",
-    "lastUpdated": "2026-10-29T17:27:40.442Z"
+    "lastUpdated": "2026-12-17T21:19:49.527Z"
   },
-  "rosterUpdatedAt": "2026-10-29T17:27:58.310Z",
+  "rosterUpdatedAt": "2026-12-17T21:20:02.591Z",
   "rosterSource": {
     "provider": "Warcraft Logs",
     "guildId": 806903,
     "activeDays": 45,
     "minimumReports": 1,
-    "reportsChecked": 18,
-    "verifiedGuildMembers": 216,
+    "reportsChecked": 16,
+    "verifiedGuildMembers": 217,
     "membershipVerification": "Warcraft Logs",
     "verificationGuild": "Amargosa Crew"
   }
