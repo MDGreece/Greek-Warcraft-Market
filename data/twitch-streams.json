@@ -1,46 +1,7 @@
 {
-  "updatedAt": "2026-12-18T01:44:52.957Z",
+  "updatedAt": "2026-12-18T07:20:44.897Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
-  "streams": [
-    {
-      "id": "319789557989",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, From Zero to Hero",
-      "viewerCount": 7,
-      "startedAt": "2026-12-17T21:54:16Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "wow",
-        "wowstreamer",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
-    },
-    {
-      "id": "319844381030",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "pew pew pew.. (day 48)",
-      "viewerCount": 1,
-      "startedAt": "2026-12-18T01:26:47Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    }
-  ]
+  "streams": []
 }
