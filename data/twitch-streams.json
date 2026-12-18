@@ -1,93 +1,10 @@
 {
-  "updatedAt": "2026-12-17T22:34:11.710Z",
+  "updatedAt": "2026-12-18T01:44:52.957Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319655303655",
-      "userId": "55290849",
-      "userLogin": "gn_krobatv",
-      "userName": "gn_krobatv",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "onyxia--->hyjal",
-      "viewerCount": 213,
-      "startedAt": "2026-12-17T20:01:19Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gn_krobatv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/gn_krobatv"
-    },
-    {
-      "id": "319655282023",
-      "userId": "100644161",
-      "userLogin": "mikegoesface",
-      "userName": "Mikegoesface",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Raidz!",
-      "viewerCount": 26,
-      "startedAt": "2026-12-17T20:00:17Z",
-      "language": "el",
-      "tags": [
-        "greek",
-        "greece",
-        "fps",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikegoesface-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/mikegoesface"
-    },
-    {
-      "id": "319787975653",
-      "userId": "104103114",
-      "userLogin": "proxy_for_life",
-      "userName": "Proxy_for_life",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Amargosa Crew",
-      "viewerCount": 8,
-      "startedAt": "2026-12-17T19:54:21Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "greek",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_proxy_for_life-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/proxy_for_life"
-    },
-    {
-      "id": "319839525990",
-      "userId": "73779495",
-      "userLogin": "baron_oni",
-      "userName": "Baron_Oni",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "<Go Next> 20 man progress!  / !drip !cmnds 👣Follow @unitedhubtv & @greekproleague👣",
-      "viewerCount": 7,
-      "startedAt": "2026-12-17T18:17:28Z",
-      "language": "el",
-      "tags": [
-        "Competitive",
-        "Delulu",
-        "Greek",
-        "Greece",
-        "420",
-        "Ελληνικά",
-        "TryhardGameplay",
-        "PvP",
-        "CS2",
-        "wowforever"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_baron_oni-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/baron_oni"
-    },
-    {
       "id": "319789557989",
       "userId": "729769477",
       "userLogin": "z0gra",
@@ -108,35 +25,15 @@
       "twitchUrl": "https://www.twitch.tv/z0gra"
     },
     {
-      "id": "319789557989",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, From Zero to Hero",
-      "viewerCount": 7,
-      "startedAt": "2026-12-17T21:54:16Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "wow",
-        "wowstreamer",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
-    },
-    {
-      "id": "319655412967",
+      "id": "319844381030",
       "userId": "848000294",
       "userLogin": "kounabee",
       "userName": "Kounabee",
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "pew pew pew.. (day 48)",
-      "viewerCount": 2,
-      "startedAt": "2026-12-17T20:06:36Z",
+      "viewerCount": 1,
+      "startedAt": "2026-12-18T01:26:47Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
@@ -144,103 +41,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319839897318",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
-      "viewerCount": 1,
-      "startedAt": "2026-12-17T18:39:20Z",
-      "language": "el",
-      "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
-        "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
-    },
-    {
-      "id": "319789037541",
-      "userId": "973186968",
-      "userLogin": "chefschoicetv",
-      "userName": "ChefsChoiceTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW forever-♾️-  Hyjal Summit. Guild Run",
-      "viewerCount": 1,
-      "startedAt": "2026-12-17T21:10:20Z",
-      "language": "el",
-      "tags": [
-        "Leveling",
-        "English",
-        "Ελληνικά",
-        "PvP",
-        "Rogue",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chefschoicetv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/chefschoicetv"
-    },
-    {
-      "id": "319785793765",
-      "userId": "1606904898",
-      "userLogin": "daianostv",
-      "userName": "DaianosTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever Grind, Dungeon and Raid! ⚔️ Come hang out",
-      "viewerCount": 1,
-      "startedAt": "2026-12-17T17:37:33Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "WoWForever",
-        "WorldOfWarcraftForever",
-        "Questing",
-        "Alliance",
-        "SmallStreamer",
-        "Greek",
-        "WoW",
-        "MMORPG"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daianostv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/daianostv"
-    },
-    {
-      "id": "317467809365",
-      "userId": "125925600",
-      "userLogin": "black_devil_gp",
-      "userName": "Black_Devil_gp",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[GR/ENG] Relax Raid! Barrow Deeps",
-      "viewerCount": 1,
-      "startedAt": "2026-12-17T21:06:08Z",
-      "language": "en",
-      "tags": [
-        "Ελληνικά",
-        "English",
-        "chill",
-        "Competitive",
-        "Casual",
-        "pro",
-        "noobie",
-        "DropsEnabled"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_black_devil_gp-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/black_devil_gp"
     }
   ]
 }
