@@ -26,7 +26,7 @@
         "itemLevel": 291,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2026-12-17T20:35:55.631Z",
+        "updatedAt": "2026-12-18T05:47:02.817Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
@@ -40,7 +40,7 @@
         "raidKills": 0,
         "raidTotalBosses": 8,
         "raiderIoUpdatedAt": "2026-12-12T04:11:40.000Z",
-        "lastSuccessfulUpdateAt": "2026-12-17T20:35:55.631Z",
+        "lastSuccessfulUpdateAt": "2026-12-18T05:47:02.817Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -59,11 +59,11 @@
         "raidProgress": "7/8M",
         "achievement": "-",
         "sourceGuildFile": "deny-everything.json",
-        "rosterUpdatedAt": "2026-10-29T17:28:27.567Z",
+        "rosterUpdatedAt": "2026-12-17T21:20:32.035Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2026-12-17T20:35:22.015Z",
-        "updatedAt": "2026-12-17T20:35:58.661Z",
+        "lastSeenInRosterAt": "2026-12-18T05:46:36.360Z",
+        "updatedAt": "2026-12-18T05:47:06.861Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
@@ -76,10 +76,10 @@
         "raidKills": 7,
         "raidTotalBosses": 8,
         "thumbnailUrl": "https://render.worldofwarcraft.com/eu/character/silvermoon/116/206862964-avatar.jpg?alt=/wow/static/images/2d/avatar/52-1.jpg",
-        "raiderIoUpdatedAt": "2026-12-16T02:38:41.000Z",
+        "raiderIoUpdatedAt": "2026-12-18T01:27:45.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2026-12-17T20:35:58.661Z"
+        "lastSuccessfulUpdateAt": "2026-12-18T05:47:06.861Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2026-12-17T20:48:09.753Z",
-    "updatedAt": "2026-12-17T20:48:09.753Z"
+    "createdAt": "2026-12-18T05:58:05.339Z",
+    "updatedAt": "2026-12-18T05:58:05.339Z"
   }
 ]
