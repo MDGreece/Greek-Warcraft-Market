@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:49:17.163Z",
+  "updatedAt": "2026-12-19T07:02:40.448Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
@@ -12,7 +12,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "Level up Chilling",
-      "viewerCount": 19,
+      "viewerCount": 23,
       "startedAt": "2026-12-19T01:08:33Z",
       "language": "el",
       "tags": [
@@ -25,121 +25,28 @@
       "twitchUrl": "https://www.twitch.tv/mikegoesface"
     },
     {
-      "id": "319846731878",
-      "userId": "1379235840",
-      "userLogin": "monomachousx",
-      "userName": "MonomachousX",
+      "id": "316373300435",
+      "userId": "1372110390",
+      "userLogin": "velkrithor",
+      "userName": "velkrithor",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T10:43:21Z",
+      "title": "WOW FOREVER LIVE |  UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE!",
+      "viewerCount": 1,
+      "startedAt": "2026-12-19T05:41:43Z",
       "language": "el",
       "tags": [
-        "PvP",
         "greek",
-        "English",
-        "MMORPG",
-        "Leveling",
-        "Warrior",
-        "Launch",
-        "grind",
-        "Hardcore",
+        "ellhnika",
+        "ελληνικα",
+        "games",
+        "wow",
+        "forever",
+        "chilling",
         "Ελληνικά"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/monomachousx"
-    },
-    {
-      "id": "319853263206",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "The adventures of Markela.. (day 49)",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T19:39:07Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319670440551",
-      "userId": "1596223022",
-      "userLogin": "jimmantv",
-      "userName": "jimmantv",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "!Drops! ΠΑΜΕ ONYXIA ME NOSPZY?🚨[FOREVER] PALADIN ALLIANCE PVP 60LVL!! [GR] {ΟΛΟΙ FOLLOW}",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T22:30:41Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Ελληνικά",
-        "Επανάληψη",
-        "drops",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimmantv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/jimmantv"
-    },
-    {
-      "id": "319805077989",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
-      "viewerCount": 1,
-      "startedAt": "2026-12-19T00:29:16Z",
-      "language": "el",
-      "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
-        "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
-    },
-    {
-      "id": "319855169638",
-      "userId": "169419329",
-      "userLogin": "mostlyunboxing",
-      "userName": "MostlyUnboxing",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🔴WOW FOREVER & CHATTING🔴 Part 16 | Σήμερα τελειώνουμε με όλο το Scarlet Monastery!",
-      "viewerCount": 1,
-      "startedAt": "2026-12-18T21:59:10Z",
-      "language": "el",
-      "tags": [
-        "Gaming",
-        "Livestream",
-        "Greece",
-        "Ελληνικά",
-        "wow",
-        "Forever",
-        "wowforever",
-        "WorldofWarcaft",
-        "blizzard",
-        "ClassicWorldofWarcraft"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mostlyunboxing-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/mostlyunboxing"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/velkrithor"
     }
   ]
 }
