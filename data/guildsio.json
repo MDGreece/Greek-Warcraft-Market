@@ -691,7 +691,7 @@
           "realm": 130
         },
         "mythic": {
-          "world": 1866,
+          "world": 1867,
           "region": 876,
           "realm": 89
         }
@@ -853,7 +853,7 @@
           "realm": 70
         },
         "mythic": {
-          "world": 961,
+          "world": 962,
           "region": 499,
           "realm": 20
         }
@@ -870,7 +870,7 @@
           "realm": 62
         },
         "mythic": {
-          "world": 1732,
+          "world": 1734,
           "region": 810,
           "realm": 58
         }
@@ -1049,7 +1049,7 @@
           "realm": 125
         },
         "mythic": {
-          "world": 2188,
+          "world": 2190,
           "region": 1044,
           "realm": 104
         }
@@ -1228,7 +1228,7 @@
           "realm": 110
         },
         "mythic": {
-          "world": 2129,
+          "world": 2131,
           "region": 1011,
           "realm": 101
         }
@@ -2481,8 +2481,8 @@
           "realm": 153
         },
         "mythic": {
-          "world": 5596,
-          "region": 2388,
+          "world": 5597,
+          "region": 2389,
           "realm": 138
         }
       },
@@ -2933,7 +2933,7 @@
           "realm": 147
         },
         "mythic": {
-          "world": 8521,
+          "world": 8522,
           "region": 3604,
           "realm": 163
         }
@@ -3175,8 +3175,8 @@
           "realm": 4
         },
         "heroic": {
-          "world": 11621,
-          "region": 4390,
+          "world": 11624,
+          "region": 4391,
           "realm": 23
         },
         "mythic": {
@@ -3192,7 +3192,7 @@
           "realm": 18
         },
         "heroic": {
-          "world": 13130,
+          "world": 13131,
           "region": 5014,
           "realm": 27
         },
@@ -3516,7 +3516,7 @@
           "realm": 12
         },
         "heroic": {
-          "world": 13638,
+          "world": 13640,
           "region": 5271,
           "realm": 284
         },
@@ -3555,8 +3555,8 @@
           "realm": 225
         },
         "mythic": {
-          "world": 5582,
-          "region": 2382,
+          "world": 5583,
+          "region": 2383,
           "realm": 136
         }
       },
@@ -3729,7 +3729,7 @@
           "realm": 310
         },
         "heroic": {
-          "world": 15454,
+          "world": 15456,
           "region": 5856,
           "realm": 305
         },
@@ -4266,7 +4266,7 @@
           "realm": 0
         },
         "heroic": {
-          "world": 15371,
+          "world": 15373,
           "region": 5821,
           "realm": 175
         },
@@ -4629,7 +4629,7 @@
           "realm": 55
         },
         "mythic": {
-          "world": 2282,
+          "world": 2284,
           "region": 1085,
           "realm": 49
         }
