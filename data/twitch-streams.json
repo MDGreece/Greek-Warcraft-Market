@@ -1,136 +1,28 @@
 {
-  "updatedAt": "2026-12-18T22:43:24.234Z",
+  "updatedAt": "2026-12-19T01:49:17.163Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319665216743",
-      "userId": "49960088",
-      "userLogin": "m0utou",
-      "userName": "m0utou",
+      "id": "319856544998",
+      "userId": "100644161",
+      "userLogin": "mikegoesface",
+      "userName": "Mikegoesface",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "ΟΥΑΟΥ",
-      "viewerCount": 70,
-      "startedAt": "2026-12-18T16:51:05Z",
+      "title": "Level up Chilling",
+      "viewerCount": 19,
+      "startedAt": "2026-12-19T01:08:33Z",
       "language": "el",
       "tags": [
-        "english",
+        "greek",
+        "greece",
+        "fps",
         "Ελληνικά"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_m0utou-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/m0utou"
-    },
-    {
-      "id": "319666574439",
-      "userId": "79301749",
-      "userLogin": "saintargy",
-      "userName": "saintargy",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "wow 59 lvl hungry rogue",
-      "viewerCount": 38,
-      "startedAt": "2026-12-18T18:16:34Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_saintargy-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/saintargy"
-    },
-    {
-      "id": "319668090983",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
-      "viewerCount": 7,
-      "startedAt": "2026-12-18T19:47:42Z",
-      "language": "el",
-      "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
-        "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
-    },
-    {
-      "id": "319799145061",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "0.5 farm almost done! Sunday/Monday Onyxia+Hyjal raiding",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T17:52:29Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "greek",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
-    },
-    {
-      "id": "319846731878",
-      "userId": "1379235840",
-      "userLogin": "monomachousx",
-      "userName": "MonomachousX",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T10:43:21Z",
-      "language": "el",
-      "tags": [
-        "PvP",
-        "greek",
-        "English",
-        "MMORPG",
-        "Leveling",
-        "Warrior",
-        "Launch",
-        "grind",
-        "Hardcore",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/monomachousx"
-    },
-    {
-      "id": "319799145061",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "0.5 farm almost done! Sunday/Monday Onyxia+Hyjal raiding",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T17:52:29Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "greek",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikegoesface-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/mikegoesface"
     },
     {
       "id": "319846731878",
@@ -165,7 +57,7 @@
       "userName": "Kounabee",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "pew pew pew.. (day 49)",
+      "title": "The adventures of Markela.. (day 49)",
       "viewerCount": 3,
       "startedAt": "2026-12-18T19:39:07Z",
       "language": "el",
@@ -177,26 +69,6 @@
       "twitchUrl": "https://www.twitch.tv/kounabee"
     },
     {
-      "id": "319799145061",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "0.5 farm almost done! Sunday/Monday Onyxia+Hyjal raiding",
-      "viewerCount": 3,
-      "startedAt": "2026-12-18T17:52:29Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "greek",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
-    },
-    {
       "id": "319670440551",
       "userId": "1596223022",
       "userLogin": "jimmantv",
@@ -204,7 +76,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "!Drops! ΠΑΜΕ ONYXIA ME NOSPZY?🚨[FOREVER] PALADIN ALLIANCE PVP 60LVL!! [GR] {ΟΛΟΙ FOLLOW}",
-      "viewerCount": 2,
+      "viewerCount": 3,
       "startedAt": "2026-12-18T22:30:41Z",
       "language": "el",
       "tags": [
@@ -216,6 +88,32 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimmantv-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/jimmantv"
+    },
+    {
+      "id": "319805077989",
+      "userId": "150625595",
+      "userLogin": "kanenascast",
+      "userName": "kanenascast",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "GREEK LEGION  RP-PVP  WoW Forever",
+      "viewerCount": 1,
+      "startedAt": "2026-12-19T00:29:16Z",
+      "language": "el",
+      "tags": [
+        "Χαλαρόπαιχνίδι",
+        "wowstreamer",
+        "WoWGreece",
+        "Thessaloniki",
+        "Ελληνικά",
+        "ellinasstreamer",
+        "Ελληναςστριμερ",
+        "Ελληναςstreammer",
+        "ελληνικόgaming",
+        "ελληνικόgaming"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kanenascast"
     },
     {
       "id": "319855169638",
