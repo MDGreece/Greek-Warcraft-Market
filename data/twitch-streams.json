@@ -1,58 +1,28 @@
 {
-  "updatedAt": "2026-12-19T23:30:21.220Z",
+  "updatedAt": "2026-12-20T02:20:56.554Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319864083686",
-      "userId": "81696814",
-      "userLogin": "tyrantfeller",
-      "userName": "Tyrantfeller",
+      "id": "319868042470",
+      "userId": "729769477",
+      "userLogin": "z0gra",
+      "userName": "z0gra",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🔴 ΔΙΑΛΕΙΜΜΑ ΓΙΑ RETAIL",
-      "viewerCount": 17,
-      "startedAt": "2026-12-19T17:05:47Z",
+      "title": "WoW Forever PvP, From Zero to Hero",
+      "viewerCount": 5,
+      "startedAt": "2026-12-19T21:15:10Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
-        "Greece",
-        "English",
-        "MMO",
         "wow",
-        "DropsEnabeled",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "wowretail",
-        "wowforever"
+        "wowstreamer",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
-    },
-    {
-      "id": "319675285863",
-      "userId": "1606904898",
-      "userLogin": "daianostv",
-      "userName": "DaianosTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever Grind, Dungeon and Raid! ⚔️ Come hang out",
-      "viewerCount": 4,
-      "startedAt": "2026-12-19T11:22:06Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "WoWForever",
-        "WorldOfWarcraftForever",
-        "Questing",
-        "Alliance",
-        "SmallStreamer",
-        "Greek",
-        "WoW",
-        "MMORPG"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daianostv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/daianostv"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/z0gra"
     },
     {
       "id": "319867472998",
@@ -62,7 +32,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "The adventures of Markela.. (day 50)",
-      "viewerCount": 4,
+      "viewerCount": 2,
       "startedAt": "2026-12-19T20:33:08Z",
       "language": "el",
       "tags": [
@@ -71,50 +41,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319867472998",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "The adventures of Markela.. (day 50)",
-      "viewerCount": 4,
-      "startedAt": "2026-12-19T20:33:08Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319679159015",
-      "userId": "537931796",
-      "userLogin": "woopwoop7",
-      "userName": "WoopWoop7",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
-      "viewerCount": 3,
-      "startedAt": "2026-12-19T16:41:16Z",
-      "language": "sk",
-      "tags": [
-        "Ελληνικά",
-        "Русский",
-        "Deutsch",
-        "TiếngViệt",
-        "粵語",
-        "Čeština",
-        "العربية",
-        "Tagalog",
-        "Nederlands",
-        "ภาษาไทย"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/woopwoop7"
     }
   ]
 }
