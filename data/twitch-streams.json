@@ -1,46 +1,100 @@
 {
-  "updatedAt": "2026-12-20T02:20:56.554Z",
+  "updatedAt": "2026-12-20T08:37:33.360Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319868042470",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
+      "id": "319687319015",
+      "userId": "73779495",
+      "userLogin": "baron_oni",
+      "userName": "Baron_Oni",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, From Zero to Hero",
-      "viewerCount": 5,
-      "startedAt": "2026-12-19T21:15:10Z",
+      "title": "Κυριακή χωρίς εμένα γίνεται; / !drip !cmnds 👣 Follow @unitedhubtv & @greekproleague 👣",
+      "viewerCount": 12,
+      "startedAt": "2026-12-20T06:02:30Z",
       "language": "el",
       "tags": [
+        "Competitive",
+        "Delulu",
+        "Greek",
+        "Greece",
+        "420",
         "Ελληνικά",
-        "wow",
-        "wowstreamer",
-        "ΤαDropΕνεργοποιήθηκαν"
+        "TryhardGameplay",
+        "PvP",
+        "CS2",
+        "wowforever"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_baron_oni-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/baron_oni"
     },
     {
-      "id": "319867472998",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
+      "id": "319871727078",
+      "userId": "99727497",
+      "userLogin": "kagourotv",
+      "userName": "KagouroTV",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "The adventures of Markela.. (day 50)",
-      "viewerCount": 2,
-      "startedAt": "2026-12-19T20:33:08Z",
+      "title": "Κυριακάτικες περιπέτειες",
+      "viewerCount": 4,
+      "startedAt": "2026-12-20T07:40:53Z",
       "language": "el",
       "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
+        "GoodVibesOnly",
+        "greek",
+        "Ελληνικά"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kagourotv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kagourotv"
+    },
+    {
+      "id": "316377058899",
+      "userId": "1372110390",
+      "userLogin": "velkrithor",
+      "userName": "velkrithor",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "WOW FOREVER LIVE |  UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE!",
+      "viewerCount": 1,
+      "startedAt": "2026-12-20T06:20:55Z",
+      "language": "el",
+      "tags": [
+        "greek",
+        "ellhnika",
+        "ελληνικα",
+        "games",
+        "wow",
+        "forever",
+        "chilling",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/velkrithor"
+    },
+    {
+      "id": "319821445477",
+      "userId": "112793047",
+      "userLogin": "corgideustv",
+      "userName": "CorgideusTV",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Warcraft Forever LIVE | The Journey to Level 60  day (32)",
+      "viewerCount": 1,
+      "startedAt": "2026-12-20T08:30:20Z",
+      "language": "en",
+      "tags": [
+        "greek",
+        "English",
+        "warcraft",
+        "worldofwarcraft",
+        "wow",
+        "DropsEnabled",
+        "wowforever"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_corgideustv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/corgideustv"
     }
   ]
 }
