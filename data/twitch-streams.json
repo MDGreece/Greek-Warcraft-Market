@@ -1,69 +1,48 @@
 {
-  "updatedAt": "2026-12-21T01:28:56.792Z",
+  "updatedAt": "2026-12-21T07:46:59.073Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319833153253",
-      "userId": "100644161",
-      "userLogin": "mikegoesface",
-      "userName": "Mikegoesface",
+      "id": "319835438181",
+      "userId": "173254032",
+      "userLogin": "razzeu",
+      "userName": "Razzeu",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "All bosses cleared Alt time",
-      "viewerCount": 44,
-      "startedAt": "2026-12-20T23:54:28Z",
-      "language": "el",
-      "tags": [
-        "greek",
-        "greece",
-        "fps",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikegoesface-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/mikegoesface"
-    },
-    {
-      "id": "319832903397",
-      "userId": "1596223022",
-      "userLogin": "jimmantv",
-      "userName": "jimmantv",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "!Drops! ΡΙΞΑΜΕ ONYXIA ΚΑΙ CHILLAROUME!🚨[FOREVER] PALADIN ALLIANCE PVP 60LVL!! [GR] {ΟΛΟΙ FOLLOW}",
-      "viewerCount": 6,
-      "startedAt": "2026-12-20T23:17:54Z",
+      "title": "blast o clock !mic",
+      "viewerCount": 1,
+      "startedAt": "2026-12-21T07:35:57Z",
       "language": "el",
       "tags": [
         "English",
+        "Greek",
         "Ελληνικά",
-        "Επανάληψη",
-        "drops",
         "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimmantv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/jimmantv"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_razzeu-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/razzeu"
     },
     {
-      "id": "319833273829",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
+      "id": "319885570918",
+      "userId": "81130278",
+      "userLogin": "nikosgr__",
+      "userName": "NikosGR__",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, From Zero to Hero",
-      "viewerCount": 3,
-      "startedAt": "2026-12-21T00:13:40Z",
+      "title": "",
+      "viewerCount": 0,
+      "startedAt": "2026-12-21T06:55:36Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
-        "wow",
-        "wowstreamer",
+        "English",
+        "DropsEnable",
         "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/nikosgr__"
     }
   ]
 }
