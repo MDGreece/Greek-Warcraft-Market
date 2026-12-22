@@ -1,91 +1,28 @@
 {
-  "updatedAt": "2026-12-22T19:07:33.566Z",
+  "updatedAt": "2026-12-22T23:48:36.181Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319902039398",
-      "userId": "69183831",
-      "userLogin": "jazggz",
-      "userName": "Jazggz",
+      "id": "319858121957",
+      "userId": "100644161",
+      "userLogin": "mikegoesface",
+      "userName": "Mikegoesface",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "GOLD FARM 🎄60 WARLOCK PVP RANK 12  ♾️WoW Forever♾️|  !RXP  #3 DUEL TOURNAMENT WARLOCK",
-      "viewerCount": 265,
-      "startedAt": "2026-12-22T15:08:39Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "PvP",
-        "Arena",
-        "WoW",
-        "Warlock",
-        "greek",
-        "pve",
-        "wowforever",
-        "MMORPG",
-        "DropsEnabled"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jazggz-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/jazggz"
-    },
-    {
-      "id": "319856924261",
-      "userId": "126713901",
-      "userLogin": "vroxovatis",
-      "userName": "vroxovatis",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Pre X-mass content. Mount Hyjal progress. Guild Raid..",
-      "viewerCount": 13,
-      "startedAt": "2026-12-22T18:31:49Z",
+      "title": "Alt time All bosses Down",
+      "viewerCount": 54,
+      "startedAt": "2026-12-22T19:33:58Z",
       "language": "el",
       "tags": [
         "greek",
-        "18pluschannel",
+        "greece",
+        "fps",
         "Ελληνικά"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vroxovatis-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/vroxovatis"
-    },
-    {
-      "id": "319856924261",
-      "userId": "126713901",
-      "userLogin": "vroxovatis",
-      "userName": "vroxovatis",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Pre X-mass content. Mount Hyjal progress. Guild Raid..",
-      "viewerCount": 13,
-      "startedAt": "2026-12-22T18:31:49Z",
-      "language": "el",
-      "tags": [
-        "greek",
-        "18pluschannel",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vroxovatis-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/vroxovatis"
-    },
-    {
-      "id": "317596284372",
-      "userId": "1594257267",
-      "userLogin": "kanulin_fey",
-      "userName": "kanulin_fey",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "World of Warcraft for ever! Battle grounds time!",
-      "viewerCount": 8,
-      "startedAt": "2026-12-22T18:11:29Z",
-      "language": "el",
-      "tags": [
-        "Επανάληψη",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanulin_fey-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanulin_fey"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikegoesface-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/mikegoesface"
     },
     {
       "id": "319904859750",
@@ -95,7 +32,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "Pug NIGHT<ΤΖΑΤΖΙΚΙ>ψάχνει άτομα για raid! Horde PVP EU 🔵🟣!tts",
-      "viewerCount": 8,
+      "viewerCount": 7,
       "startedAt": "2026-12-22T18:23:23Z",
       "language": "el",
       "tags": [
@@ -108,72 +45,63 @@
       "twitchUrl": "https://www.twitch.tv/dukedidi"
     },
     {
-      "id": "319717923431",
-      "userId": "1565455099",
-      "userLogin": "tildagg",
-      "userName": "TildaGG",
+      "id": "319860873445",
+      "userId": "729769477",
+      "userLogin": "z0gra",
+      "userName": "z0gra",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "[DROPS] 🤖 Lost my job to AI 🤖, Double account finally, ALT TABBING DAY - !song !socials !discord",
-      "viewerCount": 8,
-      "startedAt": "2026-12-22T15:22:35Z",
+      "title": "WoW Forever PvP, From Zero to Hero",
+      "viewerCount": 6,
+      "startedAt": "2026-12-22T22:41:22Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "wow",
+        "wowstreamer",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/z0gra"
+    },
+    {
+      "id": "319724893159",
+      "userId": "1596223022",
+      "userLogin": "jimmantv",
+      "userName": "jimmantv",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "!Drops! CHILLAROUME ΜΕ NOSPZY !🚨[FOREVER] PALADIN ALLIANCE PVP 60LVL!! [GR] {ΟΛΟΙ FOLLOW}",
+      "viewerCount": 5,
+      "startedAt": "2026-12-22T22:13:30Z",
       "language": "el",
       "tags": [
         "English",
-        "funny",
-        "WorldofWarcaft",
-        "greek"
+        "Ελληνικά",
+        "Επανάληψη",
+        "drops",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tildagg-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tildagg"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jimmantv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/jimmantv"
     },
     {
-      "id": "319721485287",
-      "userId": "27162477",
-      "userLogin": "humanxii",
-      "userName": "HumanXII",
+      "id": "319718993383",
+      "userId": "848000294",
+      "userLogin": "kounabee",
+      "userName": "Kounabee",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "Priest Gameplay",
+      "title": "run for twink19? (day 53)",
       "viewerCount": 4,
-      "startedAt": "2026-12-22T18:46:01Z",
+      "startedAt": "2026-12-22T16:26:23Z",
       "language": "el",
       "tags": [
-        "wow",
-        "forever",
-        "classic",
-        "pvp",
-        "greece",
-        "english",
-        "arena",
-        "Ελληνικά"
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_humanxii-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/humanxii"
-    },
-    {
-      "id": "319721485287",
-      "userId": "27162477",
-      "userLogin": "humanxii",
-      "userName": "HumanXII",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Priest Gameplay",
-      "viewerCount": 4,
-      "startedAt": "2026-12-22T18:46:01Z",
-      "language": "el",
-      "tags": [
-        "wow",
-        "forever",
-        "classic",
-        "pvp",
-        "greece",
-        "english",
-        "arena",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_humanxii-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/humanxii"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kounabee"
     },
     {
       "id": "319851189477",
@@ -183,7 +111,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
-      "viewerCount": 3,
+      "viewerCount": 2,
       "startedAt": "2026-12-22T11:09:36Z",
       "language": "el",
       "tags": [
@@ -200,32 +128,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/monomachousx"
-    },
-    {
-      "id": "319850786149",
-      "userId": "1372110390",
-      "userLogin": "velkrithor",
-      "userName": "velkrithor",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🔥 WOW FOREVER LIVE | 💀 UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE! ❤️‍🔥",
-      "viewerCount": 3,
-      "startedAt": "2026-12-22T10:20:16Z",
-      "language": "en",
-      "tags": [
-        "greek",
-        "ellhnika",
-        "ελληνικα",
-        "games",
-        "wow",
-        "forever",
-        "chilling",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "English"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/velkrithor"
     },
     {
       "id": "319853698149",
@@ -251,100 +153,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daianostv-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/daianostv"
-    },
-    {
-      "id": "319718993383",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "run for twink19? (day 53)",
-      "viewerCount": 2,
-      "startedAt": "2026-12-22T16:26:23Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319855862757",
-      "userId": "143968874",
-      "userLogin": "reddalf",
-      "userName": "Reddalf",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🔴 PvP with Sick-dalf | <Red Wizards>🔴 lvl 60 Wrack Warlock PvP | !discord",
-      "viewerCount": 2,
-      "startedAt": "2026-12-22T17:31:40Z",
-      "language": "en",
-      "tags": [
-        "greek",
-        "Ελληνικά",
-        "feet",
-        "English",
-        "WorldofWarcaft",
-        "worldofwarcraftclassic",
-        "WoWGreece",
-        "worldofwarcraftforever",
-        "WarlockMain",
-        "DropsEnabled"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_reddalf-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/reddalf"
-    },
-    {
-      "id": "319720118247",
-      "userId": "537931796",
-      "userLogin": "woopwoop7",
-      "userName": "WoopWoop7",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
-      "viewerCount": 2,
-      "startedAt": "2026-12-22T17:28:54Z",
-      "language": "sk",
-      "tags": [
-        "Ελληνικά",
-        "Русский",
-        "Deutsch",
-        "TiếngViệt",
-        "粵語",
-        "Čeština",
-        "العربية",
-        "Tagalog",
-        "Nederlands",
-        "ภาษาไทย"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/woopwoop7"
-    },
-    {
-      "id": "319721092711",
-      "userId": "501592583",
-      "userLogin": "biowow",
-      "userName": "biowow",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "fahhh no token",
-      "viewerCount": 1,
-      "startedAt": "2026-12-22T18:23:15Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Greek",
-        "Ελληνικά",
-        "Greece",
-        "MMORPG",
-        "Raiding",
-        "PvP",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_biowow-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/biowow"
     },
     {
       "id": "319720547687",
@@ -373,54 +181,24 @@
       "twitchUrl": "https://www.twitch.tv/kanenascast"
     },
     {
-      "id": "319721092711",
-      "userId": "501592583",
-      "userLogin": "biowow",
-      "userName": "biowow",
+      "id": "319720951143",
+      "userId": "69990319",
+      "userLogin": "moserakos",
+      "userName": "Moserakos",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "fahhh no token",
+      "title": "Resto Shaman 60 - Hunter Alt Leveling WOW Forever PvE EU Horde",
       "viewerCount": 1,
-      "startedAt": "2026-12-22T18:23:15Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Greek",
-        "Ελληνικά",
-        "Greece",
-        "MMORPG",
-        "Raiding",
-        "PvP",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_biowow-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/biowow"
-    },
-    {
-      "id": "319721386343",
-      "userId": "471317541",
-      "userLogin": "hypertatos",
-      "userName": "hypertatos",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "FIRST TIME ALLIANCE!!!MAGE LVLING",
-      "viewerCount": 1,
-      "startedAt": "2026-12-22T18:40:03Z",
+      "startedAt": "2026-12-22T18:14:52Z",
       "language": "en",
       "tags": [
-        "gaming",
-        "MMORPG",
         "English",
-        "PvE",
-        "PvP",
-        "Leveling",
-        "GR",
-        "greek",
-        "dota",
-        "dota2"
+        "Ελληνικά",
+        "Forever",
+        "wowforever"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hypertatos-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/hypertatos"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moserakos-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/moserakos"
     }
   ]
 }
