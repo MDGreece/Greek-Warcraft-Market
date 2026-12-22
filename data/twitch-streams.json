@@ -1,82 +1,10 @@
 {
-  "updatedAt": "2026-12-21T23:40:30.153Z",
+  "updatedAt": "2026-12-22T04:22:32.755Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319889852646",
-      "userId": "1100010133",
-      "userLogin": "k1llatvv",
-      "userName": "k1llatvv",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🔥💧    ⚔️🔥💧 Ο Ποιο αντρικος Rogue Φαπα-Ξαπλα-Κασερι-Σαλαμι  60 LvL PvP Server Guild <<GoNext>> ⚔️🗡️",
-      "viewerCount": 10,
-      "startedAt": "2026-12-21T15:37:13Z",
-      "language": "el",
-      "tags": [
-        "Greek",
-        "Dropsenabled",
-        "English",
-        "Ελληνικα",
-        "suport",
-        "worldofwarcraft",
-        "tank",
-        "Mythicplus",
-        "Ελληνικά",
-        "wowforever"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_k1llatvv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/k1llatvv"
-    },
-    {
-      "id": "319845301605",
-      "userId": "729769477",
-      "userLogin": "z0gra",
-      "userName": "z0gra",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever PvP, From Zero to Hero",
-      "viewerCount": 8,
-      "startedAt": "2026-12-21T20:32:04Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "wow",
-        "wowstreamer",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_z0gra-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/z0gra"
-    },
-    {
-      "id": "319710822119",
-      "userId": "537931796",
-      "userLogin": "woopwoop7",
-      "userName": "WoopWoop7",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
-      "viewerCount": 3,
-      "startedAt": "2026-12-21T21:53:10Z",
-      "language": "sk",
-      "tags": [
-        "Ελληνικά",
-        "Русский",
-        "Deutsch",
-        "TiếngViệt",
-        "粵語",
-        "Čeština",
-        "العربية",
-        "Tagalog",
-        "Nederlands",
-        "ภาษาไทย"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/woopwoop7"
-    },
-    {
       "id": "319841441893",
       "userId": "848000294",
       "userLogin": "kounabee",
@@ -84,7 +12,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "run for twink19? (day 52)",
-      "viewerCount": 3,
+      "viewerCount": 1,
       "startedAt": "2026-12-21T17:03:09Z",
       "language": "el",
       "tags": [
@@ -93,75 +21,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319841441893",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "run for twink19? (day 52)",
-      "viewerCount": 3,
-      "startedAt": "2026-12-21T17:03:09Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319709097191",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
-      "viewerCount": 1,
-      "startedAt": "2026-12-21T19:39:45Z",
-      "language": "el",
-      "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
-        "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
-    },
-    {
-      "id": "319705405927",
-      "userId": "1606904898",
-      "userLogin": "daianostv",
-      "userName": "DaianosTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever Grind, Dungeon and Raid! ⚔️ Come hang out",
-      "viewerCount": 1,
-      "startedAt": "2026-12-21T15:42:13Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "WoWForever",
-        "WorldOfWarcraftForever",
-        "Questing",
-        "Alliance",
-        "SmallStreamer",
-        "Greek",
-        "WoW",
-        "MMORPG"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daianostv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/daianostv"
     }
   ]
 }
