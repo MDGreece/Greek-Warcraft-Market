@@ -1,7 +1,104 @@
 {
-  "updatedAt": "2026-12-23T03:42:08.155Z",
+  "updatedAt": "2026-12-23T10:58:50.625Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
-  "streams": []
+  "streams": [
+    {
+      "id": "319727768679",
+      "userId": "114124993",
+      "userLogin": "mordekillgr",
+      "userName": "MordeKillGR",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[GR/ENG]🔥Πρωινός Καφές with @Mordekillgr 🔥 |  !merch , !sounds , !platforms , !gamelab",
+      "viewerCount": 28,
+      "startedAt": "2026-12-23T08:04:22Z",
+      "language": "el",
+      "tags": [
+        "CoffeeAddict",
+        "Musician",
+        "Greece",
+        "guitarist",
+        "Metal",
+        "Rock",
+        "Engisih",
+        "Interactive",
+        "music",
+        "MetalMusic"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mordekillgr-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/mordekillgr"
+    },
+    {
+      "id": "319911459558",
+      "userId": "271733489",
+      "userLogin": "takamura_mimis",
+      "userName": "takamura_mimis",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Finishing 0.5- Retri/ Hunter - Wow Forever-  PvE",
+      "viewerCount": 6,
+      "startedAt": "2026-12-23T08:26:01Z",
+      "language": "en",
+      "tags": [
+        "English",
+        "Greek",
+        "Ελληνικά",
+        "chill",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
+    },
+    {
+      "id": "319911440358",
+      "userId": "1372110390",
+      "userLogin": "velkrithor",
+      "userName": "velkrithor",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "🔥 WOW FOREVER LIVE | 💀 UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE! ❤️‍🔥",
+      "viewerCount": 2,
+      "startedAt": "2026-12-23T08:23:07Z",
+      "language": "en",
+      "tags": [
+        "greek",
+        "ellhnika",
+        "ελληνικα",
+        "games",
+        "wow",
+        "forever",
+        "chilling",
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν",
+        "English"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/velkrithor"
+    },
+    {
+      "id": "319728618727",
+      "userId": "167369818",
+      "userLogin": "iliasanth",
+      "userName": "IliasAnth",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Road To Rank 13. #1 Greek Warlock.",
+      "viewerCount": 1,
+      "startedAt": "2026-12-23T10:13:48Z",
+      "language": "el",
+      "tags": [
+        "greek",
+        "greece",
+        "apex",
+        "apexlegends",
+        "Ελληνικά",
+        "Horror",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iliasanth-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/iliasanth"
+    }
+  ]
 }
