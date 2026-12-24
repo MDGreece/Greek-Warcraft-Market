@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:59:44.144Z",
+  "updatedAt": "2026-12-24T17:10:42.417Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
@@ -11,8 +11,8 @@
       "userName": "Jazggz",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🎄MERRY CHRISTMAS & HAPPY HOLIDAYS🎄60 WARLOCK PVP RANK 14 BLAST   ♾️WoW Forever♾️|  !RXP  #3 DUEL TOURNAMENT WARLOCK",
-      "viewerCount": 234,
+      "title": "🎄MERRY CHRISTMAS & HAPPY HOLIDAYS🎄GOLD FARM 60 WARLOCK PVP RANK 14 BLAST   ♾️WoW Forever♾️|  !RXP  #3 DUEL TOURNAMENT WARLOCK",
+      "viewerCount": 376,
       "startedAt": "2026-12-24T09:17:53Z",
       "language": "en",
       "tags": [
@@ -31,34 +31,15 @@
       "twitchUrl": "https://www.twitch.tv/jazggz"
     },
     {
-      "id": "319878235877",
-      "userId": "99727497",
-      "userLogin": "kagourotv",
-      "userName": "KagouroTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Psaxnontas ta BiS kommatia mas!Kalimera",
-      "viewerCount": 14,
-      "startedAt": "2026-12-24T08:11:26Z",
-      "language": "el",
-      "tags": [
-        "GoodVibesOnly",
-        "greek",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kagourotv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kagourotv"
-    },
-    {
-      "id": "319924771942",
+      "id": "319744818791",
       "userId": "501386295",
       "userLogin": "zaxstv",
       "userName": "ZaxsTV",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "[R1 DEMO] Retail PvP Sick muted stream",
-      "viewerCount": 12,
-      "startedAt": "2026-12-24T07:46:29Z",
+      "title": "[R1 DEMO] Retail PvP",
+      "viewerCount": 137,
+      "startedAt": "2026-12-24T13:45:31Z",
       "language": "en",
       "tags": [
         "English",
@@ -76,15 +57,114 @@
       "twitchUrl": "https://www.twitch.tv/zaxstv"
     },
     {
-      "id": "319925351526",
+      "id": "319882590565",
+      "userId": "57045135",
+      "userLogin": "karotoulis",
+      "userName": "karotoulis",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "FIRST RAID WITH GUILD/60 LVL RESTO SHAMAN @the_unstables",
+      "viewerCount": 9,
+      "startedAt": "2026-12-24T15:59:56Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_karotoulis-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/karotoulis"
+    },
+    {
+      "id": "319882590565",
+      "userId": "57045135",
+      "userLogin": "karotoulis",
+      "userName": "karotoulis",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "FIRST RAID WITH GUILD/60 LVL RESTO SHAMAN @the_unstables",
+      "viewerCount": 9,
+      "startedAt": "2026-12-24T15:59:56Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_karotoulis-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/karotoulis"
+    },
+    {
+      "id": "319746707943",
+      "userId": "81696814",
+      "userLogin": "tyrantfeller",
+      "userName": "Tyrantfeller",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "🔥BETTER CALL HORDE ΚΑΙ ΣΤΟ RETAIL 🔥",
+      "viewerCount": 8,
+      "startedAt": "2026-12-24T16:37:42Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "Greece",
+        "English",
+        "MMO",
+        "wow",
+        "DropsEnabeled",
+        "ΤαDropΕνεργοποιήθηκαν",
+        "wowretail",
+        "wowforever"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
+    },
+    {
+      "id": "319745532007",
+      "userId": "1565455099",
+      "userLogin": "tildagg",
+      "userName": "TildaGG",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[DROPS] 🤖 Lost my job to AI 🤖, MERRY CHRISTMAS - NEW EMOJIS \"NTEMEK\" - !song !socials !discord",
+      "viewerCount": 4,
+      "startedAt": "2026-12-24T14:54:16Z",
+      "language": "el",
+      "tags": [
+        "English",
+        "funny",
+        "WorldofWarcaft",
+        "greek",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tildagg-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/tildagg"
+    },
+    {
+      "id": "319926661606",
+      "userId": "83827723",
+      "userLogin": "botgokubg",
+      "userName": "botgokuBG",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "..mporei na vgaloume olo to 2026.. Maybe",
+      "viewerCount": 3,
+      "startedAt": "2026-12-24T11:39:19Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_botgokubg-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/botgokubg"
+    },
+    {
+      "id": "319929909350",
       "userId": "777030215",
       "userLogin": "megnagun_",
       "userName": "megnagun_",
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "Farming,Grinding and Dungeoning!!Resto druid !!",
-      "viewerCount": 7,
-      "startedAt": "2026-12-24T09:11:26Z",
+      "viewerCount": 3,
+      "startedAt": "2026-12-24T16:58:45Z",
       "language": "el",
       "tags": [
         "GreekStreamer",
@@ -102,88 +182,99 @@
       "twitchUrl": "https://www.twitch.tv/megnagun_"
     },
     {
-      "id": "319924903654",
-      "userId": "271733489",
-      "userLogin": "takamura_mimis",
-      "userName": "takamura_mimis",
+      "id": "319881227749",
+      "userId": "973186968",
+      "userLogin": "chefschoicetv",
+      "userName": "ChefsChoiceTV",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "chilling- Retri  Pala - Wow Forever-  PvE",
+      "title": "WoW forever-♾️- Barrow Deeps Fresh run.",
       "viewerCount": 2,
-      "startedAt": "2026-12-24T08:08:28Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "Greek",
-        "Ελληνικά",
-        "chill",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
-    },
-    {
-      "id": "319924448486",
-      "userId": "81130278",
-      "userLogin": "nikosgr__",
-      "userName": "NikosGR__",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "",
-      "viewerCount": 2,
-      "startedAt": "2026-12-24T06:43:44Z",
+      "startedAt": "2026-12-24T14:02:29Z",
       "language": "el",
       "tags": [
-        "Ελληνικά",
+        "Leveling",
         "English",
-        "DropsEnable",
+        "Ελληνικά",
+        "PvP",
+        "Rogue",
         "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/nikosgr__"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chefschoicetv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/chefschoicetv"
     },
     {
-      "id": "319877854565",
-      "userId": "1372110390",
-      "userLogin": "velkrithor",
-      "userName": "velkrithor",
+      "id": "319930015974",
+      "userId": "1361291212",
+      "userLogin": "stonedpixelss",
+      "userName": "stonedpixelss",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🔥 WOW FOREVER LIVE | 💀 UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE! ❤️‍🔥",
-      "viewerCount": 2,
-      "startedAt": "2026-12-24T06:53:48Z",
+      "title": "🔴WoW Leveling PVPEU GR/EN) 🔴",
+      "viewerCount": 1,
+      "startedAt": "2026-12-24T17:07:18Z",
+      "language": "el",
+      "tags": [
+        "English",
+        "Ελλάδα",
+        "Ελληνικά",
+        "Επανάληψη",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stonedpixelss-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/stonedpixelss"
+    },
+    {
+      "id": "319883097957",
+      "userId": "537931796",
+      "userLogin": "woopwoop7",
+      "userName": "WoopWoop7",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
+      "viewerCount": 1,
+      "startedAt": "2026-12-24T16:43:32Z",
+      "language": "sk",
+      "tags": [
+        "Ελληνικά",
+        "Русский",
+        "Deutsch",
+        "TiếngViệt",
+        "粵語",
+        "Čeština",
+        "العربية",
+        "Tagalog",
+        "Nederlands",
+        "ภาษาไทย"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/woopwoop7"
+    },
+    {
+      "id": "319745747047",
+      "userId": "471317541",
+      "userLogin": "hypertatos",
+      "userName": "hypertatos",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "FIRST TIME ALLIANCE!!!MAGE LVLING",
+      "viewerCount": 1,
+      "startedAt": "2026-12-24T15:12:27Z",
       "language": "en",
       "tags": [
+        "gaming",
+        "MMORPG",
+        "English",
+        "PvE",
+        "PvP",
+        "Leveling",
+        "GR",
         "greek",
-        "ellhnika",
-        "ελληνικα",
-        "games",
-        "wow",
-        "forever",
-        "chilling",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "English"
+        "dota",
+        "dota2"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/velkrithor"
-    },
-    {
-      "id": "319925682278",
-      "userId": "83827723",
-      "userLogin": "botgokubg",
-      "userName": "botgokuBG",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "..mporei na vgaloume olo to 2026.. Maybe",
-      "viewerCount": 0,
-      "startedAt": "2026-12-24T09:56:15Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_botgokubg-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/botgokubg"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hypertatos-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/hypertatos"
     }
   ]
 }
