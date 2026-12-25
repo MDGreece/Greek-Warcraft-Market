@@ -1,48 +1,99 @@
 {
-  "updatedAt": "2026-12-25T02:29:38.049Z",
+  "updatedAt": "2026-12-25T09:25:53.483Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319748420583",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
+      "id": "319890936165",
+      "userId": "271733489",
+      "userLogin": "takamura_mimis",
+      "userName": "takamura_mimis",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "BG farming finally!",
-      "viewerCount": 4,
-      "startedAt": "2026-12-24T19:12:32Z",
-      "language": "el",
+      "title": "chilling- Retri  Pala - Wow Forever-  PvE",
+      "viewerCount": 6,
+      "startedAt": "2026-12-25T08:39:09Z",
+      "language": "en",
       "tags": [
         "English",
-        "greek",
+        "Greek",
         "Ελληνικά",
+        "chill",
         "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
     },
     {
-      "id": "319932125670",
-      "userId": "81130278",
-      "userLogin": "nikosgr__",
-      "userName": "NikosGR__",
+      "id": "319890949093",
+      "userId": "99727497",
+      "userLogin": "kagourotv",
+      "userName": "KagouroTV",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "Finaly 60!",
-      "viewerCount": 1,
-      "startedAt": "2026-12-24T20:06:31Z",
+      "title": "2+3 Dungeons Today | Merry Christmas! 🎄",
+      "viewerCount": 5,
+      "startedAt": "2026-12-25T08:41:26Z",
       "language": "el",
+      "tags": [
+        "GoodVibesOnly",
+        "greek",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kagourotv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kagourotv"
+    },
+    {
+      "id": "319937004134",
+      "userId": "1379235840",
+      "userLogin": "monomachousx",
+      "userName": "MonomachousX",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
+      "viewerCount": 4,
+      "startedAt": "2026-12-25T08:41:18Z",
+      "language": "el",
+      "tags": [
+        "PvP",
+        "greek",
+        "English",
+        "MMORPG",
+        "Leveling",
+        "Warrior",
+        "Launch",
+        "grind",
+        "Hardcore",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/monomachousx"
+    },
+    {
+      "id": "319753574503",
+      "userId": "103515432",
+      "userLogin": "kitaki_",
+      "userName": "kitaki_",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Cozy Farming (once again) - I'm Cold.",
+      "viewerCount": 2,
+      "startedAt": "2026-12-25T08:12:44Z",
+      "language": "en",
       "tags": [
         "Ελληνικά",
         "English",
-        "DropsEnable",
-        "ΤαDropΕνεργοποιήθηκαν"
+        "greek",
+        "English",
+        "wow",
+        "wowstreamer",
+        "wowretail",
+        "hearthstone",
+        "DropsEnabled"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/nikosgr__"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kitaki_-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kitaki_"
     }
   ]
 }
