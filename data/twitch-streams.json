@@ -1,48 +1,34 @@
 {
-  "updatedAt": "2026-12-25T09:25:53.483Z",
+  "updatedAt": "2026-12-25T16:45:58.786Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319890936165",
-      "userId": "271733489",
-      "userLogin": "takamura_mimis",
-      "userName": "takamura_mimis",
+      "id": "319941361382",
+      "userId": "69183831",
+      "userLogin": "jazggz",
+      "userName": "Jazggz",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "chilling- Retri  Pala - Wow Forever-  PvE",
-      "viewerCount": 6,
-      "startedAt": "2026-12-25T08:39:09Z",
+      "title": "BIG GOLD FARM🎄MERRY CHRISTMAS & HAPPY HOLIDAYS🎄GOLD FARM 60 WARLOCK PVP RANK 14 BLAST   ♾️WoW Forever♾️|  !RXP  #3 DUEL TOURNAMENT WARLOCK",
+      "viewerCount": 335,
+      "startedAt": "2026-12-25T16:00:48Z",
       "language": "en",
       "tags": [
         "English",
-        "Greek",
-        "Ελληνικά",
-        "chill",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
-    },
-    {
-      "id": "319890949093",
-      "userId": "99727497",
-      "userLogin": "kagourotv",
-      "userName": "KagouroTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "2+3 Dungeons Today | Merry Christmas! 🎄",
-      "viewerCount": 5,
-      "startedAt": "2026-12-25T08:41:26Z",
-      "language": "el",
-      "tags": [
-        "GoodVibesOnly",
+        "PvP",
+        "Arena",
+        "WoW",
+        "Warlock",
         "greek",
-        "Ελληνικά"
+        "pve",
+        "wowforever",
+        "MMORPG",
+        "DropsEnabled"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kagourotv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kagourotv"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jazggz-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/jazggz"
     },
     {
       "id": "319937004134",
@@ -52,7 +38,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
-      "viewerCount": 4,
+      "viewerCount": 7,
       "startedAt": "2026-12-25T08:41:18Z",
       "language": "el",
       "tags": [
@@ -71,29 +57,103 @@
       "twitchUrl": "https://www.twitch.tv/monomachousx"
     },
     {
-      "id": "319753574503",
-      "userId": "103515432",
-      "userLogin": "kitaki_",
-      "userName": "kitaki_",
+      "id": "319754928103",
+      "userId": "76606429",
+      "userLogin": "krissaros",
+      "userName": "krissaros",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "Cozy Farming (once again) - I'm Cold.",
+      "title": "BG farming finally!",
+      "viewerCount": 6,
+      "startedAt": "2026-12-25T11:27:16Z",
+      "language": "el",
+      "tags": [
+        "English",
+        "greek",
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/krissaros"
+    },
+    {
+      "id": "319895600613",
+      "userId": "81696814",
+      "userLogin": "tyrantfeller",
+      "userName": "Tyrantfeller",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "🎅BETTER CALL HORDE  |  ΚΑΛΑ ΧΡΙΣΤΟΥΓΕΝΝΑ🎄 |  ΠΑΡΕΑ ΜΕ WOW👌",
+      "viewerCount": 5,
+      "startedAt": "2026-12-25T16:14:47Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "Greece",
+        "English",
+        "MMO",
+        "wow",
+        "DropsEnabeled",
+        "ΤαDropΕνεργοποιήθηκαν",
+        "wowretail",
+        "worldoftwarcraft"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
+    },
+    {
+      "id": "319892064229",
+      "userId": "83827723",
+      "userLogin": "botgokubg",
+      "userName": "botgokuBG",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Den yparxoun giortes pleon..",
       "viewerCount": 2,
-      "startedAt": "2026-12-25T08:12:44Z",
-      "language": "en",
+      "startedAt": "2026-12-25T11:14:01Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_botgokubg-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/botgokubg"
+    },
+    {
+      "id": "319938569958",
+      "userId": "109089803",
+      "userLogin": "xhellyox",
+      "userName": "xhellyox",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Kala Xristougenna",
+      "viewerCount": 1,
+      "startedAt": "2026-12-25T12:17:54Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xhellyox-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/xhellyox"
+    },
+    {
+      "id": "319755314151",
+      "userId": "81130278",
+      "userLogin": "nikosgr__",
+      "userName": "NikosGR__",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "d(-_-)b",
+      "viewerCount": 1,
+      "startedAt": "2026-12-25T12:13:26Z",
+      "language": "el",
       "tags": [
         "Ελληνικά",
         "English",
-        "greek",
-        "English",
-        "wow",
-        "wowstreamer",
-        "wowretail",
-        "hearthstone",
-        "DropsEnabled"
+        "DropsEnable",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kitaki_-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kitaki_"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/nikosgr__"
     }
   ]
 }
