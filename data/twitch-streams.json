@@ -1,60 +1,53 @@
 {
-  "updatedAt": "2026-12-26T01:48:20.151Z",
+  "updatedAt": "2026-12-26T07:51:39.581Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319761885671",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
+      "id": "319904176997",
+      "userId": "99727497",
+      "userLogin": "kagourotv",
+      "userName": "KagouroTV",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
-      "viewerCount": 1,
-      "startedAt": "2026-12-25T19:25:37Z",
+      "title": "prwina dungeonakia | Merry Christmas! 🎄",
+      "viewerCount": 4,
+      "startedAt": "2026-12-26T07:09:51Z",
       "language": "el",
       "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
-        "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
+        "GoodVibesOnly",
+        "greek",
+        "Ελληνικά"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kagourotv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kagourotv"
     },
     {
-      "id": "319761885671",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
+      "id": "319767475943",
+      "userId": "1372110390",
+      "userLogin": "velkrithor",
+      "userName": "velkrithor",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
+      "title": "🔥 WOW FOREVER LIVE | 💀 UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE! ❤️‍🔥",
       "viewerCount": 1,
-      "startedAt": "2026-12-25T19:25:37Z",
-      "language": "el",
+      "startedAt": "2026-12-26T07:26:02Z",
+      "language": "en",
       "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
+        "greek",
+        "ellhnika",
+        "ελληνικα",
+        "games",
+        "wow",
+        "forever",
+        "chilling",
         "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
+        "ΤαDropΕνεργοποιήθηκαν",
+        "English"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/velkrithor"
     }
   ]
 }
