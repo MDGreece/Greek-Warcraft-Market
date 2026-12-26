@@ -1,9 +1,30 @@
 {
-  "updatedAt": "2026-12-26T19:08:29.467Z",
+  "updatedAt": "2026-12-26T22:46:57.160Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
+    {
+      "id": "319771269223",
+      "userId": "1565455099",
+      "userLogin": "tildagg",
+      "userName": "TildaGG",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[DROPS] 🤖 Lost my job to AI 🤖, MERRY CHRISTMAS - NEW EMOJIS \"NTEMEK\" - !song !socials !discord",
+      "viewerCount": 10,
+      "startedAt": "2026-12-26T14:39:35Z",
+      "language": "el",
+      "tags": [
+        "English",
+        "funny",
+        "WorldofWarcaft",
+        "greek",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tildagg-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/tildagg"
+    },
     {
       "id": "319769783655",
       "userId": "81696814",
@@ -12,7 +33,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "🎅BETTER CALL HORDE | RETAIL TIME",
-      "viewerCount": 14,
+      "viewerCount": 6,
       "startedAt": "2026-12-26T12:32:19Z",
       "language": "el",
       "tags": [
@@ -31,70 +52,30 @@
       "twitchUrl": "https://www.twitch.tv/tyrantfeller"
     },
     {
-      "id": "319910793061",
-      "userId": "699567823",
-      "userLogin": "hellblazer_999",
-      "userName": "HellBlaZer_999",
+      "id": "319913346405",
+      "userId": "537931796",
+      "userLogin": "woopwoop7",
+      "userName": "WoopWoop7",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🔥[Forever] Finally 60! 🔥Horde/PvP/Warlock🔥 !discord",
-      "viewerCount": 11,
-      "startedAt": "2026-12-26T17:53:55Z",
-      "language": "en",
+      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
+      "viewerCount": 3,
+      "startedAt": "2026-12-26T20:24:05Z",
+      "language": "sk",
       "tags": [
-        "English",
-        "DropsEnabled",
-        "Cozy",
-        "Inclusive",
-        "WoWForever",
-        "Forever",
-        "Horde",
-        "EU",
-        "Millennial",
-        "Greek"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hellblazer_999-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/hellblazer_999"
-    },
-    {
-      "id": "319771269223",
-      "userId": "1565455099",
-      "userLogin": "tildagg",
-      "userName": "TildaGG",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[DROPS] 🤖 Lost my job to AI 🤖, MERRY CHRISTMAS - NEW EMOJIS \"NTEMEK\" - !song !socials !discord",
-      "viewerCount": 7,
-      "startedAt": "2026-12-26T14:39:35Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "funny",
-        "WorldofWarcaft",
-        "greek",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tildagg-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tildagg"
-    },
-    {
-      "id": "317623811796",
-      "userId": "1594257267",
-      "userLogin": "kanulin_fey",
-      "userName": "kanulin_fey",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "World of Warcraft for ever gr.",
-      "viewerCount": 4,
-      "startedAt": "2026-12-26T18:49:24Z",
-      "language": "el",
-      "tags": [
-        "Επανάληψη",
         "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
+        "Русский",
+        "Deutsch",
+        "TiếngViệt",
+        "粵語",
+        "Čeština",
+        "العربية",
+        "Tagalog",
+        "Nederlands",
+        "ภาษาไทย"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanulin_fey-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanulin_fey"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/woopwoop7"
     },
     {
       "id": "319905765733",
@@ -104,7 +85,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
-      "viewerCount": 3,
+      "viewerCount": 2,
       "startedAt": "2026-12-26T11:00:12Z",
       "language": "el",
       "tags": [
@@ -121,49 +102,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/monomachousx"
-    },
-    {
-      "id": "319768192359",
-      "userId": "83827723",
-      "userLogin": "botgokubg",
-      "userName": "botgokuBG",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Den yparxoun giortes pleon..",
-      "viewerCount": 3,
-      "startedAt": "2026-12-26T09:30:31Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_botgokubg-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/botgokubg"
-    },
-    {
-      "id": "319908902629",
-      "userId": "169419329",
-      "userLogin": "mostlyunboxing",
-      "userName": "MostlyUnboxing",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🔴WOW FOREVER & CHATTING🔴 Part 19 | Σήμερα \"εξπάρουμε\" στα Riverglades!",
-      "viewerCount": 3,
-      "startedAt": "2026-12-26T15:45:34Z",
-      "language": "el",
-      "tags": [
-        "Gaming",
-        "Livestream",
-        "Greece",
-        "Ελληνικά",
-        "wow",
-        "Forever",
-        "wowforever",
-        "WorldofWarcaft",
-        "blizzard",
-        "ClassicWorldofWarcraft"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mostlyunboxing-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/mostlyunboxing"
     },
     {
       "id": "319909339365",
@@ -191,155 +129,66 @@
       "twitchUrl": "https://www.twitch.tv/daianostv"
     },
     {
-      "id": "319774526183",
-      "userId": "147110048",
-      "userLogin": "topanik",
-      "userName": "topanik",
+      "id": "319914599781",
+      "userId": "55252164",
+      "userLogin": "supd4wgs",
+      "userName": "supd4wgs",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "WoW Forever",
+      "title": "xronia polla ...klironoume mouse simera :)",
       "viewerCount": 1,
-      "startedAt": "2026-12-26T18:17:24Z",
+      "startedAt": "2026-12-26T22:00:16Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
-        "wow",
-        "warcraft",
-        "forever",
         "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_topanik-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/topanik"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_supd4wgs-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/supd4wgs"
     },
     {
-      "id": "319772333543",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
+      "id": "319914599781",
+      "userId": "55252164",
+      "userLogin": "supd4wgs",
+      "userName": "supd4wgs",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "Sweaty rogue pushing r14 solo q",
+      "title": "xronia polla ...klironoume mouse simera :)",
       "viewerCount": 1,
-      "startedAt": "2026-12-26T15:51:04Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "greek",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
-    },
-    {
-      "id": "319772333543",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Sweaty rogue pushing r14 solo q",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T15:51:04Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "greek",
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
-    },
-    {
-      "id": "319774526183",
-      "userId": "147110048",
-      "userLogin": "topanik",
-      "userName": "topanik",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T18:17:24Z",
+      "startedAt": "2026-12-26T22:00:16Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
-        "wow",
-        "warcraft",
-        "forever",
         "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_topanik-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/topanik"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_supd4wgs-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/supd4wgs"
     },
     {
-      "id": "319954752230",
-      "userId": "1372110390",
-      "userLogin": "velkrithor",
-      "userName": "velkrithor",
+      "id": "319914997733",
+      "userId": "150625595",
+      "userLogin": "kanenascast",
+      "userName": "kanenascast",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🔥 WOW FOREVER LIVE | 💀 UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE! ❤️‍🔥",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T17:12:47Z",
-      "language": "en",
+      "title": "GREEK LEGION  RP-PVP  WoW Forever",
+      "viewerCount": 0,
+      "startedAt": "2026-12-26T22:38:02Z",
+      "language": "el",
       "tags": [
-        "greek",
-        "ellhnika",
-        "ελληνικα",
-        "games",
-        "wow",
-        "forever",
-        "chilling",
+        "Χαλαρόπαιχνίδι",
+        "wowstreamer",
+        "WoWGreece",
+        "Thessaloniki",
         "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "English"
+        "ellinasstreamer",
+        "Ελληναςστριμερ",
+        "Ελληναςstreammer",
+        "ελληνικόgaming",
+        "ελληνικόgaming"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/velkrithor"
-    },
-    {
-      "id": "319955135718",
-      "userId": "820056369",
-      "userLogin": "kronidios",
-      "userName": "Kronidios",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Kron's Raiding time",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T17:39:38Z",
-      "language": "en",
-      "tags": [
-        "Wow",
-        "forever",
-        "shaman",
-        "EU",
-        "Greek",
-        "English",
-        "PVP"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kronidios-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kronidios"
-    },
-    {
-      "id": "319955344486",
-      "userId": "69990319",
-      "userLogin": "moserakos",
-      "userName": "Moserakos",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Resto Shaman 60 - Hunter Alt Leveling WOW Forever PvE EU Horde",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T17:53:30Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "Ελληνικά",
-        "Forever",
-        "wowforever"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moserakos-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/moserakos"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kanenascast"
     }
   ]
 }
