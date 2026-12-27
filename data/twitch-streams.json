@@ -1,81 +1,46 @@
 {
-  "updatedAt": "2026-12-26T22:46:57.160Z",
+  "updatedAt": "2026-12-27T02:00:11.385Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319771269223",
-      "userId": "1565455099",
-      "userLogin": "tildagg",
-      "userName": "TildaGG",
+      "id": "319915332197",
+      "userId": "76606429",
+      "userLogin": "krissaros",
+      "userName": "krissaros",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "[DROPS] 🤖 Lost my job to AI 🤖, MERRY CHRISTMAS - NEW EMOJIS \"NTEMEK\" - !song !socials !discord",
-      "viewerCount": 10,
-      "startedAt": "2026-12-26T14:39:35Z",
+      "title": "Sweaty rogue pushing r14 solo q",
+      "viewerCount": 4,
+      "startedAt": "2026-12-26T23:13:25Z",
       "language": "el",
       "tags": [
         "English",
-        "funny",
-        "WorldofWarcaft",
         "greek",
-        "Ελληνικά"
+        "Ελληνικά",
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tildagg-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tildagg"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/krissaros"
     },
     {
-      "id": "319769783655",
-      "userId": "81696814",
-      "userLogin": "tyrantfeller",
-      "userName": "Tyrantfeller",
+      "id": "319778409575",
+      "userId": "848000294",
+      "userLogin": "kounabee",
+      "userName": "Kounabee",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🎅BETTER CALL HORDE | RETAIL TIME",
-      "viewerCount": 6,
-      "startedAt": "2026-12-26T12:32:19Z",
+      "title": "Some dungeons.. (day 55)",
+      "viewerCount": 3,
+      "startedAt": "2026-12-26T22:50:44Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
-        "Greece",
-        "English",
-        "MMO",
-        "wow",
-        "DropsEnabeled",
-        "ΤαDropΕνεργοποιήθηκαν",
-        "worldoftwarcraft",
-        "wowretail",
-        "wowforever"
+        "ΤαDropΕνεργοποιήθηκαν"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
-    },
-    {
-      "id": "319913346405",
-      "userId": "537931796",
-      "userLogin": "woopwoop7",
-      "userName": "WoopWoop7",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
-      "viewerCount": 3,
-      "startedAt": "2026-12-26T20:24:05Z",
-      "language": "sk",
-      "tags": [
-        "Ελληνικά",
-        "Русский",
-        "Deutsch",
-        "TiếngViệt",
-        "粵語",
-        "Čeština",
-        "العربية",
-        "Tagalog",
-        "Nederlands",
-        "ภาษาไทย"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/woopwoop7"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kounabee"
     },
     {
       "id": "319905765733",
@@ -85,7 +50,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
-      "viewerCount": 2,
+      "viewerCount": 3,
       "startedAt": "2026-12-26T11:00:12Z",
       "language": "el",
       "tags": [
@@ -102,93 +67,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/monomachousx"
-    },
-    {
-      "id": "319909339365",
-      "userId": "1606904898",
-      "userLogin": "daianostv",
-      "userName": "DaianosTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "WoW Forever Grind, Dungeon and Raid! ⚔️ Come hang out",
-      "viewerCount": 2,
-      "startedAt": "2026-12-26T16:17:05Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "WoWForever",
-        "WorldOfWarcraftForever",
-        "Questing",
-        "Alliance",
-        "SmallStreamer",
-        "Greek",
-        "WoW",
-        "MMORPG"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_daianostv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/daianostv"
-    },
-    {
-      "id": "319914599781",
-      "userId": "55252164",
-      "userLogin": "supd4wgs",
-      "userName": "supd4wgs",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "xronia polla ...klironoume mouse simera :)",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T22:00:16Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_supd4wgs-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/supd4wgs"
-    },
-    {
-      "id": "319914599781",
-      "userId": "55252164",
-      "userLogin": "supd4wgs",
-      "userName": "supd4wgs",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "xronia polla ...klironoume mouse simera :)",
-      "viewerCount": 1,
-      "startedAt": "2026-12-26T22:00:16Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "ΤαDropΕνεργοποιήθηκαν"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_supd4wgs-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/supd4wgs"
-    },
-    {
-      "id": "319914997733",
-      "userId": "150625595",
-      "userLogin": "kanenascast",
-      "userName": "kanenascast",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "GREEK LEGION  RP-PVP  WoW Forever",
-      "viewerCount": 0,
-      "startedAt": "2026-12-26T22:38:02Z",
-      "language": "el",
-      "tags": [
-        "Χαλαρόπαιχνίδι",
-        "wowstreamer",
-        "WoWGreece",
-        "Thessaloniki",
-        "Ελληνικά",
-        "ellinasstreamer",
-        "Ελληναςστριμερ",
-        "Ελληναςstreammer",
-        "ελληνικόgaming",
-        "ελληνικόgaming"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kanenascast"
     }
   ]
 }
