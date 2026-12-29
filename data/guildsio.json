@@ -691,7 +691,7 @@
           "realm": 130
         },
         "mythic": {
-          "world": 1984,
+          "world": 1989,
           "region": 908,
           "realm": 91
         }
@@ -853,7 +853,7 @@
           "realm": 70
         },
         "mythic": {
-          "world": 1010,
+          "world": 1012,
           "region": 517,
           "realm": 22
         }
@@ -870,7 +870,7 @@
           "realm": 62
         },
         "mythic": {
-          "world": 1843,
+          "world": 1849,
           "region": 836,
           "realm": 59
         }
@@ -1049,7 +1049,7 @@
           "realm": 125
         },
         "mythic": {
-          "world": 2289,
+          "world": 2295,
           "region": 1065,
           "realm": 106
         }
@@ -1228,7 +1228,7 @@
           "realm": 110
         },
         "mythic": {
-          "world": 2143,
+          "world": 2151,
           "region": 987,
           "realm": 99
         }
@@ -1407,7 +1407,7 @@
           "realm": 84
         },
         "mythic": {
-          "world": 2991,
+          "world": 2993,
           "region": 1349,
           "realm": 68
         }
@@ -2660,7 +2660,7 @@
           "realm": 125
         },
         "mythic": {
-          "world": 4801,
+          "world": 4802,
           "region": 2061,
           "realm": 101
         }
@@ -3192,7 +3192,7 @@
           "realm": 18
         },
         "heroic": {
-          "world": 13188,
+          "world": 13189,
           "region": 5031,
           "realm": 27
         },
@@ -4266,8 +4266,8 @@
           "realm": 0
         },
         "heroic": {
-          "world": 15401,
-          "region": 5828,
+          "world": 15402,
+          "region": 5829,
           "realm": 175
         },
         "mythic": {
@@ -4629,7 +4629,7 @@
           "realm": 55
         },
         "mythic": {
-          "world": 2357,
+          "world": 2363,
           "region": 1094,
           "realm": 51
         }
