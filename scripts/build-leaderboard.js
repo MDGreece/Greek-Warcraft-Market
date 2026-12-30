@@ -657,6 +657,11 @@ return {
 
     progress,
 
+    ceDate:
+      isCE && group.raidKey === CURRENT_RAID
+        ? group.ceDate || null
+        : null,
+
   pulls:
   Number(
     group.progressionPulls || 0
@@ -789,6 +794,20 @@ function sortLeaderboard(a, b) {
     return a.hasWorldRank
       ? -1
       : 1;
+  }
+
+  /*
+   * CE without a world rank (raid teams):
+   * whoever got CE first ranks higher.
+   */
+  if (bothCE) {
+    const difference =
+      (a.ceDate || Number.MAX_SAFE_INTEGER) -
+      (b.ceDate || Number.MAX_SAFE_INTEGER);
+
+    if (difference !== 0) {
+      return difference;
+    }
   }
 
   /*

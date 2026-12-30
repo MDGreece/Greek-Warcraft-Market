@@ -450,6 +450,10 @@ function getCompletionDetails(fights) {
   return {
     bestBoss: finalBossName,
     bossProg: "CE",
+    /* First Mythic kill of the final boss = CE date */
+    ceDate: Math.min(
+      ...finalBossKills.map(getFightTimestamp)
+    ),
     latestReport:
       latestKill.reportCode || "",
     latestReportTitle:
@@ -832,6 +836,22 @@ raidKey:
     updatedAt:
       new Date().toISOString()
   };
+
+/*
+ * Keep the earliest CE date ever seen for this raid,
+ * so it survives when old reports drop out of the
+ * REPORT_LIMIT window.
+ */
+const ceDates = [
+  group.raidKey === CURRENT_RAID_KEY ? group.ceDate : null,
+  progression.ceDate
+].filter(Boolean);
+
+if (progress === "CE" && ceDates.length) {
+  updatedGroup.ceDate = Math.min(...ceDates);
+} else {
+  delete updatedGroup.ceDate;
+}
 
 delete updatedGroup.totalPulls;
 delete updatedGroup.updateError;
