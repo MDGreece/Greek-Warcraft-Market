@@ -1,7 +1,166 @@
 {
-  "updatedAt": "2026-12-30T02:50:48.042Z",
+  "updatedAt": "2026-12-30T10:25:07.117Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
-  "streams": []
+  "streams": [
+    {
+      "id": "319959698405",
+      "userId": "114124993",
+      "userLogin": "mordekillgr",
+      "userName": "MordeKillGR",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[GR/ENG]🔥Πρωινός Καφές with @Mordekillgr 🔥 |  !merch , !sounds , !platforms",
+      "viewerCount": 23,
+      "startedAt": "2026-12-30T09:56:37Z",
+      "language": "el",
+      "tags": [
+        "CoffeeAddict",
+        "Musician",
+        "Greece",
+        "guitarist",
+        "Metal",
+        "Rock",
+        "Engisih",
+        "Interactive",
+        "music",
+        "MetalMusic"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mordekillgr-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/mordekillgr"
+    },
+    {
+      "id": "319959202277",
+      "userId": "271733489",
+      "userLogin": "takamura_mimis",
+      "userName": "takamura_mimis",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "chilling-Fire Mage / Retri  Pala - Wow Forever-  PvE",
+      "viewerCount": 4,
+      "startedAt": "2026-12-30T08:45:25Z",
+      "language": "en",
+      "tags": [
+        "English",
+        "Greek",
+        "Ελληνικά",
+        "chill"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takamura_mimis-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/takamura_mimis"
+    },
+    {
+      "id": "319822116199",
+      "userId": "1100010133",
+      "userLogin": "k1llatvv",
+      "userName": "k1llatvv",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "🔥💧   Raids Today Reset Day My  Enemies Are Many Equal None  Φαπα-Ξαπλα-Κασερι-Σαλαμι  PVP Server Guild <<GoNext>> ⚔️🗡️",
+      "viewerCount": 4,
+      "startedAt": "2026-12-30T10:05:24Z",
+      "language": "el",
+      "tags": [
+        "Greek",
+        "Dropsenabled",
+        "English",
+        "Ελληνικα",
+        "suport",
+        "worldofwarcraft",
+        "tank",
+        "Mythicplus",
+        "Marathon",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_k1llatvv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/k1llatvv"
+    },
+    {
+      "id": "320002616934",
+      "userId": "1379235840",
+      "userLogin": "monomachousx",
+      "userName": "MonomachousX",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "!DROPS WoW Forever  ⚔️ Warrior 60 PVP EU Server ⚔️ Looking for Guild",
+      "viewerCount": 2,
+      "startedAt": "2026-12-30T09:33:13Z",
+      "language": "el",
+      "tags": [
+        "PvP",
+        "greek",
+        "English",
+        "MMORPG",
+        "Leveling",
+        "Warrior",
+        "Launch",
+        "grind",
+        "Hardcore",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_monomachousx-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/monomachousx"
+    },
+    {
+      "id": "319959071205",
+      "userId": "83827723",
+      "userLogin": "botgokubg",
+      "userName": "botgokuBG",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "No mic no cam .. chilling leveling",
+      "viewerCount": 1,
+      "startedAt": "2026-12-30T08:22:21Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_botgokubg-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/botgokubg"
+    },
+    {
+      "id": "320002790630",
+      "userId": "150625595",
+      "userLogin": "kanenascast",
+      "userName": "kanenascast",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Lvling only in alliance turf",
+      "viewerCount": 1,
+      "startedAt": "2026-12-30T09:59:37Z",
+      "language": "el",
+      "tags": [
+        "Χαλαρόπαιχνίδι",
+        "wowstreamer",
+        "WoWGreece",
+        "Thessaloniki",
+        "Ελληνικά",
+        "ellinasstreamer",
+        "Ελληναςστριμερ",
+        "Ελληναςstreammer",
+        "ελληνικόgaming",
+        "ελληνικόgaming"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kanenascast"
+    },
+    {
+      "id": "319959071205",
+      "userId": "83827723",
+      "userLogin": "botgokubg",
+      "userName": "botgokuBG",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "No mic no cam .. chilling leveling",
+      "viewerCount": 1,
+      "startedAt": "2026-12-30T08:22:21Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_botgokubg-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/botgokubg"
+    }
+  ]
 }
