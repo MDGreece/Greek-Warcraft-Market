@@ -26,7 +26,7 @@
         "itemLevel": 291,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2027-01-01T07:29:06.654Z",
+        "updatedAt": "2027-01-01T20:18:07.510Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
@@ -40,7 +40,7 @@
         "raidKills": 0,
         "raidTotalBosses": 8,
         "raiderIoUpdatedAt": "2026-12-31T20:05:31.000Z",
-        "lastSuccessfulUpdateAt": "2027-01-01T07:29:06.654Z",
+        "lastSuccessfulUpdateAt": "2027-01-01T20:18:07.510Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -62,13 +62,13 @@
         "rosterUpdatedAt": "2026-12-17T21:20:32.035Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2027-01-01T07:28:39.861Z",
-        "updatedAt": "2027-01-01T07:29:09.618Z",
+        "lastSeenInRosterAt": "2027-01-01T20:17:40.837Z",
+        "updatedAt": "2027-01-01T20:18:10.515Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
         "gender": "female",
-        "achievementPoints": 35395,
+        "achievementPoints": 35505,
         "itemLevel": 335,
         "raidKey": "the-venomous-abyss",
         "raidName": "The Venomous Abyss",
@@ -76,10 +76,10 @@
         "raidKills": 7,
         "raidTotalBosses": 8,
         "thumbnailUrl": "https://render.worldofwarcraft.com/eu/character/silvermoon/116/206862964-avatar.jpg?alt=/wow/static/images/2d/avatar/52-1.jpg",
-        "raiderIoUpdatedAt": "2026-12-24T03:20:24.000Z",
+        "raiderIoUpdatedAt": "2027-01-01T11:10:39.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2027-01-01T07:29:09.618Z"
+        "lastSuccessfulUpdateAt": "2027-01-01T20:18:10.515Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2027-01-01T07:40:48.183Z",
-    "updatedAt": "2027-01-01T07:40:48.183Z"
+    "createdAt": "2027-01-01T20:30:44.883Z",
+    "updatedAt": "2027-01-01T20:30:44.883Z"
   }
 ]
