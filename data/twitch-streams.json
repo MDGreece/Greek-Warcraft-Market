@@ -1,54 +1,9 @@
 {
-  "updatedAt": "2027-01-01T00:25:13.865Z",
+  "updatedAt": "2027-01-01T07:28:30.929Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
-    {
-      "id": "320023223270",
-      "userId": "537931796",
-      "userLogin": "woopwoop7",
-      "userName": "WoopWoop7",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
-      "viewerCount": 5,
-      "startedAt": "2026-12-31T21:42:30Z",
-      "language": "sk",
-      "tags": [
-        "Ελληνικά",
-        "Русский",
-        "Deutsch",
-        "TiếngViệt",
-        "粵語",
-        "Čeština",
-        "العربية",
-        "Tagalog",
-        "Nederlands",
-        "ภาษาไทย"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/woopwoop7"
-    },
-    {
-      "id": "320020730854",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Rank 14 rogue pvp (:",
-      "viewerCount": 4,
-      "startedAt": "2026-12-31T18:02:19Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "greek",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
-    },
     {
       "id": "319837450087",
       "userId": "150625595",
@@ -76,25 +31,42 @@
       "twitchUrl": "https://www.twitch.tv/kanenascast"
     },
     {
-      "id": "319843036135",
-      "userId": "217070971",
-      "userLogin": "cheronas",
-      "userName": "Cheronas",
+      "id": "320026655590",
+      "userId": "81130278",
+      "userLogin": "nikosgr__",
+      "userName": "NikosGR__",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "|18+|WoW Happy New Years Day",
-      "viewerCount": 1,
-      "startedAt": "2026-12-31T22:55:11Z",
+      "title": "Kαλη χρονια με υγεια!!!",
+      "viewerCount": 0,
+      "startedAt": "2027-01-01T05:34:24Z",
       "language": "el",
       "tags": [
         "Ελληνικά",
         "English",
-        "greek",
-        "worldofwarcraftforever",
-        "wow"
+        "DropsEnable"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cheronas-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/cheronas"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/nikosgr__"
+    },
+    {
+      "id": "320027145318",
+      "userId": "173254032",
+      "userLogin": "razzeu",
+      "userName": "Razzeu",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "happy new year gamers",
+      "viewerCount": 0,
+      "startedAt": "2027-01-01T07:21:42Z",
+      "language": "el",
+      "tags": [
+        "English",
+        "Greek",
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_razzeu-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/razzeu"
     }
   ]
 }
