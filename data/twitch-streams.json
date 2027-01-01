@@ -1,19 +1,133 @@
 {
-  "updatedAt": "2027-01-01T07:28:30.929Z",
+  "updatedAt": "2027-01-01T15:59:05.479Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319837450087",
+      "id": "319986736357",
+      "userId": "85310009",
+      "userLogin": "casualaddict_",
+      "userName": "Casualaddict_",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "RESIL 25 BEFORE NEW YEAR OR DELETE (Didn't say which year) !myband !coaching !ui",
+      "viewerCount": 210,
+      "startedAt": "2027-01-01T14:00:25Z",
+      "language": "en",
+      "tags": [
+        "English",
+        "rogue",
+        "greek",
+        "mmorpg",
+        "WorldfofWarcraft",
+        "drops",
+        "Radio",
+        "music",
+        "musicplaylist"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_casualaddict_-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/casualaddict_"
+    },
+    {
+      "id": "319985408229",
+      "userId": "81696814",
+      "userLogin": "tyrantfeller",
+      "userName": "Tyrantfeller",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "🟡  Η BETTER CALL HORDE ΣΑΣ ΕΥΧΕΤΑΙ ΚΑΛΗ ΧΡΟΝΙΑ",
+      "viewerCount": 19,
+      "startedAt": "2027-01-01T11:49:08Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "Greece",
+        "English",
+        "MMO",
+        "wow",
+        "DropsEnabeled",
+        "worldoftwarcraft",
+        "wowforever",
+        "wowretail"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
+    },
+    {
+      "id": "320029984486",
+      "userId": "501386295",
+      "userLogin": "zaxstv",
+      "userName": "ZaxsTV",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[R1 DEMO] Retail PvP Happy New Year All",
+      "viewerCount": 12,
+      "startedAt": "2027-01-01T13:54:11Z",
+      "language": "en",
+      "tags": [
+        "English",
+        "PｖP",
+        "warlock",
+        "Arena",
+        "Demonology",
+        "greek",
+        "Retail",
+        "RetailWOW",
+        "Retail"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zaxstv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/zaxstv"
+    },
+    {
+      "id": "320027415142",
+      "userId": "109089803",
+      "userLogin": "xhellyox",
+      "userName": "xhellyox",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "KALH XRONIA",
+      "viewerCount": 5,
+      "startedAt": "2027-01-01T08:18:07Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xhellyox-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/xhellyox"
+    },
+    {
+      "id": "319985636709",
+      "userId": "167369818",
+      "userLogin": "iliasanth",
+      "userName": "IliasAnth",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Happy new year. #2027",
+      "viewerCount": 1,
+      "startedAt": "2027-01-01T12:14:04Z",
+      "language": "el",
+      "tags": [
+        "greek",
+        "greece",
+        "apex",
+        "apexlegends",
+        "Ελληνικά",
+        "Horror"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_iliasanth-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/iliasanth"
+    },
+    {
+      "id": "320031457638",
       "userId": "150625595",
       "userLogin": "kanenascast",
-      "userName": "kanenascast",
+      "userName": "KanenasCast",
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "Dungeons - Gearing up",
-      "viewerCount": 3,
-      "startedAt": "2026-12-31T13:52:00Z",
+      "viewerCount": 0,
+      "startedAt": "2027-01-01T15:46:46Z",
       "language": "el",
       "tags": [
         "Χαλαρόπαιχνίδι",
@@ -29,44 +143,6 @@
       ],
       "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kanenascast-640x360.jpg",
       "twitchUrl": "https://www.twitch.tv/kanenascast"
-    },
-    {
-      "id": "320026655590",
-      "userId": "81130278",
-      "userLogin": "nikosgr__",
-      "userName": "NikosGR__",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Kαλη χρονια με υγεια!!!",
-      "viewerCount": 0,
-      "startedAt": "2027-01-01T05:34:24Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "English",
-        "DropsEnable"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/nikosgr__"
-    },
-    {
-      "id": "320027145318",
-      "userId": "173254032",
-      "userLogin": "razzeu",
-      "userName": "Razzeu",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "happy new year gamers",
-      "viewerCount": 0,
-      "startedAt": "2027-01-01T07:21:42Z",
-      "language": "el",
-      "tags": [
-        "English",
-        "Greek",
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_razzeu-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/razzeu"
     }
   ]
 }
