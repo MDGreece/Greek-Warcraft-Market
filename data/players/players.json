@@ -26,21 +26,21 @@
         "itemLevel": 291,
         "raidProgress": "-",
         "achievement": "-",
-        "updatedAt": "2026-12-31T20:04:55.770Z",
+        "updatedAt": "2027-01-01T07:29:06.654Z",
         "dataStatus": "found",
         "updateError": "",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Human",
         "gender": "female",
-        "achievementPoints": 35395,
+        "achievementPoints": 35440,
         "raidKey": "the-venomous-abyss",
         "raidName": "The Venomous Abyss",
         "raidDifficulty": "",
         "raidKills": 0,
         "raidTotalBosses": 8,
-        "raiderIoUpdatedAt": "2026-12-12T04:11:40.000Z",
-        "lastSuccessfulUpdateAt": "2026-12-31T20:04:55.770Z",
+        "raiderIoUpdatedAt": "2026-12-31T20:05:31.000Z",
+        "lastSuccessfulUpdateAt": "2027-01-01T07:29:06.654Z",
         "lastFailedUpdateAt": "2026-09-15T12:08:10.203Z"
       },
       {
@@ -62,8 +62,8 @@
         "rosterUpdatedAt": "2026-12-17T21:20:32.035Z",
         "inCurrentRoster": true,
         "firstSeenAt": "2026-08-02T14:09:18.254Z",
-        "lastSeenInRosterAt": "2026-12-31T20:04:31.516Z",
-        "updatedAt": "2026-12-31T20:04:58.583Z",
+        "lastSeenInRosterAt": "2027-01-01T07:28:39.861Z",
+        "updatedAt": "2027-01-01T07:29:09.618Z",
         "trackedGuild": "Deny Everything",
         "faction": "alliance",
         "race": "Dracthyr",
@@ -79,7 +79,7 @@
         "raiderIoUpdatedAt": "2026-12-24T03:20:24.000Z",
         "dataStatus": "found",
         "updateError": "",
-        "lastSuccessfulUpdateAt": "2026-12-31T20:04:58.583Z"
+        "lastSuccessfulUpdateAt": "2027-01-01T07:29:09.618Z"
       }
     ],
     "characterCount": 2,
@@ -90,7 +90,7 @@
     "mainCharacter": "",
     "discord": "",
     "profileImage": "",
-    "createdAt": "2026-12-31T20:16:59.726Z",
-    "updatedAt": "2026-12-31T20:16:59.726Z"
+    "createdAt": "2027-01-01T07:40:48.183Z",
+    "updatedAt": "2027-01-01T07:40:48.183Z"
   }
 ]
