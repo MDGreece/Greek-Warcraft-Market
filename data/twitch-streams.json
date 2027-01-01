@@ -1,84 +1,34 @@
 {
-  "updatedAt": "2026-12-31T19:04:54.538Z",
+  "updatedAt": "2027-01-01T00:25:13.865Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319977751909",
-      "userId": "81696814",
-      "userLogin": "tyrantfeller",
-      "userName": "Tyrantfeller",
+      "id": "320023223270",
+      "userId": "537931796",
+      "userLogin": "woopwoop7",
+      "userName": "WoopWoop7",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "🟡  Η BETTER CALL HORDE ΣΑΣ ΕΥΧΕΤΑΙ ΧΡΟΝΙΑ ΠΟΛΛΑ",
-      "viewerCount": 14,
-      "startedAt": "2026-12-31T17:30:01Z",
-      "language": "el",
+      "title": "Daily Streams ! ноу форевер, ретейл онлиl | chouette | coruja |сова| jetzt rein bevor der key brennt залетай | get in click => !gift2  !cmd",
+      "viewerCount": 5,
+      "startedAt": "2026-12-31T21:42:30Z",
+      "language": "sk",
       "tags": [
         "Ελληνικά",
-        "Greece",
-        "English",
-        "MMO",
-        "wow",
-        "DropsEnabeled",
-        "worldoftwarcraft",
-        "wowforever",
-        "wowretail"
+        "Русский",
+        "Deutsch",
+        "TiếngViệt",
+        "粵語",
+        "Čeština",
+        "العربية",
+        "Tagalog",
+        "Nederlands",
+        "ภาษาไทย"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
-    },
-    {
-      "id": "319977751909",
-      "userId": "81696814",
-      "userLogin": "tyrantfeller",
-      "userName": "Tyrantfeller",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🟡  Η BETTER CALL HORDE ΣΑΣ ΕΥΧΕΤΑΙ ΧΡΟΝΙΑ ΠΟΛΛΑ",
-      "viewerCount": 14,
-      "startedAt": "2026-12-31T17:30:01Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά",
-        "Greece",
-        "English",
-        "MMO",
-        "wow",
-        "DropsEnabeled",
-        "worldoftwarcraft",
-        "wowforever",
-        "wowretail"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tyrantfeller-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/tyrantfeller"
-    },
-    {
-      "id": "319976668773",
-      "userId": "777030215",
-      "userLogin": "megnagun_",
-      "userName": "megnagun_",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "35 % Discount on  Gifted Subs!Barrow Deeps 6/8 Down!Resto druid!Samurai guild !!",
-      "viewerCount": 7,
-      "startedAt": "2026-12-31T15:54:14Z",
-      "language": "el",
-      "tags": [
-        "GreekStreamer",
-        "PvE",
-        "PvP",
-        "English",
-        "WoWForever",
-        "Ελληνικά",
-        "druidleveling",
-        "wowforeverhorde",
-        "balancedruid",
-        "RestoDruid"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_megnagun_-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/megnagun_"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_woopwoop7-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/woopwoop7"
     },
     {
       "id": "320020730854",
@@ -107,7 +57,7 @@
       "gameId": "18122",
       "gameName": "World of Warcraft",
       "title": "Dungeons - Gearing up",
-      "viewerCount": 2,
+      "viewerCount": 3,
       "startedAt": "2026-12-31T13:52:00Z",
       "language": "el",
       "tags": [
@@ -126,88 +76,25 @@
       "twitchUrl": "https://www.twitch.tv/kanenascast"
     },
     {
-      "id": "320020317670",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
+      "id": "319843036135",
+      "userId": "217070971",
+      "userLogin": "cheronas",
+      "userName": "Cheronas",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "Happy new year..",
-      "viewerCount": 2,
-      "startedAt": "2026-12-31T17:25:27Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "320020317670",
-      "userId": "848000294",
-      "userLogin": "kounabee",
-      "userName": "Kounabee",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "Happy new year..",
-      "viewerCount": 2,
-      "startedAt": "2026-12-31T17:25:27Z",
-      "language": "el",
-      "tags": [
-        "Ελληνικά"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kounabee-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/kounabee"
-    },
-    {
-      "id": "319840747623",
-      "userId": "501386295",
-      "userLogin": "zaxstv",
-      "userName": "ZaxsTV",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "[R1 DEMO] Retail PvP Last Stream Of The Year",
-      "viewerCount": 2,
-      "startedAt": "2026-12-31T18:59:55Z",
-      "language": "en",
-      "tags": [
-        "English",
-        "PｖP",
-        "warlock",
-        "Arena",
-        "Demonology",
-        "greek",
-        "Retail",
-        "RetailWOW",
-        "Retail"
-      ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zaxstv-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/zaxstv"
-    },
-    {
-      "id": "319834726887",
-      "userId": "1372110390",
-      "userLogin": "velkrithor",
-      "userName": "velkrithor",
-      "gameId": "18122",
-      "gameName": "World of Warcraft",
-      "title": "🔥 WOW FOREVER LIVE | 💀 UNDEAD WARLOCK | NEW PLAYER – FROM ZERO TO HERO | FOR THE HORDE! ❤️‍🔥",
+      "title": "|18+|WoW Happy New Years Day",
       "viewerCount": 1,
-      "startedAt": "2026-12-31T08:19:12Z",
-      "language": "en",
+      "startedAt": "2026-12-31T22:55:11Z",
+      "language": "el",
       "tags": [
-        "greek",
-        "ellhnika",
-        "ελληνικα",
-        "games",
-        "wow",
-        "forever",
-        "chilling",
         "Ελληνικά",
-        "English"
+        "English",
+        "greek",
+        "worldofwarcraftforever",
+        "wow"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_velkrithor-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/velkrithor"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cheronas-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/cheronas"
     }
   ]
 }
