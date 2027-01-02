@@ -1,27 +1,123 @@
 {
-  "updatedAt": "2027-01-02T02:40:24.896Z",
+  "updatedAt": "2027-01-02T09:39:15.159Z",
   "game": "World of Warcraft",
   "language": "el",
   "detection": "language-or-greek-tag",
   "streams": [
     {
-      "id": "319992810341",
-      "userId": "76606429",
-      "userLogin": "krissaros",
-      "userName": "krissaros",
+      "id": "319997299429",
+      "userId": "69183831",
+      "userLogin": "jazggz",
+      "userName": "Jazggz",
       "gameId": "18122",
       "gameName": "World of Warcraft",
-      "title": "R14 achieved! farming 100% mount finally D:",
-      "viewerCount": 3,
-      "startedAt": "2027-01-01T20:52:14Z",
-      "language": "el",
+      "title": "RANK 14 & GOLD FARMING♾️Warlock PvP  ♾️Happy New Year♾️ !RXP  #3 DUEL TOURNAMENT WARLOCK",
+      "viewerCount": 157,
+      "startedAt": "2027-01-02T09:03:39Z",
+      "language": "en",
       "tags": [
         "English",
+        "PvP",
+        "Arena",
+        "WoW",
+        "Warlock",
+        "greek",
+        "pve",
+        "wowforever",
+        "MMORPG"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jazggz-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/jazggz"
+    },
+    {
+      "id": "319857810151",
+      "userId": "99727497",
+      "userLogin": "kagourotv",
+      "userName": "KagouroTV",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Καλημέρα | Tankοκατάσταση ON | Xαλαρή κουβεντούλα!",
+      "viewerCount": 6,
+      "startedAt": "2027-01-02T07:22:38Z",
+      "language": "el",
+      "tags": [
+        "GoodVibesOnly",
         "greek",
         "Ελληνικά"
       ],
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_krissaros-640x360.jpg",
-      "twitchUrl": "https://www.twitch.tv/krissaros"
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kagourotv-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/kagourotv"
+    },
+    {
+      "id": "319997459173",
+      "userId": "114124993",
+      "userLogin": "mordekillgr",
+      "userName": "MordeKillGR",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[GR/ENG]🔥1ος Πρωινός Καφές του 2027 with @Mordekillgr 🔥 |  !merch , !sounds , !platforms",
+      "viewerCount": 5,
+      "startedAt": "2027-01-02T09:28:31Z",
+      "language": "el",
+      "tags": [
+        "CoffeeAddict",
+        "Musician",
+        "Greece",
+        "guitarist",
+        "Metal",
+        "Rock",
+        "Engisih",
+        "Interactive",
+        "music",
+        "MetalMusic"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mordekillgr-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/mordekillgr"
+    },
+    {
+      "id": "319997459173",
+      "userId": "114124993",
+      "userLogin": "mordekillgr",
+      "userName": "MordeKillGR",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "[GR/ENG]🔥1ος Πρωινός Καφές του 2027 with @Mordekillgr 🔥 |  !merch , !sounds , !platforms",
+      "viewerCount": 5,
+      "startedAt": "2027-01-02T09:28:31Z",
+      "language": "el",
+      "tags": [
+        "CoffeeAddict",
+        "Musician",
+        "Greece",
+        "guitarist",
+        "Metal",
+        "Rock",
+        "Engisih",
+        "Interactive",
+        "music",
+        "MetalMusic"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mordekillgr-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/mordekillgr"
+    },
+    {
+      "id": "319857372519",
+      "userId": "81130278",
+      "userLogin": "nikosgr__",
+      "userName": "NikosGR__",
+      "gameId": "18122",
+      "gameName": "World of Warcraft",
+      "title": "Kαλη χρονια με υγεια!!!",
+      "viewerCount": 3,
+      "startedAt": "2027-01-02T05:23:35Z",
+      "language": "el",
+      "tags": [
+        "Ελληνικά",
+        "English",
+        "DropsEnable"
+      ],
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nikosgr__-640x360.jpg",
+      "twitchUrl": "https://www.twitch.tv/nikosgr__"
     }
   ]
 }
